@@ -81,9 +81,9 @@ Notre travail est une **redécouverte indépendante** (reconstruction de la tabl
 
 ## Note finale — le 4ᵉ fait, et une réserve de classement
 
-1. **Candidat n° 4, peut-être plus distinctif que le n° 3** : la **surveillance japonaise** elle-même (ordre Shidehara du 24/5/1916, circuit Bureau des communications → Affaires politiques, feuilles de cryptanalyse du 外務省). C'est **notre synthèse propre** et un fait réflexif frappant : nous rejouons un siècle plus tard le travail des services japonais. Brouillon local `wenmi/working/` — non publié. *Si l'on veut trois secrets « à nous » et vraiment inédits, il serait défendable de substituer ce fait au n° 3.*
+1. **4ᵉ fait, en contexte** : la **surveillance japonaise** elle-même (ordre Shidehara du 24/5/1916, circuit Bureau des communications → Affaires politiques, feuilles de cryptanalyse du 外務省). C'est **notre synthèse propre** et un fait réflexif frappant : nous rejouons un siècle plus tard le travail des services japonais. Brouillon local `wenmi/working/` — non publié.
 
-2. **Classement révisé après vérification** : les faits **1 (Cai E)** et **2 (Rosamonde)** sont les plus solides et les plus « marquants » ; le fait **3 (Huang Xing)** est réel mais devancé par Tomokiyo/Bourdeau. À arbitrer par Brice.
+2. **Classement après vérification** : les faits **1 (Cai E)** et **2 (Rosamonde)** sont les plus solides et les plus « marquants » ; le fait **3 (Huang Xing)** est réel mais devancé par Tomokiyo/Bourdeau. **Arbitrage de Brice (31/10/2026) : Huang Xing conservé en n° 3** ; la surveillance japonaise reste le 4ᵉ fait, en contexte.
 
 ### Fichiers de référence
 - Journal : `wenmi/handoff` (append-only).
