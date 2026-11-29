@@ -51,7 +51,7 @@
      ]
     ]
    },
-   "summary_fr": "Zhang Xiaozhun au dujun du Zhejiang : quantités d’armes (fusils, canons de montagne, mitrailleuses), emprunts du Zhejiang et de Zhaoqing, monopole des alcools.",
+   "summary_fr": "Zhang Xiaozhun au gouverneur militaire du Zhejiang : quantités d’armes (fusils, canons de montagne, mitrailleuses), emprunts du Zhejiang et de Zhaoqing, monopole des alcools.",
    "repairs": [],
    "reread_by_brice": true,
    "raw": "轉呂都督步鎗約萬枝山砲可望十餘門機鎗正設皽需款在五十蓐以內淅江借款尚無頭緒需時甚久肇慶借款五百萬不日可拗當局意能先由此五百蓐內撥出購付卽戸徂以起運懇卽電商軍務院並盻覆酒公賣章程乞郵寄孝準",
@@ -727,8 +727,8 @@
      "raw": "轉呂都督",
      "status": "literal",
      "zh": "轉呂都督：",
-     "fr": "À transmettre au dujun Lü :",
-     "note": "呂公望, dujun du Zhejiang depuis le 6 mai 1916."
+     "fr": "À transmettre au gouverneur militaire Lü :",
+     "note": "呂公望, gouverneur militaire du Zhejiang depuis le 6 mai 1916."
     },
     {
      "raw": "步鎗約萬枝",
@@ -2400,7 +2400,7 @@
      "raw": "並轉丢都督鑒",
      "status": "provisional",
      "zh": "並轉{呂}都督鑒：",
-     "fr": "Et à transmettre au dujun Lü :",
+     "fr": "Et à transmettre au gouverneur militaire Lü :",
      "note": "丢 → {呂} : contexte (même destinataire que N02)."
     },
     {
@@ -2499,7 +2499,7 @@
      ]
     ]
    },
-   "summary_fr": "Huang Xing au dujun du Zhejiang après la mort de Yuan : les armes partent d’abord, le prêt d’un million suivra.",
+   "summary_fr": "Huang Xing au gouverneur militaire du Zhejiang après la mort de Yuan : les armes partent d’abord, le prêt d’un million suivra.",
    "repairs": [],
    "reread_by_brice": true,
    "raw": "轉呂都督鑒袁死大局益艱非切實預備不足以申張國法奠定國基感佩藎籌當効棉力械先運款百萬亦可卽成興佳",
@@ -2853,7 +2853,7 @@
      "raw": "轉呂都督鑒",
      "status": "literal",
      "zh": "轉呂都督鑒：",
-     "fr": "À transmettre au dujun Lü :",
+     "fr": "À transmettre au gouverneur militaire Lü :",
      "note": "呂 : relu par Brice Dudout (8813), confirmant la lecture probable à un chiffre près."
     },
     {
@@ -6582,7 +6582,7 @@
      "raw": "頃得呂睢來電曰",
      "status": "provisional",
      "zh": "頃得呂{督}來電曰：",
-     "fr": "Nous venons de recevoir du dujun Lü un télégramme disant :",
+     "fr": "Nous venons de recevoir du gouverneur militaire Lü un télégramme disant :",
      "note": "睢 (3307) → {督} : 1 chiffre (3308)."
     },
     {
@@ -6638,7 +6638,7 @@
      "raw": "又浙睢已派吳兆蓮君赴日與公接洽",
      "status": "provisional",
      "zh": "又浙{督}已派吳兆蓮君赴日與公接洽，",
-     "fr": "En outre, le dujun du Zhejiang a envoyé M. Wu Zhaolian au Japon prendre contact avec vous ;",
+     "fr": "En outre, le gouverneur militaire du Zhejiang a envoyé M. Wu Zhaolian au Japon prendre contact avec vous ;",
      "note": "吳兆蓮 non identifié."
     },
     {
@@ -10187,7 +10187,7 @@
      "raw": "委民軍中握釣兵者爲郙督",
      "status": "provisional",
      "zh": "委民軍中握{重}兵者爲{都}督；",
-     "fr": "et nommer dujun un chef de l’armée républicaine disposant de forces importantes ;",
+     "fr": "et nommer gouverneur militaire un chef de l’armée républicaine disposant de forces importantes ;",
      "note": "釣 → {重} : 1 chiffre ; 郙 → {都} : contexte."
     },
     {

@@ -22,12 +22,12 @@ FR = f'''<!-- {{"title": "Juin 1916 : ce que disent les télégrammes de Huang X
   <header class="lede">
     <p class="kicker">Histoire · Juin 1916</p>
     <h1>Juin 1916 : ce que disent les télégrammes de Huang Xing</h1>
-    <p class="standfirst">Yuan Shikai meurt le 6 juin 1916. Pendant les dix jours qui suivent, Huang Xing, à Tokyo, et ses amis de Shanghai échangent des télégrammes chiffrés que la police japonaise recopie. Déchiffrés en octobre 2026, ils éclairent une période que l’on connaissait mal : la négociation avec Pékin, l’achat d’armes au Japon pour le Zhejiang et la position japonaise sur les emprunts.</p>
+    <p class="standfirst">Yuan Shikai meurt le 6 juin 1916. Pendant les dix jours qui suivent, Huang Xing, à Tokyo, et ses amis de Shanghai échangent des télégrammes chiffrés que le ministère japonais des Communications fait recopier. Déchiffrés en octobre 2026, ils éclairent une période que l’on connaissait mal : la négociation avec Pékin, l’achat d’armes au Japon pour le Zhejiang et la position japonaise sur les emprunts.</p>
     <p class="byline">Brice Dudout, avec Claude (Anthropic). Octobre 2026.</p>
   </header>
 
   <h2 id="corpus">Un trou dans les archives</h2>
-  <p>Les brouillons des télégrammes de Huang Xing pour mai–octobre 1916, conservés par l’historien Hsueh Chun-tu (薛君度), ont été publiés en Chine sous le titre {Q("黃興等電稿")} : 126 pièces, présentées comme inédites jusque-là{S(29)}. Entre la pièce du 8 juin et celle du 20 juin, elles ne contiennent <strong>rien</strong>. Or les télégrammes interceptés au Japon et déchiffrés ici ({Q("容密")}, {Q("共密")}, {Q("辰密")}) sont datés, pour la plupart, du 8 au 16 juin{S(25, 27)} : ils tombent exactement dans ce trou. Nous n’avons retrouvé aucun de leurs textes dans cette édition ni en ligne ; une vérification dans le recueil {Q("黃興集")} et dans les correspondances de Li Yuanhong reste à faire.</p>
+  <p>Les brouillons des télégrammes de Huang Xing pour mai–octobre 1916, conservés par l’historien Hsueh Chun-tu (薛君度), auteur de <i>Huang Hsing and the Chinese Revolution</i> (1961)<sup class="fn"><a href="sources.html#s33">[33]</a></sup>, ont été publiés en Chine sous le titre {Q("黃興等電稿")} : 126 pièces, présentées comme inédites jusque-là{S(29)}. Entre la pièce du 8 juin et celle du 20 juin, elles ne contiennent <strong>rien</strong>. Or les télégrammes interceptés au Japon et déchiffrés ici ({Q("容密")}, {Q("共密")}, {Q("辰密")}) sont datés, pour la plupart, du 8 au 16 juin{S(25, 27)} : ils tombent exactement dans ce trou. Nous n’avons retrouvé aucun de leurs textes dans cette édition ni en ligne ; une vérification dans le recueil {Q("黃興集")} et dans les correspondances de Li Yuanhong reste à faire.</p>
   <p>L’édition de 1916 confirme aussi le contexte des nôtres : Huang Xing y répond le 20 juin aux télégrammes {Q("寒")} (14) et {Q("洽")} de Li Yuanhong — le premier est {tg("N34")}, que nous lisons en clair ; la pièce du 8 juin, signée Yin Ruli, Ge Jing’en et Huang Fu, annonce la réunion « chez Tang » dont {tg("N24")} donne la suite.</p>
 
   <h2 id="codes">Un code par correspondant</h2>
@@ -42,7 +42,7 @@ FR = f'''<!-- {{"title": "Juin 1916 : ce que disent les télégrammes de Huang X
   <p>À Shanghai, le groupe de Huang Fu raconte la suite ({tg("N24")}) : Li Yuanhong invite les notables à Pékin ; on pense à y envoyer Tang Hualong, Gu Zhongxiu, Zhang Ji et Fan Yuanlian à titre personnel ; puis on décide que Tang Shaoyi et Tang Hualong répondront qu’ils ne viendront pas tant qu’un ordre n’aura pas aboli les lois de Yuan et rétabli la Constitution de 1912. Zhang Guogan, secrétaire général de la présidence, télégraphie que Duan y consent ; Tang Hualong part pour Pékin le soir même. Le 14, Li Yuanhong répond lui-même à Huang Xing ({tg("N34")}) : il rappelle leur combat commun à Wuhan en 1911 ({Q("陽夏同舟")}), lui demande de « le soutenir et de corriger ses erreurs », et promet de consulter le pays sur les « grandes affaires de l’État ». Le 16, Huang Xing met encore en garde contre une manœuvre de Pékin pour réviser la Constitution par des délégués des provinces et contre Duan, qui « reprend les vieilles ruses de Yuan » ({tg("N35")}). La Constitution de 1912 est rétablie le 29 juin.</p>
 
   <h2 id="hunan">Le Hunan : une division pour Li Yuanhong</h2>
-  <p>Les quatre télégrammes {Q("辰密")}, déchiffrés en dernier, vont tous à l’adresse télégraphique du groupe hunanais de Shanghai (Tan Yankai, Chen Jiahui){S(27)}. Le 9 juin, Huang Xing y explique que le télégramme collectif à Li Yuanhong, à Cen Chunxuan et aux provinces est « très difficile à rédiger » : il faut une position unanime, l’accord de l’Armée de protection de la nation, et ne pas paraître opportuniste ; il note que « le Japon reste très attentiste » ({tg("N13")}). Le lendemain, Zhang Xiaozhun propose de donner au nouveau président une force sûre : faire former par Zhao Hengti (趙恆惕), qui « a toujours eu la confiance de Li » et entraîne alors des troupes au Hunan sous le dujun Tang Xiangming, « une division d’élite à la disposition de Li », en passant par Tang Hualong, frère aîné du dujun ; les armes seraient fournies ({tg("N16")}). C’est la traduction pratique du « pas de solution juridique sans force armée » de {tg("N19b")}.</p>
+  <p>Les quatre télégrammes {Q("辰密")}, déchiffrés en dernier, vont tous à l’adresse télégraphique du groupe hunanais de Shanghai (Tan Yankai, Chen Jiahui){S(27)}. Le 9 juin, Huang Xing y explique que le télégramme collectif à Li Yuanhong, à Cen Chunxuan et aux provinces est « très difficile à rédiger » : il faut une position unanime, l’accord de l’Armée de protection de la nation, et ne pas paraître opportuniste ; il note que « le Japon reste très attentiste » ({tg("N13")}). Le lendemain, Zhang Xiaozhun propose de donner au nouveau président une force sûre : faire former par Zhao Hengti (趙恆惕), qui « a toujours eu la confiance de Li » et entraîne alors des troupes au Hunan sous le gouverneur militaire Tang Xiangming, « une division d’élite à la disposition de Li », en passant par Tang Hualong, frère aîné du gouverneur militaire ; les armes seraient fournies ({tg("N16")}). C’est la traduction pratique du « pas de solution juridique sans force armée » de {tg("N19b")}.</p>
 
   <h2 id="autres">Autres éclairages</h2>
   <ul>
@@ -52,7 +52,7 @@ FR = f'''<!-- {{"title": "Juin 1916 : ce que disent les télégrammes de Huang X
     <li>À Tan Renfeng (譚人鳳, 石屛), vétéran hunanais, Huang Xing pose sa condition : « si Li [Yuanhong] gouverne selon la loi, les germes du désordre pourront être arrêtés ; s’il s’en écarte, je ne l’accepterai pas non plus » ({tg("N29")}, 14 juin, en clair). Quatre jours plus tôt, il lui répondait seulement : « pour l’instant, rien à répondre ; j’en suis très confus » ({tg("N15")}, en clair, chiffres pas encore relus).</li>
     <li>Huang Xing soutient l’armée du Shaanxi et pousse les provinces indépendantes à marcher vers le nord ({tg("N04")}, en clair).</li>
     <li>Un canal vers Mukden (奉天), en clair : le 12 juin, un correspondant signé 季 annonce l’opposition au paiement d’une lettre de change n<sup>o</sup> 169, avec trois jours d’annonce dans la presse ({tg("N20")}) ; Tokyo répond que la banque attend un télégramme de la Shōryū ({tg("N31")}). Le 13, « 侃 » promet de rentrer dès que la date de la réunion sera fixée ({tg("N22")}).</li>
-    <li>Les intermédiaires japonais : le consul Koike et le consul général Ariyoshi ({tg("N30")}), Tanaka et Aoki ({tg("N23")}) {unc("— identifications probables, non démontrées")}.</li>
+    <li>Les intermédiaires japonais : Koike (sans doute Koike Chōzō, directeur des affaires politiques du ministère japonais des Affaires étrangères) et le consul Ariyoshi (sans doute Ariyoshi Akira, consul général à Shanghai) ({tg("N30")}), Tanaka et Aoki ({tg("N23")}) {unc("— identifications probables, non démontrées")}.</li>
   </ul>
 
   <h2 id="limites">Limites</h2>
@@ -65,12 +65,12 @@ EN = f'''<!-- {{"title": "June 1916: what Huang Xing’s telegrams say", "descri
   <header class="lede">
     <p class="kicker">History · June 1916</p>
     <h1>June 1916: what Huang Xing’s telegrams say</h1>
-    <p class="standfirst">Yuan Shikai died on 6 June 1916. In the ten days that followed, Huang Xing in Tokyo and his friends in Shanghai exchanged cipher telegrams that the Japanese police copied. Deciphered in October 2026, they shed light on a little-known period: the bargaining with Beijing, the purchase of Japanese arms for Zhejiang, and Japan’s position on loans.</p>
+    <p class="standfirst">Yuan Shikai died on 6 June 1916. In the ten days that followed, Huang Xing in Tokyo and his friends in Shanghai exchanged cipher telegrams that the Japanese Ministry of Communications had copied. Deciphered in October 2026, they shed light on a little-known period: the bargaining with Beijing, the purchase of Japanese arms for Zhejiang, and Japan’s position on loans.</p>
     <p class="byline">Brice Dudout, with Claude (Anthropic). October 2026.</p>
   </header>
 
   <h2 id="corpus">A gap in the record</h2>
-  <p>The drafts of Huang Xing’s telegrams for May–October 1916, kept by the historian Hsueh Chun-tu (薛君度), were published in China as {Q("黃興等電稿")}: 126 pieces, described as previously unpublished{S(29)}. Between the piece of 8 June and that of 20 June they contain <strong>nothing</strong>. The telegrams intercepted in Japan and deciphered here ({Q("容密")}, {Q("共密")}, {Q("辰密")}) are mostly dated 8 to 16 June{S(25, 27)}: they fall exactly into that gap. We found none of their texts in that edition or online; the {Q("黃興集")} collection and Li Yuanhong’s correspondence still have to be checked.</p>
+  <p>The drafts of Huang Xing’s telegrams for May–October 1916, kept by the historian Hsueh Chun-tu (薛君度), author of <i>Huang Hsing and the Chinese Revolution</i> (1961)<sup class="fn"><a href="sources.html#s33">[33]</a></sup>, were published in China as {Q("黃興等電稿")}: 126 pieces, described as previously unpublished{S(29)}. Between the piece of 8 June and that of 20 June they contain <strong>nothing</strong>. The telegrams intercepted in Japan and deciphered here ({Q("容密")}, {Q("共密")}, {Q("辰密")}) are mostly dated 8 to 16 June{S(25, 27)}: they fall exactly into that gap. We found none of their texts in that edition or online; the {Q("黃興集")} collection and Li Yuanhong’s correspondence still have to be checked.</p>
   <p>The edition also confirms their context: on 20 June Huang Xing answers Li Yuanhong’s telegrams {Q("寒")} (14th) and {Q("洽")} — the first is {tg("N34")}, which we read in clear; the piece of 8 June, signed Yin Ruli, Ge Jing’en and Huang Fu, announces the meeting “at Tang’s house” whose sequel is {tg("N24")}.</p>
 
   <h2 id="codes">One code per correspondent</h2>
@@ -95,7 +95,7 @@ EN = f'''<!-- {{"title": "June 1916: what Huang Xing’s telegrams say", "descri
     <li>To Tan Renfeng (譚人鳳, 石屛), a Hunanese veteran, Huang Xing sets his condition: “if Li [Yuanhong] governs according to the law, the seeds of disorder can be checked; should he depart from it, I will not accept it either” ({tg("N29")}, 14 June, in clear). Four days earlier he had only answered: “for the moment I have nothing to answer; I am deeply sorry” ({tg("N15")}, in clear, digits not yet re-read).</li>
     <li>Huang Xing backs the Shaanxi army and urges the independent provinces to march north ({tg("N04")}, in clear).</li>
     <li>A channel to Mukden (奉天), in clear: on 12 June a correspondent signing 季 announces that payment of bill of exchange no. 169 is being stopped, with three days of notices in the press ({tg("N20")}); Tokyo replies that the bank is waiting for a telegram from the Shōryū ({tg("N31")}). On the 13th, “侃” promises to return as soon as the date of the meeting is fixed ({tg("N22")}).</li>
-    <li>Japanese go-betweens: Consul Koike and Consul General Ariyoshi ({tg("N30")}), Tanaka and Aoki ({tg("N23")}) {unc("— probable identifications, not proven")}.</li>
+    <li>Japanese go-betweens: Koike (probably Koike Chōzō, director of political affairs at the Japanese Foreign Ministry) and Consul Ariyoshi (probably Ariyoshi Akira, consul general in Shanghai) ({tg("N30")}), Tanaka and Aoki ({tg("N23")}) {unc("— probable identifications, not proven")}.</li>
   </ul>
 
   <h2 id="limites">Limits</h2>
@@ -108,19 +108,19 @@ HANT = f'''<!-- {{"title": "1916年6月：黃興電報所見", "description": "2
   <header class="lede">
     <p class="kicker">歷史·1916年6月</p>
     <h1>1916年6月：黃興電報所見</h1>
-    <p class="standfirst">1916年6月6日袁世凱死。其後十日間，在東京的黃興與上海友人往來密電，為日本警察抄錄。這些電報於2026年10月破譯，照亮了一段鮮為人知的時期：與北京的交涉、為浙江在日本購械，以及日本對借款的態度。</p>
+    <p class="standfirst">1916年6月6日袁世凱死。其後十日間，在東京的黃興與上海友人往來密電，由日本遞信省抄錄。這些電報於2026年10月破譯，照亮了一段鮮為人知的時期：與北京的交涉、為浙江在日本購械，以及日本對借款的態度。</p>
     <p class="byline">Brice Dudout，與 Claude（Anthropic）合作。2026年10月。</p>
   </header>
 
   <h2 id="corpus">檔案中的空白</h2>
-  <p>黃興1916年5月至10月的電稿，由薛君度保存，後以《黃興等電稿》為題在中國發表，共126件，稱此前從未發表{S(29)}。其中6月8日一件與6月20日一件之間<strong>別無他件</strong>。而本站破譯的日本截獲電報（容密、共密、辰密）大多在6月8日至16日之間{S(25, 27)}，恰好填補此一空白。我們在該書及網上均未找到其電文；《黃興集》與黎元洪函電尚待查核。</p>
+  <p>黃興1916年5月至10月的電稿，由薛君度（著有 <i>Huang Hsing and the Chinese Revolution</i>，1961<sup class="fn"><a href="sources.html#s33">[33]</a></sup>）保存，後以《黃興等電稿》為題在中國發表，共126件，稱此前從未發表{S(29)}。其中6月8日一件與6月20日一件之間<strong>別無他件</strong>。而本站破譯的日本截獲電報（容密、共密、辰密）大多在6月8日至16日之間{S(25, 27)}，恰好填補此一空白。我們在該書及網上均未找到其電文；《黃興集》與黎元洪函電尚待查核。</p>
   <p>該書亦印證其背景：6月20日黃興覆黎元洪「寒」（十四日）、「洽」兩電——前者即{tg("N34")}，本站可直接讀出；6月8日殷汝驪、葛敬恩、黃郛來電提及「唐宅會議」，其後續見{tg("N24")}。</p>
 
   <h2 id="codes">一位通信者一種密碼</h2>
   <p>已發表的電稿在每電之首註明所用密碼之名：致湖南曾繼梧用「辰密」，李書城、陳嘉會用「共密」，譚延闓用「安密」，彭允彝用「嚴密」等{S(29)}。截獲電報紙上的明文前綴（容密、共密、辰密、和密、乾密）因此是分配給各通信者的密碼本名稱。這解釋了為何各系統各有其密鑰，也解釋了2026年10月找到的「辰密」密鑰為何與另外兩種不同：它是將電碼本身重新排列（見<a href="chenmi.html">辰密</a>頁面）。</p>
 
   <h2 id="japon">日本：軍械、借款與條件</h2>
-  <p>張孝準（日本陸軍士官學校出身，在黃興身邊）的容密電報詳述為浙江向日本訂購軍械：浙江督軍呂公望5月6日就任；步槍約萬枝，山砲十餘門，另有機槍（{tg("N02")}、{tg("N12")}）；每門、每挺彈藥數（{tg("N21")}）；代價准於「六月三十日以前」付清（{tg("N36")}）。經費來自經手人「芳川」所提百萬借款（{tg("N12")}）及肇慶軍務院五百萬借款（{tg("N02")}）。浙江以烟捐（全年約二十八萬及十四萬）作抵押，認為酒捐（約九十萬）不宜（{tg("N25")}），並派吳兆蓮赴日（{tg("N25")}、{tg("N36")}）。</p>
+  <p>張孝準（日本陸軍士官學校出身，在黃興身邊）的容密電報詳述為浙江向日本訂購軍械：浙江都督呂公望5月6日就任；步槍約萬枝，山砲十餘門，另有機槍（{tg("N02")}、{tg("N12")}）；每門、每挺彈藥數（{tg("N21")}）；代價准於「六月三十日以前」付清（{tg("N36")}）。經費來自經手人「芳川」所提百萬借款（{tg("N12")}）及肇慶軍務院五百萬借款（{tg("N02")}）。浙江以烟捐（全年約二十八萬及十四萬）作抵押，認為酒捐（約九十萬）不宜（{tg("N25")}），並派吳兆蓮赴日（{tg("N25")}、{tg("N36")}）。</p>
   <p>尤其重要的是，黃興兩次表示日本當局已決定非南北統一不借款於北京政府（{tg("N17")}，6月10日；{tg("N19b")}，6月11日）{S(25, 27)}。然而6月20日他致電軍務院稱「款事不成，實日當局意存觀望」{S(29)}：6月的承諾並不足夠。{unc("「芳川」與吳兆蓮的身分尚未確定。")}</p>
 
   <h2 id="constitution">恢復元年約法</h2>
@@ -138,7 +138,7 @@ HANT = f'''<!-- {{"title": "1916年6月：黃興電報所見", "description": "2
     <li>黃興致湘籍老同志譚人鳳（石屛），表明條件：「黎公若能依法圖治，亂萌可遏；有違此旨，興亦弗承」（{tg("N29")}，6月14日，明碼）。四天前他只覆以「刻無以應，愧甚」（{tg("N15")}，明碼，數字尚未複讀）。</li>
     <li>黃興支持陝軍，並促獨立各省北伐（{tg("N04")}，明碼）。</li>
     <li>通往奉天的明碼電報：6月12日，署名「季」者告知第一六九號匯票已請停付，並登報三日（{tg("N20")}）；東京覆稱銀行須待正隆來電（{tg("N31")}）。13日，「侃」說俟確定開會卽歸（{tg("N22")}）。</li>
-    <li>日方中介：小池領事、有吉總領事（{tg("N30")}），田中、青木（{tg("N23")}）{unc("——可能的比定，尚未證實")}。</li>
+    <li>日方中介：小池（應為外務省政務局長小池張造）、有吉領事（應為上海總領事有吉明）（{tg("N30")}），田中、青木（{tg("N23")}）{unc("——可能的比定，尚未證實")}。</li>
   </ul>
 
   <h2 id="limites">局限</h2>
@@ -151,7 +151,7 @@ JA = f'''<!-- {{"title": "1916年6月：黄興の電報が語ること", "descri
   <header class="lede">
     <p class="kicker">歴史・1916年6月</p>
     <h1>1916年6月：黄興の電報が語ること</h1>
-    <p class="standfirst">1916年6月6日、袁世凱が死去した。その後の十日間、東京の黄興と上海の同志は暗号電報を交わし、日本の警察がそれを写し取った。2026年10月に解読されたこれらの電報は、北京との交渉、浙江のための日本での武器購入、借款をめぐる日本の態度という、あまり知られていない時期を照らし出す。</p>
+    <p class="standfirst">1916年6月6日、袁世凱が死去した。その後の十日間、東京の黄興と上海の同志は暗号電報を交わし、日本の逓信省がそれを書き写させた。2026年10月に解読されたこれらの電報は、北京との交渉、浙江のための日本での武器購入、借款をめぐる日本の態度という、あまり知られていない時期を照らし出す。</p>
     <p class="byline">Brice Dudout、Claude（Anthropic）との共同作業。2026年10月。</p>
   </header>
 
@@ -163,7 +163,7 @@ JA = f'''<!-- {{"title": "1916年6月：黄興の電報が語ること", "descri
   <p>公刊された電稿は各電の冒頭に使用した暗号の名を記している。湖南の曾継梧には「辰密」、李書城・陳嘉会には「共密」、譚延闓には「安密」、彭允彝には「厳密」などである{S(29)}。傍受された用紙の平文の前置き（容密・共密・辰密・和密・乾密）は、通信相手ごとに割り当てられた暗号書の名なのである。各系統が独自の鍵を持つこと、そして2026年10月に見つかった「辰密」の鍵が他の二つと似ず、電碼そのものを並べ替えたものであること（<a href="chenmi.html">辰密</a>のページ参照）は、これで説明がつく。</p>
 
   <h2 id="japon">日本：武器、借款、そして条件</h2>
-  <p>黄興のそばにいた張孝準（陸軍士官学校出身）の容密電報は、5月6日に就任した浙江督軍呂公望のための日本製武器の注文を詳しく伝える。小銃約一万挺、山砲十余門、機関銃（{tg("N02")}、{tg("N12")}）、一門・一挺あたりの弾薬数（{tg("N21")}）、代金は「6月30日までに」支払うとの約束（{tg("N36")}）。資金は仲介者「芳川」の提示する百万の借款（{tg("N12")}）と、肇慶軍務院の五百万の借款（{tg("N02")}）による。浙江は煙税（年約28万と14万）を担保とし、酒税（約90万）は適当でないとして（{tg("N25")}）、呉兆蓮を日本に派遣した（{tg("N25")}、{tg("N36")}）。</p>
+  <p>黄興のそばにいた張孝準（陸軍士官学校出身）の容密電報は、5月6日に就任した浙江都督呂公望のための日本製武器の注文を詳しく伝える。小銃約一万挺、山砲十余門、機関銃（{tg("N02")}、{tg("N12")}）、一門・一挺あたりの弾薬数（{tg("N21")}）、代金は「6月30日までに」支払うとの約束（{tg("N36")}）。資金は仲介者「芳川」の提示する百万の借款（{tg("N12")}）と、肇慶軍務院の五百万の借款（{tg("N02")}）による。浙江は煙税（年約28万と14万）を担保とし、酒税（約90万）は適当でないとして（{tg("N25")}）、呉兆蓮を日本に派遣した（{tg("N25")}、{tg("N36")}）。</p>
   <p>とりわけ黄興は二度にわたり、日本当局が南北統一まで北京政府に借款しないと決めたと述べている（{tg("N17")}、6月10日、{tg("N19b")}、6月11日）{S(25, 27)}。しかし6月20日、彼は軍務院に「款事成らず、実に日本当局の観望による」と打電している{S(29)}。6月の約束だけでは足りなかった。{unc("「芳川」と呉兆蓮の身元は確定していない。")}</p>
 
   <h2 id="constitution">元年約法の回復</h2>
@@ -171,7 +171,7 @@ JA = f'''<!-- {{"title": "1916年6月：黄興の電報が語ること", "descri
   <p>上海の黄郛らはその後の経過を伝える（{tg("N24")}）。黎元洪は上海の名士を北京に招き、湯化龍・谷鍾秀・張継・范源濂を個人名義で派遣する案が出たが、結局、唐紹儀と湯化龍が「袁逆の偽法を取り消し元年約法の遵守を命じないかぎり北京には入らない」と返電することになった。総統府秘書長の張国淦は段の同意を北京から伝え、湯化龍はその晩北京へ向かった。14日、黎元洪自身が黄興に返電した（{tg("N34")}）。1911年の武漢での共闘（「陽夏同舟」）に触れ、「左提右挈、糾繆縄愆」を求め、国家の根本大計を国民に諮ると約した。16日にも黄興は、各省代表に約法を議させる北京の策と、「袁の故智を襲う」段への警戒を説いている（{tg("N35")}）。元年約法は6月29日に回復された。</p>
 
   <h2 id="hunan">湖南：黎元洪のための一個師</h2>
-  <p>最後に解読した{Q("辰密")}電報4通は、すべて上海の湖南派（譚延闓・陳嘉会）の電信あて名に送られている{S(27)}。6月9日、黄興は黎元洪・岑春煊・各省あての連名電が「頗る筆を著け難い」と述べる。主張を一致させ、護国軍の同意を得、機会主義と見られてはならない。また「日本の態度は頗る観望的」と記す（{tg("N13")}）。翌日、張孝準は新大総統に確かな武力を与える案を出す。湖南督軍湯薌銘の兄湯化龍を通じて、「もとより黎公の信頼を受け」、湯督のもとで兵を練っている趙恒惕に「精兵一個師を迅速に練らせ、黎公の指揮に備える」。武器は全力で用意する（{tg("N16")}）。{tg("N19b")}の「武力の後ろ盾なくして法律上の解決は無効」の具体策である。</p>
+  <p>最後に解読した{Q("辰密")}電報4通は、すべて上海の湖南派（譚延闓・陳嘉会）の電信あて名に送られている{S(27)}。6月9日、黄興は黎元洪・岑春煊・各省あての連名電が「頗る筆を著け難い」と述べる。主張を一致させ、護国軍の同意を得、機会主義と見られてはならない。また「日本の態度は頗る観望的」と記す（{tg("N13")}）。翌日、張孝準は新大総統に確かな武力を与える案を出す。湖南都督湯薌銘の兄湯化龍を通じて、「もとより黎公の信頼を受け」、湯督のもとで兵を練っている趙恒惕に「精兵一個師を迅速に練らせ、黎公の指揮に備える」。武器は全力で用意する（{tg("N16")}）。{tg("N19b")}の「武力の後ろ盾なくして法律上の解決は無効」の具体策である。</p>
 
   <h2 id="autres">その他</h2>
   <ul>
@@ -181,7 +181,7 @@ JA = f'''<!-- {{"title": "1916年6月：黄興の電報が語ること", "descri
     <li>湖南の古参譚人鳳（石屛）にあてて、黄興は条件を示す。「黎公がもし法によって治めるなら乱の芽は抑えられよう。この趣旨に背くなら興もまた承服しない」（{tg("N29")}、6月14日、平文）。その4日前には「目下お答えするすべがなく、まことに恐縮」とだけ返していた（{tg("N15")}、平文、数字は未再読）。</li>
     <li>黄興は陝西軍を支持し、独立各省に北伐を促した（{tg("N04")}、平文）。</li>
     <li>奉天との平文電報：6月12日、「季」と署名する相手が、為替手形第169号の支払い停止と三日間の新聞公告を伝え（{tg("N20")}）、東京は、銀行は正隆からの電報を待っていると答える（{tg("N31")}）。13日には「侃」が、会の日取りが決まればすぐ帰ると伝える（{tg("N22")}）。</li>
-    <li>日本側の仲介者：小池領事と有吉総領事（{tg("N30")}）、田中と青木（{tg("N23")}）{unc("——推定であり、証明されていない")}。</li>
+    <li>日本側の仲介者：小池（おそらく外務省政務局長の小池張造）と有吉領事（上海総領事の有吉明か）（{tg("N30")}）、田中と青木（{tg("N23")}）{unc("——推定であり、証明されていない")}。</li>
   </ul>
 
   <h2 id="limites">限界</h2>

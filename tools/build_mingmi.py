@@ -24,8 +24,8 @@ T = {
   h2='Une autre lecture de la clé : un livre 明密 renuméroté (S. Tomokiyo)',
   credit=f'<b>Cette interprétation est due à S. Tomokiyo</b> (<a href="{URL}">Cryptiana</a>, 23 octobre 2026){SRC}. '
          'Il propose que l’employé n’ait fait aucun calcul : il disposait d’un exemplaire du code « 明密 » dont les numéros de '
-         'pages, de colonnes et de lignes avaient été réécrits à la main pour l’usage secret (密) ; il a illustré chaque clé sur '
-         'une édition de juin 1916 du 明密碼電報書 qu’il possède. Nos formules décrivent donc la même table par le calcul.',
+         'pages, de colonnes et de lignes avaient été réécrits à la main pour l’usage secret (密) ; il a illustré chaque clé par un schéma de page '
+         'renumérotée. Nos formules décrivent donc la même table par le calcul.',
   check='Contrôle : pour les 10 000 valeurs de groupe, la clé publiée se décompose exactement en page (deux premiers '
         'chiffres), colonne (dizaine) et ligne (unité), sans retenue résiduelle (<a href="' + CODE + '">mingmi.py</a>). '
         'Dans le livre, chaque colonne contient xxx1 à xxx9 puis, en bas, xxx0 : c’est ce que nos « retenues » traduisaient.',
@@ -47,8 +47,8 @@ T = {
   h2='Another reading of the key: a renumbered 明密 codebook (S. Tomokiyo)',
   credit=f'<b>This interpretation is due to S. Tomokiyo</b> (<a href="{URL}">Cryptiana</a>, 23 October 2026){SRC}. '
          'He suggests that the clerk did no arithmetic: he used a copy of the “明密” code whose page, column and row numbers '
-         'had been rewritten by hand for secret (密) use; he illustrated each key on a June 1916 edition of the 明密碼電報書 '
-         'in his possession. Our formulae describe the same table by calculation.',
+         'had been rewritten by hand for secret (密) use; he illustrated each key with a diagram '
+         'of a renumbered page. Our formulae describe the same table by calculation.',
   check='Check: for all 10,000 group values, the published key splits exactly into page (first two digits), column (tens) '
         'and row (units), with no residual carry (<a href="' + CODE + '">mingmi.py</a>). In the book each column holds xxx1 '
         'to xxx9 and then, at the bottom, xxx0: this is what our “carries” expressed.',
@@ -68,7 +68,7 @@ T = {
   h2='鍵のもう一つの読み方：番号を付け替えた明密電碼本（S. Tomokiyo）',
   credit=f'<b>この解釈は S. Tomokiyo 氏による</b>（<a href="{URL}">Cryptiana</a>、2026年10月23日）{SRC}。'
          '電信係は計算をせず、秘密用（密）にページ・列・行の番号を手書きで付け替えた「明密」電碼本を使ったという提案で、'
-         '同氏所蔵の1916年6月版『明密碼電報書』上で各鍵を図示している。我々の式は同じ表を計算で記述したものである。',
+         '各鍵を番号付け替え後のページの図で示している。我々の式は同じ表を計算で記述したものである。',
   check='検証：10,000通りの数字群すべてについて、公開した鍵はページ（上2桁）・列（十の位）・行（一の位）に'
         '繰り上がりなしで正確に分解できる（<a href="' + CODE + '">mingmi.py</a>）。電碼本の各列は xxx1〜xxx9 の後、'
         '最下段に xxx0 を置く。我々の「繰り上がり」はこの配置を表していた。',
@@ -86,8 +86,8 @@ T = {
  'zh-hans': dict(
   h2='密钥的另一种读法：重新编号的明密电码本（S. Tomokiyo）',
   credit=f'<b>这一解释出自 S. Tomokiyo</b>（<a href="{URL}">Cryptiana</a>，2026年10月23日）{SRC}。'
-         '他认为电报员并未计算，而是使用一本为密用而手写改编页码、列号和行号的“明密”电码本；他在自藏的1916年6月版'
-         '《明密码电报书》上逐一图示了各密钥。我们的公式只是用计算来描述同一张表。',
+         '他认为电报员并未计算，而是使用一本为密用而手写改编页码、列号和行号的“明密”电码本；他以重新编号后的'
+         '页面示意图逐一图示了各密钥。我们的公式只是用计算来描述同一张表。',
   check='验证：对全部10,000个数字组，已发表的密钥都可无残余进位地精确分解为页（前两位）、列（十位）和行（个位）'
         '（<a href="' + CODE + '">mingmi.py</a>）。电码本每列先列 xxx1 至 xxx9，最下一格为 xxx0：我们所说的“进位”即此排法。',
   digit='写出的数字', col='列', row='行（1–10）',
@@ -103,8 +103,8 @@ T = {
  'zh-hant': dict(
   h2='密鑰的另一種讀法：重新編號的明密電碼本（S. Tomokiyo）',
   credit=f'<b>這一解釋出自 S. Tomokiyo</b>（<a href="{URL}">Cryptiana</a>，2026年10月23日）{SRC}。'
-         '他認為電報員並未計算，而是使用一本為密用而手寫改編頁碼、列號和行號的「明密」電碼本；他在自藏的1916年6月版'
-         '《明密碼電報書》上逐一圖示了各密鑰。我們的公式只是用計算來描述同一張表。',
+         '他認為電報員並未計算，而是使用一本為密用而手寫改編頁碼、列號和行號的「明密」電碼本；他以重新編號後的'
+         '頁面示意圖逐一圖示了各密鑰。我們的公式只是用計算來描述同一張表。',
   check='驗證：對全部10,000個數字組，已發表的密鑰都可無殘餘進位地精確分解為頁（前兩位）、列（十位）和行（個位）'
         '（<a href="' + CODE + '">mingmi.py</a>）。電碼本每列先列 xxx1 至 xxx9，最下一格為 xxx0：我們所說的「進位」即此排法。',
   digit='寫出的數字', col='列', row='行（1–10）',

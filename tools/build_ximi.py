@@ -24,7 +24,7 @@ FR = f'''<!-- {{"title": "Les livres X密 : un code par correspondant", "descrip
   </header>
 
   <h2 id="idee">L’idée de Satoshi Tomokiyo</h2>
-  <p>Nous avions décrit nos trois clés numériques par des formules : une soustraction pour {Q('共密')}, des chiffres substitués puis une addition pour {Q('容密')}, des pages comptées à rebours sans zéro pour {Q('辰密')}. Le 23 octobre 2026, Satoshi Tomokiyo (site Cryptiana) a proposé de les relire comme l’employé de 1916 s’en servait : avec un exemplaire du code télégraphique « {Q('明密')} » dont on avait réécrit à la main les numéros de pages, de colonnes et de lignes{S(22)}. Il l’a montré sur un exemplaire de juin 1916 qu’il possède.</p>
+  <p>Nous avions décrit nos trois clés numériques par des formules : une soustraction pour {Q('共密')}, des chiffres substitués puis une addition pour {Q('容密')}, des pages comptées à rebours sans zéro pour {Q('辰密')}. Le 23 octobre 2026, Satoshi Tomokiyo (site Cryptiana) a proposé de les relire comme l’employé de 1916 s’en servait : avec un exemplaire du code télégraphique « {Q('明密')} » dont on avait réécrit à la main les numéros de pages, de colonnes et de lignes{S(22)}. Il l’a montré sur des schémas de pages renumérotées.</p>
   <p>Nous l’avons vérifié : pour les 10 000 groupes possibles, nos trois clés se ramènent exactement à trois renumérotations, une pour les pages, une pour les colonnes, une pour les lignes. Il ne reste aucune retenue : ce que nous appelions « retenue » n’était que le caractère xxx0, rangé au bas de la colonne précédente. Une seule page divergeait, et le seul groupe concerné, dans {tg('N25')}, est en fait une inversion de deux chiffres. Corrigé, il donne {Q('一切')}. Chaque page de clé du site renvoie désormais à son idée.</p>
 
   <h2 id="correspondants">Un livre par correspondant</h2>
@@ -32,7 +32,7 @@ FR = f'''<!-- {{"title": "Les livres X密 : un code par correspondant", "descrip
   <p>Son idée explique ce système. Chaque correspondant recevait le même livre imprimé, mais avec ses propres numéros, réécrits à la main. Distribuer une clé ne coûtait qu’un exemplaire et quelques heures de copie. En contrepartie, tout le secret tenait dans cette renumérotation : une fois le principe compris, chaque livre se casse comme les autres.</p>
 
   <h2 id="qianmi">{Q('乾密')} : le télégramme du lendemain</h2>
-  <p>Nous avons donc appliqué le modèle aux télégrammes « X密 » encore illisibles, avec des contrôles fixés avant le calcul. L’un d’eux s’ouvre : <a href="qianmi.html">N09</a>, préfixé {Q('乾密')}, parti de la maison de Huang Xing à Tokyo (青山南町三ノ五三). La copie japonaise n’est pas datée, mais elle est rangée entre les télégrammes du 6 et du 9 juin{S(27)}.</p>
+  <p>Nous avons donc appliqué le modèle aux télégrammes « X密 » encore illisibles, avec des contrôles fixés avant le calcul. L’un d’eux s’ouvre : <a href="qianmi.html">N09</a>, préfixé {Q('乾密')}, parti de la maison de Huang Xing à Tokyo (青山南町三ノ五三). La copie japonaise n’est pas datée, mais elle est rangée après des télégrammes du 6 juin et avant ceux du 8 juin ; elle annonce la mort de Yuan (6 juin) : date probable, entre le 6 et le 9 juin{S(27)}.</p>
   <blockquote><p>{Q('袁死。此間態度未變，候交涉有望，再電告。興。')}<br>« Yuan est mort. Ici, l’attitude n’a pas changé ; j’attendrai que les négociations soient en bonne voie pour télégraphier de nouveau. Xing. »</p></blockquote>
   <p>C’est la première réaction de Huang Xing que nous ayons à la mort de Yuan Shikai, le 6 juin. Elle est sobre : la nouvelle ne change rien à Tokyo, et il ne relancera ses correspondants qu’avec du concret. Les « négociations » sont sans doute celles que racontent les télégrammes {Q('容密')} : des armes et des emprunts au Japon pour les provinces soulevées. La suite confirme ce jugement. Le 9 juin, dans {tg('N13')}, il écrit que « le Japon reste très attentiste » ; le 10, dans {tg('N17')}, que les autorités japonaises ne prêteront pas à Pékin avant l’unification du Nord et du Sud.</p>
   <p>L’adresse, en clair, demande de transmettre à « Ma et Geng, mes deux frères ». Ils ne sont pas identifiés. Pour Geng, une piste : dans une lettre du 1er juin 1916 publiée avec les brouillons, Sun Hongyi dit s’être concerté avec Zhang Ji, Bo Wenwei, {unc('耿鶴生')} et He Chengjun (何成濬), « hommes du parti qui ont des forces »{S(29)}. Le destinataire japonais, ジヨンシヨウ, habite comme le groupe hunanais l’avenue Joffre (霞飛路) de la concession française.</p>
@@ -62,7 +62,7 @@ EN = f'''<!-- {{"title": "The X密 books: one code per correspondent", "descript
   </header>
 
   <h2 id="idee">Satoshi Tomokiyo’s idea</h2>
-  <p>We had described our three numeric keys with formulae: a subtraction for {Q('共密')}, substituted digits plus an addition for {Q('容密')}, pages counted backwards without zeros for {Q('辰密')}. On 23 October 2026 Satoshi Tomokiyo (Cryptiana website) proposed reading them as the 1916 clerk used them: with a copy of the “{Q('明密')}” telegraph code whose page, column and row numbers had been rewritten by hand{S(22)}. He showed it on a June 1916 copy in his possession.</p>
+  <p>We had described our three numeric keys with formulae: a subtraction for {Q('共密')}, substituted digits plus an addition for {Q('容密')}, pages counted backwards without zeros for {Q('辰密')}. On 23 October 2026 Satoshi Tomokiyo (Cryptiana website) proposed reading them as the 1916 clerk used them: with a copy of the “{Q('明密')}” telegraph code whose page, column and row numbers had been rewritten by hand{S(22)}. He showed it with diagrams of renumbered pages.</p>
   <p>We checked it: over all 10,000 possible groups, our three keys reduce exactly to three renumberings, one for pages, one for columns, one for rows. No carry is left: what we called a “carry” was only the xxx0 character, placed at the foot of the previous column. Only one page diverged, and the one group concerned, in {tg('N25')}, is in fact two swapped digits. Corrected, it gives {Q('一切')}. Every key page on the site now points to his idea.</p>
 
   <h2 id="correspondants">One book per correspondent</h2>
@@ -70,7 +70,7 @@ EN = f'''<!-- {{"title": "The X密 books: one code per correspondent", "descript
   <p>His idea explains the system. Each correspondent received the same printed book, but with his own numbers, rewritten by hand. Handing out a key cost only one copy and a few hours of copying. In return, all the secrecy lay in that renumbering: once the principle is understood, each book breaks like the others.</p>
 
   <h2 id="qianmi">{Q('乾密')}: the telegram of the day after</h2>
-  <p>So we applied the model to the “X密” telegrams that were still unreadable, with controls fixed before computing. One of them opens: <a href="qianmi.html">N09</a>, prefixed {Q('乾密')}, sent from Huang Xing’s house in Tokyo (青山南町三ノ五三). The Japanese copy is undated, but it is filed between the telegrams of 6 and 9 June{S(27)}.</p>
+  <p>So we applied the model to the “X密” telegrams that were still unreadable, with controls fixed before computing. One of them opens: <a href="qianmi.html">N09</a>, prefixed {Q('乾密')}, sent from Huang Xing’s house in Tokyo (青山南町三ノ五三). The Japanese copy is undated, but it is filed after telegrams of 6 June and before those of 8 June; it reports Yuan’s death (6 June): probable date, between 6 and 9 June{S(27)}.</p>
   <blockquote><p>{Q('袁死。此間態度未變，候交涉有望，再電告。興。')}<br>“Yuan is dead. Here the attitude has not changed; I shall wait until the negotiations look promising and cable again. Xing.”</p></blockquote>
   <p>This is the first reaction of Huang Xing to Yuan Shikai’s death (6 June) that we have. It is sober: the news changes nothing in Tokyo, and he will contact his correspondents again only with something concrete. The “negotiations” are probably those told in the {Q('容密')} telegrams: arms and loans in Japan for the provinces in revolt. What follows bears this out. On 9 June, in {tg('N13')}, he writes that “Japan is still waiting and seeing”; on the 10th, in {tg('N17')}, that the Japanese authorities will not lend to Beijing before North and South are unified.</p>
   <p>The address, in clear, asks for the message to be passed to “Ma and Geng, my two brothers”. They are not identified. For Geng, one lead: in a letter of 1 June 1916 published with the drafts, Sun Hongyi says he conferred with Zhang Ji, Bo Wenwei, {unc('耿鶴生')} and He Chengjun (何成濬), “men of the party who have forces”{S(29)}. The Japanese addressee, ジヨンシヨウ, lives, like the Hunanese group, on Avenue Joffre (霞飛路) in the French concession.</p>
@@ -100,7 +100,7 @@ HANT = f'''<!-- {{"title": "X密電碼本：一人一本", "description": "2026�
   </header>
 
   <h2 id="idee">Satoshi Tomokiyo的構想</h2>
-  <p>我們原以公式描述三種數字密鑰：{Q('共密')}用減法，{Q('容密')}先換數字再加常數，{Q('辰密')}以不含零的數倒數編頁。2026年10月23日，Satoshi Tomokiyo（Cryptiana網站）提出按1916年電報員的用法來讀：用一本頁、列、行編號都經手寫改過的「{Q('明密')}」電碼本{S(22)}。他以自藏的1916年6月版加以圖示。</p>
+  <p>我們原以公式描述三種數字密鑰：{Q('共密')}用減法，{Q('容密')}先換數字再加常數，{Q('辰密')}以不含零的數倒數編頁。2026年10月23日，Satoshi Tomokiyo（Cryptiana網站）提出按1916年電報員的用法來讀：用一本頁、列、行編號都經手寫改過的「{Q('明密')}」電碼本{S(22)}。他以重新編號的頁面示意圖加以圖示。</p>
   <p>我們作了驗證：在全部10,000個可能的組上，三種密鑰都精確地歸結為三種重新編號：頁、列、行各一。沒有剩餘的進位：我們所說的「進位」，只是排在前一列底端的xxx0字。唯一不合的一頁，涉及{tg('N25')}中的一組，其實是兩位數字互倒；改正後得「{Q('一切')}」。本站每個密鑰頁面都已註明他的構想。</p>
 
   <h2 id="correspondants">一人一本</h2>
@@ -108,7 +108,7 @@ HANT = f'''<!-- {{"title": "X密電碼本：一人一本", "description": "2026�
   <p>他的構想解釋了這一制度：每位通訊者拿到同一本印刷的電碼本，只是編號各自手寫改過。分發一把密鑰，只需一本書和幾小時的抄寫；代價是全部機密都在這重新編號上——原理一旦明白，每一本都能同樣破解。</p>
 
   <h2 id="qianmi">{Q('乾密')}：袁死之後的電報</h2>
-  <p>於是我們把這一模型用於尚未讀出的「X密」電報，計算前即定下對照規程。其中一封打開了：<a href="qianmi.html">N09</a>，前綴{Q('乾密')}，自黃興東京寓所（青山南町三ノ五三）發出。日方抄件無日期，但夾在6日與9日的電報之間{S(27)}。</p>
+  <p>於是我們把這一模型用於尚未讀出的「X密」電報，計算前即定下對照規程。其中一封打開了：<a href="qianmi.html">N09</a>，前綴{Q('乾密')}，自黃興東京寓所（青山南町三ノ五三）發出。日方抄件無日期，但排在6日的電報之後、8日的電報之前，並提及袁之死（6日）：推定日期在6日至9日之間{S(27)}。</p>
   <blockquote><p>{Q('袁死。此間態度未變，候交涉有望，再電告。興。')}</p></blockquote>
   <p>這是我們所見黃興對袁世凱之死（6月6日）的第一個反應，語氣冷靜：消息並未改變東京的情勢，有了實際結果才再聯絡。所說「交涉」，大概就是{Q('容密')}電報所記在日本為起義各省購械借款之事。其後的電報印證了這一判斷：6月9日的{tg('N13')}說「日態度頗觀望」，10日的{tg('N17')}說日本當局在南北統一前不借款予北京。</p>
   <p>電文地址為明碼，「轉馬、耿兩兄」，二人未比定。關於耿，有一條線索：與電稿同刊的孫洪伊1916年6月1日函，說曾與張溥泉、柏烈武、{unc('耿鶴生')}、何成濬諸君再四磋商，「皆民黨中確有實力之人」{S(29)}。日方記錄的收報人「ジヨンシヨウ」，與湘籍諸人一樣住在法租界霞飛路。</p>
@@ -138,7 +138,7 @@ JA = f'''<!-- {{"title": "X密の電碼本：相手ごとに一冊", "descriptio
   </header>
 
   <h2 id="idee">Satoshi Tomokiyo氏の着想</h2>
-  <p>私たちは三つの数字鍵を式で記述していた：{Q('共密')}は引き算、{Q('容密')}は数字の置換と加算、{Q('辰密')}は0を含まない数で逆に数えた頁。2026年10月23日、Satoshi Tomokiyo氏（Cryptiana）は、1916年の電信係の使い方で読み直すことを提案した。頁・列・行の番号を手書きで書き換えた「{Q('明密')}」電碼本を使ったというのである{S(22)}。同氏は所蔵する1916年6月版でそれを示した。</p>
+  <p>私たちは三つの数字鍵を式で記述していた：{Q('共密')}は引き算、{Q('容密')}は数字の置換と加算、{Q('辰密')}は0を含まない数で逆に数えた頁。2026年10月23日、Satoshi Tomokiyo氏（Cryptiana）は、1916年の電信係の使い方で読み直すことを提案した。頁・列・行の番号を手書きで書き換えた「{Q('明密')}」電碼本を使ったというのである{S(22)}。同氏は番号を付け替えたページの図でそれを示した。</p>
   <p>私たちはこれを確かめた。10,000通りのすべての組で、三つの鍵は頁・列・行それぞれの番号の付け替えに正確に帰着し、繰り上がりは残らない。「繰り上がり」と呼んでいたのは、前の列の最下段に置かれたxxx0の字にすぎなかった。食い違う頁は一つだけで、それにかかわる{tg('N25')}の1組は、実は隣接2桁の入れ替えだった。直すと「{Q('一切')}」になる。本サイトの鍵の各ページは、いまは同氏の着想に言及している。</p>
 
   <h2 id="correspondants">相手ごとに一冊</h2>
@@ -146,7 +146,7 @@ JA = f'''<!-- {{"title": "X密の電碼本：相手ごとに一冊", "descriptio
   <p>同氏の着想はこの仕組みを説明する。相手はみな同じ印刷本を受け取り、番号だけを手で書き換えたものを持つ。鍵を配るには本1冊と数時間の書き写しで足りた。その代わり秘密はこの付け替えだけにあり、原理が分かれば、どの本も同じように破れる。</p>
 
   <h2 id="qianmi">{Q('乾密')}：翌日の電報</h2>
-  <p>そこで私たちは、計算前に対照の手順を定め、このモデルを未解読の「X密」電報に適用した。1通が開いた。<a href="qianmi.html">N09</a>である。前置きは{Q('乾密')}で、東京の黄興宅（青山南町三ノ五三）から出ている。日本側の写しに日付はないが、6日と9日の電報の間に綴じられている{S(27)}。</p>
+  <p>そこで私たちは、計算前に対照の手順を定め、このモデルを未解読の「X密」電報に適用した。1通が開いた。<a href="qianmi.html">N09</a>である。前置きは{Q('乾密')}で、東京の黄興宅（青山南町三ノ五三）から出ている。日本側の写しに日付はないが、6日の電報の後、8日の電報の前に綴じられ、袁の死（6日）を伝える。推定日付は6日から9日の間{S(27)}。</p>
   <blockquote><p>{Q('袁死。此間態度未變，候交涉有望，再電告。興。')}<br>「袁死す。当地の態度は変わらない。交渉に望みが出るのを待って、改めて打電する。興」</p></blockquote>
   <p>袁世凱の死（6月6日）に対する黄興の反応として、私たちが手にする最初のものである。調子は冷静で、知らせは東京では何も変えず、具体的な成果が出てから連絡するという。「交渉」はおそらく、{Q('容密')}電報が伝える、蜂起した諸省のための日本での武器購入と借款である。その後の電報もこの判断を裏づける。6月9日の{tg('N13')}は「日本はなお観望」と書き、10日の{tg('N17')}は、日本当局は南北統一まで北京に貸さないと述べる。</p>
   <p>平文のあて先には「馬・耿の両兄に転送」とある。二人は未比定である。耿については手がかりがある。電稿とともに刊行された1916年6月1日付の孫洪伊の書簡に、張溥泉・柏烈武・{unc('耿鶴生')}・何成濬の諸君と再三協議したとあり、「みな民党中の実力ある人」とされる{S(29)}。日本側が記した受信人「ジヨンシヨウ」は、湖南派と同じくフランス租界の霞飛路に住んでいる。</p>
