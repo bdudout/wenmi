@@ -8,6 +8,7 @@ from illustrations import add_illustrations
 from rosamonde_illustrations import add_rosamonde_illustrations
 from rosamonde_cipher_diagram import build_diagrams
 from editorial_visuals import add_editorial_visuals
+from bandeaux import add_bandeaux
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 PAGES = ['index', 'rosamonde', 'history', 'method', 'telegrams', 'relecture', 'gongmi', 'rongmi', 'chenmi', 'qianmi', 'juin1916', 'ximi', 'avril1916', 'surveillance', 'rosamonde1914', 'sources']
@@ -126,6 +127,7 @@ def build():
             body = add_illustrations(body, lang, page)
             body = add_rosamonde_illustrations(body, lang, page)
             body = add_editorial_visuals(body, lang, page)
+            body = add_bandeaux(body, lang, page)
             nav = build_nav(L, page)
             cur = LANGS[lang]
             switch = ('      <summary title="%s" aria-label="%s — %s"><img class="flag" src="../assets/img/flags/%s.svg" width="20" height="15" alt="">'

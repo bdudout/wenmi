@@ -397,3 +397,17 @@ var VERIF = {'fr': 'lettres vérifiées sur le scan : erreur probable du chiffre
   }
   mountFloatingToc();
 })();
+
+// Bandeaux de découverte : boutons précédent/suivant et flèches du clavier (tools/bandeaux.py).
+document.querySelectorAll('.bd').forEach(function (b) {
+  var r = b.querySelector('.bd-row'), p = b.querySelector('.bd-prev'), n = b.querySelector('.bd-next');
+  if (!r || !p || !n) return;
+  function u() { p.disabled = r.scrollLeft < 4; n.disabled = r.scrollLeft + r.clientWidth > r.scrollWidth - 4; }
+  p.addEventListener('click', function () { r.scrollBy({ left: -r.clientWidth * .85 }); });
+  n.addEventListener('click', function () { r.scrollBy({ left: r.clientWidth * .85 }); });
+  r.addEventListener('scroll', u, { passive: true }); window.addEventListener('resize', u); u();
+  r.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { r.scrollBy({ left: 240 }); e.preventDefault(); }
+    if (e.key === 'ArrowLeft') { r.scrollBy({ left: -240 }); e.preventDefault(); }
+  });
+});
