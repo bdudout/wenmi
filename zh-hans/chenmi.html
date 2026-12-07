@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="../zh-hans/chenmi.html">
 <link rel="alternate" hreflang="zh-Hant" href="../zh-hant/chenmi.html">
 <link rel="alternate" hreflang="ja" href="../ja/chenmi.html">
-<link rel="stylesheet" href="../assets/css/style.css?v=86d6915831">
+<link rel="stylesheet" href="../assets/css/style.css?v=a8dba30792">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%239b2c1f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -23,6 +23,12 @@
     <details class="nav-group current"><summary aria-current="page">电报</summary><div class="sub"><a href="telegrams.html">全部电报</a><a href="relecture.html">1916年压缩码</a><a href="gongmi.html">共密</a><a href="rongmi.html">容密</a><a href="chenmi.html" aria-current="page">辰密</a><a href="qianmi.html">乾密</a></div></details>
     <a href="sources.html">资料来源</a>
   </nav>
+  <div class="site-search" role="search" data-index="../assets/js/search-zh-hans.js?v=88aab32245" data-loading="正在加载索引…">
+    <label class="sr" for="site-q">站内搜索</label>
+    <input id="site-q" type="search" placeholder="搜索…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
+    <div class="search-pop" hidden><p class="search-status" role="status" aria-live="polite"></p><ul id="site-q-list" role="listbox" aria-label="站内搜索"></ul></div>
+  </div>
   <nav class="lang-switch" aria-label="语言">
     <details>
       <summary title="语言" aria-label="语言 — 简体中文"><img class="flag" src="../assets/img/flags/cn.svg" width="20" height="15" alt=""><span class="lc">简</span></summary>
@@ -45,19 +51,19 @@
 <h1>辰密：四封电报及其密钥</h1><p class="standfirst">1916年6月黄兴与张孝准自东京发出的四封密电，均发往上海湘籍诸人的地址（其一转柏文蔚）：为黎元洪练一师可靠之兵、致黎与岑春煊的联名电、山东之事。密钥是重新排列的中文电码。<sup class="fn"><a href="sources.html#s27">[27]</a></sup></p>
 <p>方格读序：Brice Dudout。湖南线索、誊录、密钥复原、翻译与推定读法：Claude（Anthropic）。全部数字由 Brice Dudout 复读。</p></header>
 <div class="status warn"><p>密钥为复原所得；S. Tomokiyo 已指出它对应一本重新编号的“明密”电码本<sup class="fn"><a href="sources.html#s22">[22]</a></sup>，但1916年的原本尚未找到。译文为工作稿；推定读法与解码文字并列，绝不替代。人物比定为候选。</p></div>
-<section id="key"><h2>密钥</h2><p>电报纸按列由右至左、由上而下读取（Brice Dudout 提出的读序），每四位一组；明文前缀<code>6591 1378</code>＝<span lang="zh-Hant">辰密</span>不加密（N05无前缀）。每组读作<b>页＋十位＋个位</b>：<code>P = 100 × 页 + 10 × T(十位) + U(个位)</code>，按通常进位；P即中文电码（CTC）编号。</p><p><b>页</b>（前两位）：以<b>不含零</b>的数倒数编页：99＝第00页，98＝01，…，91＝08，其次89＝09（跳过90），88＝10，…，11＝80。所以辰密各组的千位与百位从不出现0。</p><div class="gm-scroll"><table><tr><td><code>99</code>→00</td><td><code>98</code>→01</td><td><code>97</code>→02</td><td><code>96</code>→03</td><td><code>95</code>→04</td><td><code>94</code>→05</td><td><code>93</code>→06</td><td><code>92</code>→07</td><td><code>91</code>→08</td><td><code>89</code>→09</td><td><code>88</code>→10</td><td><code>87</code>→11</td><td>…</td><td><code>11</code>→80</td></tr></table></div><div class="gm-scroll"><table><tr><th>所读数字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>十位</th><td>3</td><td>9</td><td>8</td><td>7</td><td>1</td><td>0</td><td>2</td><td>6</td><td>4</td><td>5</td></tr><tr><th>个位</th><td>1</td><td>9</td><td>5</td><td>4</td><td>3</td><td>2</td><td>6</td><td>7</td><td>8</td><td>10</td></tr></table></div><p>个位的9作「10」，向十位进一。示例：</p><div class="gm-scroll"><table><tr><th>组</th><th>页</th><th>十位</th><th>个位</th><th>P</th><th>CTC</th></tr><tr><td><code>9950</code></td><td>99 → 00</td><td>5 → 0</td><td>0 → 1</td><td>0001</td><td lang="zh-Hant">一</td></tr><tr><td><code>4220</code></td><td>42 → 52</td><td>2 → 8</td><td>0 → 1</td><td>5281</td><td lang="zh-Hant">興</td></tr><tr><td><code>6219</code></td><td>62 → 34</td><td>1 → 9</td><td>9 → 10</td><td>3500</td><td lang="zh-Hant">灰</td></tr></table></div><p>密钥在N13、N16、N26（201组）上找到：以模拟退火拟合「页置换＋十位与个位置换」的模型，得出远高于打乱对照的可读文字；所得页表遵循不含零的倒数，随后即以此为规则；最后两个反常字（「力」作「劈」，「灰」作「滠」）显示个位9即10。未参与搜寻的N05随即一气读出（盲测），N16以「灰」（十日）结尾，与电头相符。</p><p>推定读法中，<b>{x}</b>以推定字替换异常的解码字；注中说明暗号组<b>仅改一位数字</b>是否即得该字，或仅为<b>据文意推定</b>。〔x〕：保留未解的字。</p></section>
+<section id="key"><h2 id="h-1">密钥</h2><p>电报纸按列由右至左、由上而下读取（Brice Dudout 提出的读序），每四位一组；明文前缀<code>6591 1378</code>＝<span lang="zh-Hant">辰密</span>不加密（N05无前缀）。每组读作<b>页＋十位＋个位</b>：<code>P = 100 × 页 + 10 × T(十位) + U(个位)</code>，按通常进位；P即中文电码（CTC）编号。</p><p><b>页</b>（前两位）：以<b>不含零</b>的数倒数编页：99＝第00页，98＝01，…，91＝08，其次89＝09（跳过90），88＝10，…，11＝80。所以辰密各组的千位与百位从不出现0。</p><div class="gm-scroll"><table><tr><td><code>99</code>→00</td><td><code>98</code>→01</td><td><code>97</code>→02</td><td><code>96</code>→03</td><td><code>95</code>→04</td><td><code>94</code>→05</td><td><code>93</code>→06</td><td><code>92</code>→07</td><td><code>91</code>→08</td><td><code>89</code>→09</td><td><code>88</code>→10</td><td><code>87</code>→11</td><td>…</td><td><code>11</code>→80</td></tr></table></div><div class="gm-scroll"><table><tr><th>所读数字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>十位</th><td>3</td><td>9</td><td>8</td><td>7</td><td>1</td><td>0</td><td>2</td><td>6</td><td>4</td><td>5</td></tr><tr><th>个位</th><td>1</td><td>9</td><td>5</td><td>4</td><td>3</td><td>2</td><td>6</td><td>7</td><td>8</td><td>10</td></tr></table></div><p>个位的9作「10」，向十位进一。示例：</p><div class="gm-scroll"><table><tr><th>组</th><th>页</th><th>十位</th><th>个位</th><th>P</th><th>CTC</th></tr><tr><td><code>9950</code></td><td>99 → 00</td><td>5 → 0</td><td>0 → 1</td><td>0001</td><td lang="zh-Hant">一</td></tr><tr><td><code>4220</code></td><td>42 → 52</td><td>2 → 8</td><td>0 → 1</td><td>5281</td><td lang="zh-Hant">興</td></tr><tr><td><code>6219</code></td><td>62 → 34</td><td>1 → 9</td><td>9 → 10</td><td>3500</td><td lang="zh-Hant">灰</td></tr></table></div><p>密钥在N13、N16、N26（201组）上找到：以模拟退火拟合「页置换＋十位与个位置换」的模型，得出远高于打乱对照的可读文字；所得页表遵循不含零的倒数，随后即以此为规则；最后两个反常字（「力」作「劈」，「灰」作「滠」）显示个位9即10。未参与搜寻的N05随即一气读出（盲测），N16以「灰」（十日）结尾，与电头相符。</p><p>推定读法中，<b>{x}</b>以推定字替换异常的解码字；注中说明暗号组<b>仅改一位数字</b>是否即得该字，或仅为<b>据文意推定</b>。〔x〕：保留未解的字。</p></section>
 <!-- MINGMI:begin -->
-<section id="mingmi"><h2>密钥的另一种读法：重新编号的明密电码本（S. Tomokiyo）</h2><p><b>这一解释出自 S. Tomokiyo</b>（<a href="https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm">Cryptiana</a>，2026年10月23日）<sup class="fn"><a href="sources.html#s22">[22]</a></sup>。他认为电报员并未计算，而是使用一本为密用而手写改编页码、列号和行号的“明密”电码本；他以重新编号后的页面示意图逐一图示了各密钥。我们的公式只是用计算来描述同一张表。</p><p>我们的密钥本已是重新编号（页码在不含0的数上倒数）；Tomokiyo 直接在电码本的一页上展示了它。“当作10”的个位9即最下一格 xxx0。</p><div class="gm-scroll"><table><tr><th>写出的数字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>列</th><td>3</td><td>9</td><td>8</td><td>7</td><td>1</td><td>0</td><td>2</td><td>6</td><td>4</td><td>5</td></tr><tr><th>行（1–10）</th><td>1</td><td>9</td><td>5</td><td>4</td><td>3</td><td>2</td><td>6</td><td>7</td><td>8</td><td>10</td></tr></table></div><p>验证：对全部10,000个数字组，已发表的密钥都可无残余进位地精确分解为页（前两位）、列（十位）和行（个位）（<a href="https://github.com/bdudout/wenmi/blob/main/solver/numeric1916/mingmi.py">mingmi.py</a>）。电码本每列先列 xxx1 至 xxx9，最下一格为 xxx0：我们所说的“进位”即此排法。</p><p>他还指出，台湾保存有许多1913–1923年的“X密”电码本，其中很多可能只是这类编号不同。</p></section>
+<section id="mingmi"><h2 id="h-2">密钥的另一种读法：重新编号的明密电码本（S. Tomokiyo）</h2><p><b>这一解释出自 S. Tomokiyo</b>（<a href="https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm">Cryptiana</a>，2026年10月23日）<sup class="fn"><a href="sources.html#s22">[22]</a></sup>。他认为电报员并未计算，而是使用一本为密用而手写改编页码、列号和行号的“明密”电码本；他以重新编号后的页面示意图逐一图示了各密钥。我们的公式只是用计算来描述同一张表。</p><p>我们的密钥本已是重新编号（页码在不含0的数上倒数）；Tomokiyo 直接在电码本的一页上展示了它。“当作10”的个位9即最下一格 xxx0。</p><div class="gm-scroll"><table><tr><th>写出的数字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>列</th><td>3</td><td>9</td><td>8</td><td>7</td><td>1</td><td>0</td><td>2</td><td>6</td><td>4</td><td>5</td></tr><tr><th>行（1–10）</th><td>1</td><td>9</td><td>5</td><td>4</td><td>3</td><td>2</td><td>6</td><td>7</td><td>8</td><td>10</td></tr></table></div><p>验证：对全部10,000个数字组，已发表的密钥都可无残余进位地精确分解为页（前两位）、列（十位）和行（个位）（<a href="https://github.com/bdudout/wenmi/blob/main/solver/numeric1916/mingmi.py">mingmi.py</a>）。电码本每列先列 xxx1 至 xxx9，最下一格为 xxx0：我们所说的“进位”即此排法。</p><p>他还指出，台湾保存有许多1913–1923年的“X密”电码本，其中很多可能只是这类编号不同。</p></section>
 <!-- MINGMI:end -->
-<section id="context"><h2>背景</h2><p>辰密之名亦见于《黄兴等电稿》，用于1916年7月致湘籍同志（曾继梧、程潜）及致「林辰」的电报。林辰是黄兴东京寓所的化名，4月间曾为「湖南之事」致电孙中山。6月的四封辰密均发往同一电报地址「ヒツキン」，霞飞路277号（上海法租界）；同日所发的共密N27则致同一条路上的李书城。</p><p>N13（6月9日，黄兴）与N16（6月10日，张孝准）谈同一件事：致黎元洪、岑春煊及各省的联名电，须先取得护国军同意；N16又提议让在湘督汤芗铭麾下的赵恒惕（夷午）迅练精兵一师，以备黎公驱遣。汤芗铭是汤化龙（济武）之弟。N05（6月3日）涉及山东与柏文蔚（烈武）；N26与容密N28相合（交蒋方震三百元）。</p><p>ヒツキン是谁？大概不是西方人名：同一批电报纸上，日本电报员以汉字的日语音读书写上海地址——カヒロ＝霞飞路、フランスソカイ＝法租界、リショジョウ＝李书城。因此ヒツキン多半是两个汉字的日语音读（ヒツ：毕、笔、必……；キン：金、钦、勤、锦……），为湘籍诸人的名字或电报挂号，尚待查明。</p></section>
-<section id="history"><h2>历史背景</h2><p>1916年6月6日袁世凯死，翌日黎元洪继任大总统。起兵反袁的南方各省（护国军；以岑春煊为副抚军长的肇庆军务院）提出条件：恢复元年约法与国会。N13（6月9日）谈致黎、岑及各省的联名电：黄兴要求主张一致、取得护国军同意，免被视为取巧；次日他在共密N17中详列条件。</p><p>湖南方面，袁所任命的都督汤芗铭在湘籍革命党人压力下于5月29日宣布独立，7月初离开长沙。赵恒惕（字夷午）在1913年二次革命后入狱，1915年获释，1916年复任湖南第一师师长，即N16所谓「今又在汤督下练兵」。张孝准提议经由都督之兄汤化龙（济武）设法，使赵迅练精兵一师以备黎公驱遣：使新总统有可靠武力，正是黄兴在N18中重申的「湏有武力为之后援」。</p><p>收电人为上海的湘籍人士：组＝谭延闿（组安），前湖南都督，7月间湘人推他主湘，8月获任命；凤＝陈嘉会（凤先），湘籍国会议员。「日态度颇观望」（N13）与黄兴6月20日电稿「实日当局意存观望」相合，也与容密、共密电报中借款的停顿一致。</p><p>N05（6月3日，袁死之前）涉及山东：当时山东有数支反袁武力并存，拟请「烈武」（比定为柏文蔚，待核）偕张继统一事任。N26与容密N28相合：以三百元交蒋方震（百里）。</p></section>
+<section id="context"><h2 id="h-3">背景</h2><p>辰密之名亦见于《黄兴等电稿》，用于1916年7月致湘籍同志（曾继梧、程潜）及致「林辰」的电报。林辰是黄兴东京寓所的化名，4月间曾为「湖南之事」致电孙中山。6月的四封辰密均发往同一电报地址「ヒツキン」，霞飞路277号（上海法租界）；同日所发的共密N27则致同一条路上的李书城。</p><p>N13（6月9日，黄兴）与N16（6月10日，张孝准）谈同一件事：致黎元洪、岑春煊及各省的联名电，须先取得护国军同意；N16又提议让在湘督汤芗铭麾下的赵恒惕（夷午）迅练精兵一师，以备黎公驱遣。汤芗铭是汤化龙（济武）之弟。N05（6月3日）涉及山东与柏文蔚（烈武）；N26与容密N28相合（交蒋方震三百元）。</p><p>ヒツキン是谁？大概不是西方人名：同一批电报纸上，日本电报员以汉字的日语音读书写上海地址——カヒロ＝霞飞路、フランスソカイ＝法租界、リショジョウ＝李书城。因此ヒツキン多半是两个汉字的日语音读（ヒツ：毕、笔、必……；キン：金、钦、勤、锦……），为湘籍诸人的名字或电报挂号，尚待查明。</p></section>
+<section id="history"><h2 id="h-4">历史背景</h2><p>1916年6月6日袁世凯死，翌日黎元洪继任大总统。起兵反袁的南方各省（护国军；以岑春煊为副抚军长的肇庆军务院）提出条件：恢复元年约法与国会。N13（6月9日）谈致黎、岑及各省的联名电：黄兴要求主张一致、取得护国军同意，免被视为取巧；次日他在共密N17中详列条件。</p><p>湖南方面，袁所任命的都督汤芗铭在湘籍革命党人压力下于5月29日宣布独立，7月初离开长沙。赵恒惕（字夷午）在1913年二次革命后入狱，1915年获释，1916年复任湖南第一师师长，即N16所谓「今又在汤督下练兵」。张孝准提议经由都督之兄汤化龙（济武）设法，使赵迅练精兵一师以备黎公驱遣：使新总统有可靠武力，正是黄兴在N18中重申的「湏有武力为之后援」。</p><p>收电人为上海的湘籍人士：组＝谭延闿（组安），前湖南都督，7月间湘人推他主湘，8月获任命；凤＝陈嘉会（凤先），湘籍国会议员。「日态度颇观望」（N13）与黄兴6月20日电稿「实日当局意存观望」相合，也与容密、共密电报中借款的停顿一致。</p><p>N05（6月3日，袁死之前）涉及山东：当时山东有数支反袁武力并存，拟请「烈武」（比定为柏文蔚，待核）偕张继统一事任。N26与容密N28相合：以三百元交蒋方震（百里）。</p></section>
 <nav class="gm-nav" aria-label="Messages"><a href="#N05">N05</a><a href="#N13">N13</a><a href="#N16">N16</a><a href="#N26">N26</a></nav>
-<section id="N05" class="gm-message"><h2>N05</h2>
+<section id="N05" class="gm-message"><h2 id="h-5">N05</h2>
 <p>38 组 · 日期: 1916年6月3日 · 方向: 东京→上海 · 4 页 · 数字经 Brice Dudout 复读 · 无明文前缀</p>
 <p>黄兴致柏文蔚（烈武）：山东方面如欲其统一事任，可偕张继承诺；此间尽力援助。</p>
-<h3>未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">轉烈武兄鑒山東方面如欲兄當統一事任可直承諾請溥泉偕劃此間當盡力援助如何盻覆興</p>
-<h3>推定读法</h3><p class="gm-han" lang="zh-Hant">轉烈武兄鑒：山東方面如欲兄當統一事任，可直承諾；請溥泉偕{行}。此間當盡力援助。如何，{盼}覆。興。</p>
-<h3>白话译文</h3><p class="gm-tr">请转烈武兄（柏文蔚）：山东方面如果希望您担起统一的责任，可以直接答应，请溥泉（张继）和您一起去。这边一定尽力援助。您看怎么样？盼回电。兴。</p>
+<h3 id="h-6">未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">轉烈武兄鑒山東方面如欲兄當統一事任可直承諾請溥泉偕劃此間當盡力援助如何盻覆興</p>
+<h3 id="h-7">推定读法</h3><p class="gm-han" lang="zh-Hant">轉烈武兄鑒：山東方面如欲兄當統一事任，可直承諾；請溥泉偕{行}。此間當盡力援助。如何，{盼}覆。興。</p>
+<h3 id="h-8">白话译文</h3><p class="gm-tr">请转烈武兄（柏文蔚）：山东方面如果希望您担起统一的责任，可以直接答应，请溥泉（张继）和您一起去。这边一定尽力援助。您看怎么样？盼回电。兴。</p>
 <details><summary>电报纸与JACAR来源</summary>
 <p>N05-1 · B03050089200 PDF 25 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089200">JACAR</a> · <a href="../assets/img/chenmi/N05-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/chenmi/N05-1.jpg" alt="JACAR B03050089200 N05-1">
@@ -109,12 +115,12 @@
 <tr><td>38</td><td><code>4220</code></td><td><code>5281</code></td><td lang="zh-Hant">興</td><td>N05-3</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N13" class="gm-message"><h2>N13</h2>
+<section id="N13" class="gm-message"><h2 id="h-9">N13</h2>
 <p>88 组 · 日期: 1916年6月9日 · 方向: 东京→上海 · 8 页 · 数字经 Brice Dudout 复读</p>
 <p>黄兴致上海湘籍诸人：致黎、岑及各省电难以措辞；请取护国军同意；日本态度观望；沪上宜示强硬。</p>
-<h3>未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">小詠鳳三兄鑒致黎岑及各省電頗難著筆苟主張一不恐有歧趨之嫌若如來電云云人必視爲取巧請取護國軍同意畎尊處擬稿拍發爲盼日態度頗觀望滬同人宜表示強硬主張軍務院尤須明白近兩日變狀乞電示興</p>
-<h3>推定读法</h3><p class="gm-han" lang="zh-Hant">小、詠、鳳三兄鑒：致黎、岑及各省電頗難著筆。苟主張{不}{一}，恐有歧趨之嫌；若如來電云云，人必視爲取巧。請取護國軍同意，{由}尊處擬稿拍發爲盼。日態度頗觀望，滬同人宜表示強硬主張，軍務院尤須明白。近兩日變狀，乞電示。興。</p>
-<h3>白话译文</h3><p class="gm-tr">小、咏、凤三位兄长：给黎（元洪）、岑（春煊）和各省的电报很难下笔。如果主张不一致，恐怕会被看成分裂；如果照来电那样写，别人一定会认为是投机取巧。请先取得护国军的同意，由你们那边拟稿发出。日本的态度相当观望，上海的同人应该表示强硬的主张，军务院尤其要态度明确。最近两天的变化，请电告。兴。</p>
+<h3 id="h-10">未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">小詠鳳三兄鑒致黎岑及各省電頗難著筆苟主張一不恐有歧趨之嫌若如來電云云人必視爲取巧請取護國軍同意畎尊處擬稿拍發爲盼日態度頗觀望滬同人宜表示強硬主張軍務院尤須明白近兩日變狀乞電示興</p>
+<h3 id="h-11">推定读法</h3><p class="gm-han" lang="zh-Hant">小、詠、鳳三兄鑒：致黎、岑及各省電頗難著筆。苟主張{不}{一}，恐有歧趨之嫌；若如來電云云，人必視爲取巧。請取護國軍同意，{由}尊處擬稿拍發爲盼。日態度頗觀望，滬同人宜表示強硬主張，軍務院尤須明白。近兩日變狀，乞電示。興。</p>
+<h3 id="h-12">白话译文</h3><p class="gm-tr">小、咏、凤三位兄长：给黎（元洪）、岑（春煊）和各省的电报很难下笔。如果主张不一致，恐怕会被看成分裂；如果照来电那样写，别人一定会认为是投机取巧。请先取得护国军的同意，由你们那边拟稿发出。日本的态度相当观望，上海的同人应该表示强硬的主张，军务院尤其要态度明确。最近两天的变化，请电告。兴。</p>
 <details><summary>电报纸与JACAR来源</summary>
 <p>N13-1 · B03050089300 PDF 3 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089300">JACAR</a> · <a href="../assets/img/chenmi/N13-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/chenmi/N13-1.jpg" alt="JACAR B03050089300 N13-1">
@@ -226,12 +232,12 @@
 <tr><td>88</td><td><code>4220</code></td><td><code>5281</code></td><td lang="zh-Hant">興</td><td>N13-8</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N16" class="gm-message"><h2>N16</h2>
+<section id="N16" class="gm-message"><h2 id="h-13">N16</h2>
 <p>104 组 · 日期: 1916年6月10日 · 方向: 东京→上海 · 9 页 · 数字经 Brice Dudout 复读</p>
 <p>张孝准致同人：请汤化龙等设法使赵恒惕在湘练精兵一师以备黎公；武器竭力筹办；催办黄兴昨电之事。</p>
-<h3>未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">並轉組鳳小諸公鑒黎公非準備一二師可靠兵力政令恐不易實行趙夷午素爲黎公所信倚今又在湯督下練兵可否與濟武等商量設法俾其迅練精兵一師以備黎公驅遣武器一層竭全力圖之當可辦到昨克電請取護國軍同意代擬稿發電一羶望速行準灰</p>
-<h3>推定读法</h3><p class="gm-han" lang="zh-Hant">並轉組、鳳、小諸公鑒：黎公非準備一二師可靠兵力，政令恐不易實行。趙夷午素爲黎公所信倚，今又在湯督下練兵，可否與濟武等商量設法，俾其迅練精兵一師，以備黎公驅遣。武器一層，竭全力圖之，當可辦到。昨克電請取護國軍同意，代擬稿發電，一{節}望速行。準。灰。</p>
-<h3>白话译文</h3><p class="gm-tr">并请转组（谭延闿）、凤、小诸位：黎公如果不准备一两个师可靠的兵力，政令恐怕难以实行。赵夷午（赵恒惕）一向受黎公信任，现在又在汤都督手下练兵，能否和济武（汤化龙）等人商量办法，让他尽快练成一师精兵，供黎公调遣？武器方面，我们会全力设法，应该可以办到。昨天克强来电，请取得护国军同意后代为拟稿发电，这件事望尽快办理。准。十日。</p>
+<h3 id="h-14">未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">並轉組鳳小諸公鑒黎公非準備一二師可靠兵力政令恐不易實行趙夷午素爲黎公所信倚今又在湯督下練兵可否與濟武等商量設法俾其迅練精兵一師以備黎公驅遣武器一層竭全力圖之當可辦到昨克電請取護國軍同意代擬稿發電一羶望速行準灰</p>
+<h3 id="h-15">推定读法</h3><p class="gm-han" lang="zh-Hant">並轉組、鳳、小諸公鑒：黎公非準備一二師可靠兵力，政令恐不易實行。趙夷午素爲黎公所信倚，今又在湯督下練兵，可否與濟武等商量設法，俾其迅練精兵一師，以備黎公驅遣。武器一層，竭全力圖之，當可辦到。昨克電請取護國軍同意，代擬稿發電，一{節}望速行。準。灰。</p>
+<h3 id="h-16">白话译文</h3><p class="gm-tr">并请转组（谭延闿）、凤、小诸位：黎公如果不准备一两个师可靠的兵力，政令恐怕难以实行。赵夷午（赵恒惕）一向受黎公信任，现在又在汤都督手下练兵，能否和济武（汤化龙）等人商量办法，让他尽快练成一师精兵，供黎公调遣？武器方面，我们会全力设法，应该可以办到。昨天克强来电，请取得护国军同意后代为拟稿发电，这件事望尽快办理。准。十日。</p>
 <details><summary>电报纸与JACAR来源</summary>
 <p>N16-1 · B03050089300 PDF 11 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089300">JACAR</a> · <a href="../assets/img/chenmi/N16-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/chenmi/N16-1.jpg" alt="JACAR B03050089300 N16-1">
@@ -361,12 +367,12 @@
 <tr><td>104</td><td><code>6219</code></td><td><code>3500</code></td><td lang="zh-Hant">灰</td><td>N16-9</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N26" class="gm-message"><h2>N26</h2>
+<section id="N26" class="gm-message"><h2 id="h-17">N26</h2>
 <p>9 组 · 日期: 1916年6月13日 ? · 方向: 东京→上海 · 1 页 · 数字经 Brice Dudout 复读</p>
 <p>张孝准：请以三百元交蒋方震（百里）。</p>
-<h3>未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">九以三百元交百里準</p>
-<h3>推定读法</h3><p class="gm-han" lang="zh-Hant">{乞}以三百元交百里。準。</p>
-<h3>白话译文</h3><p class="gm-tr">请拿三百元交给百里（蒋方震）。准。</p>
+<h3 id="h-18">未经修正的解码结果</h3><p class="gm-han" lang="zh-Hant">九以三百元交百里準</p>
+<h3 id="h-19">推定读法</h3><p class="gm-han" lang="zh-Hant">{乞}以三百元交百里。準。</p>
+<h3 id="h-20">白话译文</h3><p class="gm-tr">请拿三百元交给百里（蒋方震）。准。</p>
 <details><summary>电报纸与JACAR来源</summary>
 <p>N26-1 · B03050089400 PDF 31 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089400">JACAR</a> · <a href="../assets/img/chenmi/N26-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/chenmi/N26-1.jpg" alt="JACAR B03050089400 N26-1">
@@ -385,7 +391,7 @@
 <tr><td>9</td><td><code>6413</code></td><td><code>3294</code></td><td lang="zh-Hant">準</td><td>N26-1</td></tr>
 </tbody></table></div></details></section>
 
-<section id="critical"><h2>对照校订译文</h2><p>逐段工作译文见法文版。 <a href="../fr/chenmi.html#critical">查看法文逐段对照译稿</a></p></section>
+<section id="critical"><h2 id="h-21">对照校订译文</h2><p>逐段工作译文见法文版。 <a href="../fr/chenmi.html#critical">查看法文逐段对照译稿</a></p></section>
 <p>来源：JACAR电报纸<a href="sources.html#s27">[27]</a>；《黄兴等电稿》<a href="sources.html#s29">[29]</a>；字号：<a href="sources.html#s28">[28]</a>所引传记；韵目代日：<a href="https://archives.sinica.edu.tw/freePage/150/32">中央研究院</a>。解码程式：<a href="https://github.com/bdudout/wenmi/tree/main/solver/chenmi">solver/chenmi</a>。</p>
 <p>另见<a href="method.html#chenmi">方法</a>与<a href="rongmi.html">容密</a>、<a href="gongmi.html">共密</a>页面。</p>
 </article>
@@ -396,5 +402,6 @@
   © 2026 Brice Dudout，与 Claude（Anthropic）合作。文字与代码：<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a>。电报图像：日本亚洲历史资料中心（JACAR），日本外务省外交史料馆。前人研究：Daniel Bourdeau（CC BY 4.0）；S. Tomokiyo（Cryptiana）。<a href="sources.html">全部资料来源</a>。联系方式：<a href="https://www.linkedin.com/in/brice-dudout" rel="author noopener">LinkedIn</a>。
 </div></footer>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
+<script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>
 </html>

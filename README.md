@@ -33,6 +33,8 @@ fr/ en/ zh-hans/ zh-hant/ ja/
 content/<langue>/       corps des pages (index, history, method, telegrams, relecture, sources) — à éditer
 assets/css/style.css    styles (thème clair/sombre, marqueur « non confirmé »)
 assets/js/site.js       thème, grille G0, décodeur pas à pas
+assets/js/search.js     recherche plein texte de l'en-tête (paliers : titre > personnes/lieux > description > texte)
+assets/js/search-<langue>.js  index de recherche par langue (GÉNÉRÉ par tools/build_search.py, appelé par build.py)
 assets/js/messages.js   canal Tokyo → Zhaoqing (grille G0) : unités, codes, caractères (GÉNÉRÉ)
 assets/js/messages-y0.js  canal Tokyo ↔ Yunnan (grille Y0) : idem (GÉNÉRÉ)
 assets/js/translations.js  dates et traductions de travail, par langue

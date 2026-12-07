@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="../zh-hans/telegrams.html">
 <link rel="alternate" hreflang="zh-Hant" href="../zh-hant/telegrams.html">
 <link rel="alternate" hreflang="ja" href="../ja/telegrams.html">
-<link rel="stylesheet" href="../assets/css/style.css?v=86d6915831">
+<link rel="stylesheet" href="../assets/css/style.css?v=a8dba30792">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%239b2c1f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -23,6 +23,12 @@
     <details class="nav-group current"><summary aria-current="page">電報</summary><div class="sub"><a href="telegrams.html" aria-current="page">全部電報</a><a href="relecture.html">1916年壓縮碼</a><a href="gongmi.html">共密</a><a href="rongmi.html">容密</a><a href="chenmi.html">辰密</a><a href="qianmi.html">乾密</a></div></details>
     <a href="sources.html">資料來源</a>
   </nav>
+  <div class="site-search" role="search" data-index="../assets/js/search-zh-hant.js?v=bdf9d0d7fa" data-loading="正在載入索引…">
+    <label class="sr" for="site-q">站內搜尋</label>
+    <input id="site-q" type="search" placeholder="搜尋…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
+    <div class="search-pop" hidden><p class="search-status" role="status" aria-live="polite"></p><ul id="site-q-list" role="listbox" aria-label="站內搜尋"></ul></div>
+  </div>
   <nav class="lang-switch" aria-label="語言">
     <details>
       <summary title="語言" aria-label="語言 — 繁體中文"><img class="flag" src="../assets/img/flags/hk.svg" width="20" height="15" alt=""><span class="lc">繁</span></summary>
@@ -47,7 +53,7 @@
     <p class="byline">Claude讀取、Brice Dudout複核；採用已發表轉寫或直接讀圖、盲讀或預填轉寫校改，均按批次說明。</p>
   </header>
 
-  <h2>閱讀說明</h2>
+  <h2 id="h-1">閱讀說明</h2>
   <p>每封區分<strong>電報紙上讀出的符號</strong>、<strong>電碼</strong>與<strong>漢字</strong>。壓縮碼及文密由兩音節給出四位數；Hong Kong每字母替換一位數；明碼數字電報直接使用公開電碼，1916年6月的共密、容密、辰密則須先套用各自的密鑰。有原分組時保留；否則為比較而每十字母分組，不據此判定電碼邊界。</p>
   <p id="numerotation">顯示編號為JACAR影格號，同一影格的多張電報紙用字母區分。新批次另列的PDF頁碼可能與影格號不同。未刊批次按日期，其他系列按系統再按日期與已知時刻。文密17篇正文合計22張電報紙：G0為7張，Y0的15張合成10篇。</p>
   <div class="legend-box">
@@ -58,7 +64,7 @@
   </div>
   <p>「可靠」指該字對語言模型而言合理且與上下文一致，並不保證每個字母都正確。「存疑」的字也可能是對的（專有名詞、罕用術語）：這只是提示，不是結論。</p>
 
-  <h2>錯誤從何而來？</h2>
+  <h2 id="h-2">錯誤從何而來？</h2>
   <p>從發報者的原文到我們的讀法，符號可能受到三類誤差影響：</p>
   <ol>
     <li><strong>摩斯傳輸。</strong>字母以點與劃傳送。少一個、多一個或顛倒一個符號，字母就變了：<i>e</i>（·）變成 <i>i</i>（··），<i>a</i>（·−）變成 <i>e</i>（·）或 <i>w</i>（·−−），等等。</li>
@@ -72,7 +78,7 @@
     <p>反之，0386號電報以「卄」（二十）結尾，而電報紙上寫的是6月30日。要得到「卅」（三十），需把 <i>p</i> 改成 <i>n</i>：這既不是一個符號的摩斯錯誤，也不是已記錄的抄寫混淆。差異仍無法解釋。</p>
   </div>
 
-  <h2>可讀版本及其局限</h2>
+  <h2 id="h-3">可讀版本及其局限</h2>
   <p>每封電報下方，我們給出一個<strong>可讀版本</strong>：加上標點的解碼文字，其中一些不太可能的字被替換為我們認為<em>原本應有</em>的字。每處替換綜合三方面的證據：句子的<strong>文意</strong>（以及電報套語：乞速電催、甚感、盼復……）、<strong>上下文</strong>（其他電報、已知史實、電文結構、日期慣例），以及<strong>字母的接近程度</strong>：需要改動幾個字母，這種改動能否以摩斯錯誤或抄寫混淆來解釋。</p>
   <div class="legend-box">
     <span><span class="prop prop-P" lang="zh-Hant">誠</span> 很可能：只差一個字母，文意明顯更通，或有外部證據</span>
@@ -121,7 +127,7 @@
 </template>
 
 <!-- inedits:start -->
-<section class="tg tg-group" id="inedits"><h2>1913–1916年未刊電報</h2><p><strong>就我們所知此前未刊的52封電報：1913–1914年11封、1916年4月41封。</strong>日本「特定人ノ発受郵便物取調」抄件，JACAR B03050087300–87500及B03050088500–88600，為已發表研究未曾利用的卷宗。Claude讀出的字母已套用Brice Dudout對預填轉寫的複核（非盲讀）。本批新增展示「Sixteenth」「Seventeenth」「Hsuweilin」「Hong Kong」「Thirty fifth」五張表；其餘表已有記錄（<a href="sources.html#s1">已發表碼表</a>、<a href="sources.html#s24">檔案與本批來源</a>）。未確定的身分不作認定。2026年10月27日增補：孫中山4月22日致胡漢民電及胡氏4月24日覆電，以胡漢民的「Thirty fifth」碼表讀出（22日電首以 D. Bourdeau 的「Shanghai」密鑰讀出<sup class="fn"><a href="sources.html#s1">[1]</a></sup>），經 Brice Dudout 盲讀複核；D. Bourdeau、S. Tomokiyo<sup class="fn"><a href="sources.html#s22">[22]</a></sup>及《國父全集》（Sunology<sup class="fn"><a href="sources.html#s11">[11]</a></sup>，用於背景）均未見此前讀法。四月四封未讀出的電報及1914年三項脆弱讀法不予刊出。</p><p><strong>局部讀通不等於全文確定。</strong>存疑字保留標記，工作譯文不補足缺文。4月14日及21日的重複詞經Brice核對圖像後保留。複核的轉寫完整展示；格內「?」表示求解器為重新對齊而添加、尚未由圖像證實的字母，刪除操作亦有記錄。先列未重新對齊的直接解碼，再列加標點的讀本，保留已採納提案的標記。</p>
+<section class="tg tg-group" id="inedits"><h2 id="h-4">1913–1916年未刊電報</h2><p><strong>就我們所知此前未刊的52封電報：1913–1914年11封、1916年4月41封。</strong>日本「特定人ノ発受郵便物取調」抄件，JACAR B03050087300–87500及B03050088500–88600，為已發表研究未曾利用的卷宗。Claude讀出的字母已套用Brice Dudout對預填轉寫的複核（非盲讀）。本批新增展示「Sixteenth」「Seventeenth」「Hsuweilin」「Hong Kong」「Thirty fifth」五張表；其餘表已有記錄（<a href="sources.html#s1">已發表碼表</a>、<a href="sources.html#s24">檔案與本批來源</a>）。未確定的身分不作認定。2026年10月27日增補：孫中山4月22日致胡漢民電及胡氏4月24日覆電，以胡漢民的「Thirty fifth」碼表讀出（22日電首以 D. Bourdeau 的「Shanghai」密鑰讀出<sup class="fn"><a href="sources.html#s1">[1]</a></sup>），經 Brice Dudout 盲讀複核；D. Bourdeau、S. Tomokiyo<sup class="fn"><a href="sources.html#s22">[22]</a></sup>及《國父全集》（Sunology<sup class="fn"><a href="sources.html#s11">[11]</a></sup>，用於背景）均未見此前讀法。四月四封未讀出的電報及1914年三項脆弱讀法不予刊出。</p><p><strong>局部讀通不等於全文確定。</strong>存疑字保留標記，工作譯文不補足缺文。4月14日及21日的重複詞經Brice核對圖像後保留。複核的轉寫完整展示；格內「?」表示求解器為重新對齊而添加、尚未由圖像證實的字母，刪除操作亦有記錄。先列未重新對齊的直接解碼，再列加標點的讀本，保留已採納提案的標記。</p>
 <p class="corpus-stats">電報52封，電碼1765個；存疑391個，未讀出5個；提案10個。</p>
 <nav class="tg-syslinks" aria-label="1913–1916年未刊電報"><a href="#tinedits-c39-a50t">0055a</a> <a href="#tinedits-c39-b05">0064</a> <a href="#tinedits-c39-b08b">0067b</a> <a href="#tinedits-c39-b38">0097</a> <a href="#tinedits-c39-b42t">0101a</a> <a href="#tinedits-c39-b45t">0104a</a> <a href="#tinedits-c39-b51t">0110a</a> <a href="#tinedits-c39-b51b">0110b</a> <a href="#tinedits-c39-m06">0117</a> <a href="#tinedits-c39-m10">0121</a> <a href="#tinedits-c39-m17">0128</a> <a href="#tinedits-c40-a07">0557</a> <a href="#tinedits-c40-a09b">0559b</a> <a href="#tinedits-c40-a10t">0560a</a> <a href="#tinedits-c40-a10b">0560b</a> <a href="#tinedits-c40-a16">0566</a> <a href="#tinedits-c40-a18t">0568a</a> <a href="#tinedits-c40-a18b">0568b</a> <a href="#tinedits-c40-a30">0580</a> <a href="#tinedits-c40-a40">0590</a> <a href="#tinedits-c40-a44t">0594a</a> <a href="#tinedits-c40-a44b">0594b</a> <a href="#tinedits-c40-a41">0591</a> <a href="#tinedits-c40-a42">0592</a> <a href="#tinedits-c40-a43">0593</a> <a href="#tinedits-c40-a51t">0601a</a> <a href="#tinedits-c40-a54t">0604a</a> <a href="#tinedits-c40-a51b">0601b</a> <a href="#tinedits-c40-a53">0603</a> <a href="#tinedits-c40-a54b">0604b</a> <a href="#tinedits-c40-b03t">0607a</a> <a href="#tinedits-c40-a52b">0602b</a> <a href="#tinedits-c40-b03b">0607b</a> <a href="#tinedits-c40-b04t">0608a</a> <a href="#tinedits-c40-b11">0615</a> <a href="#tinedits-c40-b10">0614</a> <a href="#tinedits-c40-b12">0616</a> <a href="#tinedits-c40-b13">0617</a> <a href="#tinedits-c40-b20t">0624a</a> <a href="#tinedits-c40-b20b">0624b</a> <a href="#tinedits-c40-b21b">0625b</a> <a href="#tinedits-c40-b25t">0629a</a> <a href="#tinedits-c40-b25b">0629b</a> <a href="#tinedits-c40-b27b">0631b</a> <a href="#tinedits-c40-b31t">0635a</a> <a href="#tinedits-c40-b30t">0634a</a> <a href="#tinedits-c40-b32t">0636a</a> <a href="#tinedits-c40-b32b">0636b</a> <a href="#tinedits-c40-b38t">0642a</a> <a href="#tinedits-c40-b26b">0630b</a> <a href="#tinedits-c130-b23">0627</a> <a href="#tinedits-c130-b38b">0642b</a></nav>
 <div id="inedits-corpus"></div>
@@ -205,5 +211,6 @@
 <script src="../assets/js/corpus-num1916.js?v=ddde9c2713"></script>
 <script src="../assets/js/systems.js?v=40efcec9c8"></script>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
+<script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>
 </html>

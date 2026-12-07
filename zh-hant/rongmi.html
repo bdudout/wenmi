@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="../zh-hans/rongmi.html">
 <link rel="alternate" hreflang="zh-Hant" href="../zh-hant/rongmi.html">
 <link rel="alternate" hreflang="ja" href="../ja/rongmi.html">
-<link rel="stylesheet" href="../assets/css/style.css?v=86d6915831">
+<link rel="stylesheet" href="../assets/css/style.css?v=a8dba30792">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%239b2c1f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -23,6 +23,12 @@
     <details class="nav-group current"><summary aria-current="page">電報</summary><div class="sub"><a href="telegrams.html">全部電報</a><a href="relecture.html">1916年壓縮碼</a><a href="gongmi.html">共密</a><a href="rongmi.html" aria-current="page">容密</a><a href="chenmi.html">辰密</a><a href="qianmi.html">乾密</a></div></details>
     <a href="sources.html">資料來源</a>
   </nav>
+  <div class="site-search" role="search" data-index="../assets/js/search-zh-hant.js?v=bdf9d0d7fa" data-loading="正在載入索引…">
+    <label class="sr" for="site-q">站內搜尋</label>
+    <input id="site-q" type="search" placeholder="搜尋…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
+    <div class="search-pop" hidden><p class="search-status" role="status" aria-live="polite"></p><ul id="site-q-list" role="listbox" aria-label="站內搜尋"></ul></div>
+  </div>
   <nav class="lang-switch" aria-label="語言">
     <details>
       <summary title="語言" aria-label="語言 — 繁體中文"><img class="flag" src="../assets/img/flags/hk.svg" width="20" height="15" alt=""><span class="lc">繁</span></summary>
@@ -45,18 +51,18 @@
 <h1>容密：十四封電報及其密鑰</h1><p class="standfirst">1916年6月圍繞黃興與張孝準、在東京與上海之間往來的十四封密電：為浙江在日本購械、借款，以及袁世凱死後與北京的交涉。一把密鑰即可讀出全部。<sup class="fn"><a href="sources.html#s27">[27]</a></sup></p>
 <p>方格讀序：Brice Dudout。續頁謄錄、密鑰復原、翻譯與推定讀法：Claude（Anthropic）。全部數字由 Brice Dudout 複讀。起點模型（逐位四重替換）：Codex 的試驗。</p></header>
 <div class="status warn"><p>密鑰為復原所得；S. Tomokiyo 已指出它對應一本重新編號的「明密」電碼本<sup class="fn"><a href="sources.html#s22">[22]</a></sup>，但1916年的原本尚未找到。譯文為工作稿；推定讀法與解碼文字並列，絕不替代。人物比定為候選，並注明出處。</p></div>
-<section id="key"><h2>密鑰</h2><p>電報紙按列由右至左、由上而下讀取（Brice Dudout 提出的讀序），每四位一組；明文前綴<code>1369 1378</code>＝<span lang="zh-Hant">容密</span>不加密。對每組C：按所在數位的表替換各位數字，再以通常進位加法計算<code>P = (σ(C) + 0901) mod 10000</code>；P即中文電碼（CTC）編號。</p><div class="gm-scroll"><table><tr><th>所讀數字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>千位</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>9</td><td>0</td></tr><tr><th>百位</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>十位</th><td>0</td><td>1</td><td>9</td><td>8</td><td>2</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td></tr><tr><th>個位</th><td>9</td><td>8</td><td>0</td><td>1</td><td>7</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr></table></div><p>沒有以00開頭的組：發報者寫作90。例：σ(2081) = 2048（十位8→4，個位1→8），+0901 = 2949 = <span lang="zh-Hant">款</span>。</p><p>密鑰在四封電報（N02、N08、N11、N12）上復原，其餘八封無需重新擬合即可讀出；以複讀後的全部590組重新擬合，所得表格完全相同。僅「90＝00」一條規則是事後根據所有90開頭的組補入的。</p><p>推定讀法中，<b>{x}</b>以推定字替換異常的解碼字；注中說明暗號組<b>僅改一位數字</b>是否即得該字，或僅為<b>據文意推定</b>。〔x〕：保留未解的字。</p></section>
+<section id="key"><h2 id="h-1">密鑰</h2><p>電報紙按列由右至左、由上而下讀取（Brice Dudout 提出的讀序），每四位一組；明文前綴<code>1369 1378</code>＝<span lang="zh-Hant">容密</span>不加密。對每組C：按所在數位的表替換各位數字，再以通常進位加法計算<code>P = (σ(C) + 0901) mod 10000</code>；P即中文電碼（CTC）編號。</p><div class="gm-scroll"><table><tr><th>所讀數字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>千位</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>9</td><td>0</td></tr><tr><th>百位</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>十位</th><td>0</td><td>1</td><td>9</td><td>8</td><td>2</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td></tr><tr><th>個位</th><td>9</td><td>8</td><td>0</td><td>1</td><td>7</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr></table></div><p>沒有以00開頭的組：發報者寫作90。例：σ(2081) = 2048（十位8→4，個位1→8），+0901 = 2949 = <span lang="zh-Hant">款</span>。</p><p>密鑰在四封電報（N02、N08、N11、N12）上復原，其餘八封無需重新擬合即可讀出；以複讀後的全部590組重新擬合，所得表格完全相同。僅「90＝00」一條規則是事後根據所有90開頭的組補入的。</p><p>推定讀法中，<b>{x}</b>以推定字替換異常的解碼字；注中說明暗號組<b>僅改一位數字</b>是否即得該字，或僅為<b>據文意推定</b>。〔x〕：保留未解的字。</p></section>
 <!-- MINGMI:begin -->
-<section id="mingmi"><h2>密鑰的另一種讀法：重新編號的明密電碼本（S. Tomokiyo）</h2><p><b>這一解釋出自 S. Tomokiyo</b>（<a href="https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm">Cryptiana</a>，2026年10月23日）<sup class="fn"><a href="sources.html#s22">[22]</a></sup>。他認為電報員並未計算，而是使用一本為密用而手寫改編頁碼、列號和行號的「明密」電碼本；他以重新編號後的頁面示意圖逐一圖示了各密鑰。我們的公式只是用計算來描述同一張表。</p><p>頁碼自第10頁起循環：寫出的01 = 10，02 = 11，…，79 = 88，再 81 = 00，…，90 = 09。公式中的「+0901」即此頁碼偏移加一行。唯一的差別是寫出的第80頁：Tomokiyo 認為是89，我們的公式給出99。唯一相關的數字組 8012（N25）兩種都讀不通（9911 不在表內，8911 為窔），此點由他指出。交換相鄰兩位後 8102 為「一」，得「一切到乞賜教」，N25 的讀法據此更正。他的循環編號更簡單，可能性更大。</p><div class="gm-scroll"><table><tr><th>寫出的數字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>列</th><td>0</td><td>1</td><td>9</td><td>8</td><td>2</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td></tr><tr><th>行（1–10）</th><td>10</td><td>9</td><td>1</td><td>2</td><td>8</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr></table></div><p>驗證：對全部10,000個數字組，已發表的密鑰都可無殘餘進位地精確分解為頁（前兩位）、列（十位）和行（個位）（<a href="https://github.com/bdudout/wenmi/blob/main/solver/numeric1916/mingmi.py">mingmi.py</a>）。電碼本每列先列 xxx1 至 xxx9，最下一格為 xxx0：我們所說的「進位」即此排法。</p><p>他還指出，臺灣保存有許多1913–1923年的「X密」電碼本，其中很多可能只是這類編號不同。</p></section>
+<section id="mingmi"><h2 id="h-2">密鑰的另一種讀法：重新編號的明密電碼本（S. Tomokiyo）</h2><p><b>這一解釋出自 S. Tomokiyo</b>（<a href="https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm">Cryptiana</a>，2026年10月23日）<sup class="fn"><a href="sources.html#s22">[22]</a></sup>。他認為電報員並未計算，而是使用一本為密用而手寫改編頁碼、列號和行號的「明密」電碼本；他以重新編號後的頁面示意圖逐一圖示了各密鑰。我們的公式只是用計算來描述同一張表。</p><p>頁碼自第10頁起循環：寫出的01 = 10，02 = 11，…，79 = 88，再 81 = 00，…，90 = 09。公式中的「+0901」即此頁碼偏移加一行。唯一的差別是寫出的第80頁：Tomokiyo 認為是89，我們的公式給出99。唯一相關的數字組 8012（N25）兩種都讀不通（9911 不在表內，8911 為窔），此點由他指出。交換相鄰兩位後 8102 為「一」，得「一切到乞賜教」，N25 的讀法據此更正。他的循環編號更簡單，可能性更大。</p><div class="gm-scroll"><table><tr><th>寫出的數字</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><th>列</th><td>0</td><td>1</td><td>9</td><td>8</td><td>2</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td></tr><tr><th>行（1–10）</th><td>10</td><td>9</td><td>1</td><td>2</td><td>8</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr></table></div><p>驗證：對全部10,000個數字組，已發表的密鑰都可無殘餘進位地精確分解為頁（前兩位）、列（十位）和行（個位）（<a href="https://github.com/bdudout/wenmi/blob/main/solver/numeric1916/mingmi.py">mingmi.py</a>）。電碼本每列先列 xxx1 至 xxx9，最下一格為 xxx0：我們所說的「進位」即此排法。</p><p>他還指出，臺灣保存有許多1913–1923年的「X密」電碼本，其中很多可能只是這類編號不同。</p></section>
 <!-- MINGMI:end -->
-<section id="context"><h2>背景</h2><p>有日期的電報在1916年6月9日至16日之間，正值袁世凱死後（6月6日）。5月6日就任的浙江都督呂公望欲向日本購械；與黃興同在東京的張孝準（字潤農）負責交涉（N02、N08、N12、N14），並向黃群（溯初，N11）和蔣方震（百里，N19a、N28）報告。</p><p>上海方面，殷汝驪、葛敬恩、黃郛（簡署「驪郛恩」）轉達呂公望的詢問（N21、N25、N36），並向黃興報告與北京的交涉（N24）：黎元洪邀請滬上名流；湯化龍（濟武）、谷鍾秀（九峯）、張繼（溥泉）、范源濂（靜生）被提名；條件是廢除袁氏偽法、恢復元年約法。約法於6月29日恢復。</p><p>另卷所收6月底的兩封容密電報（V4B、V4D）及7月2日的一封共密（V4E），以同一密鑰無需重新擬合即可讀出：繼續購械（青木、高倉），殷汝驪與李書城入京，段祺瑞在恢復約法程序上的反覆。</p></section>
+<section id="context"><h2 id="h-3">背景</h2><p>有日期的電報在1916年6月9日至16日之間，正值袁世凱死後（6月6日）。5月6日就任的浙江都督呂公望欲向日本購械；與黃興同在東京的張孝準（字潤農）負責交涉（N02、N08、N12、N14），並向黃群（溯初，N11）和蔣方震（百里，N19a、N28）報告。</p><p>上海方面，殷汝驪、葛敬恩、黃郛（簡署「驪郛恩」）轉達呂公望的詢問（N21、N25、N36），並向黃興報告與北京的交涉（N24）：黎元洪邀請滬上名流；湯化龍（濟武）、谷鍾秀（九峯）、張繼（溥泉）、范源濂（靜生）被提名；條件是廢除袁氏偽法、恢復元年約法。約法於6月29日恢復。</p><p>另卷所收6月底的兩封容密電報（V4B、V4D）及7月2日的一封共密（V4E），以同一密鑰無需重新擬合即可讀出：繼續購械（青木、高倉），殷汝驪與李書城入京，段祺瑞在恢復約法程序上的反覆。</p></section>
 <nav class="gm-nav" aria-label="Messages"><a href="#N14">N14</a><a href="#N19b">N19b</a><a href="#N02">N02</a><a href="#N08">N08</a><a href="#N11">N11</a><a href="#N12">N12</a><a href="#N19a">N19a</a><a href="#N28">N28</a><a href="#N21">N21</a><a href="#N25">N25</a><a href="#N36">N36</a><a href="#N24">N24</a><a href="#V4B">V4B</a><a href="#V4D">V4D</a></nav>
-<section id="N14" class="gm-message"><h2>N14</h2>
+<section id="N14" class="gm-message"><h2 id="h-4">N14</h2>
 <p>47 組 · 日期: 1916年6月9日 · 方向: 東京→上海 · 4 頁 · 數字經 Brice Dudout 複讀</p>
 <p>袁死後黃興致浙江都督：械先運，百萬借款隨後可成。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉呂都督鑒袁死大局益艱非切實預備不足以申張國法奠定國基感佩藎籌當効棉力械先運款百萬亦可卽成興佳</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">轉呂都督鑒：袁死，大局益艱，非切實預備，不足以申張國法、奠定國基。感佩藎籌，當効棉力。械先運，款百萬亦可卽成。興佳</p>
-<h3>白話譯文</h3><p class="gm-tr">請轉呂都督：袁世凱已死，大局反而更艱難。如果不切實預備，就不足以伸張國法、奠定國基。對您的周到籌劃深為感佩，我當盡一點綿薄之力。軍械先運，一百萬的借款也可以很快辦成。興。九日。</p>
+<h3 id="h-5">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉呂都督鑒袁死大局益艱非切實預備不足以申張國法奠定國基感佩藎籌當効棉力械先運款百萬亦可卽成興佳</p>
+<h3 id="h-6">推定讀法</h3><p class="gm-han" lang="zh-Hant">轉呂都督鑒：袁死，大局益艱，非切實預備，不足以申張國法、奠定國基。感佩藎籌，當効棉力。械先運，款百萬亦可卽成。興佳</p>
+<h3 id="h-7">白話譯文</h3><p class="gm-tr">請轉呂都督：袁世凱已死，大局反而更艱難。如果不切實預備，就不足以伸張國法、奠定國基。對您的周到籌劃深為感佩，我當盡一點綿薄之力。軍械先運，一百萬的借款也可以很快辦成。興。九日。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N14-1 · B03050089300 PDF 7 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089300">JACAR</a> · <a href="../assets/img/rongmi/N14-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N14-1.jpg" alt="JACAR B03050089300 N14-1">
@@ -119,12 +125,12 @@
 <tr><td>47</td><td><code>8265</code></td><td><code>0163</code></td><td lang="zh-Hant">佳</td><td>N14-4</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N19b" class="gm-message"><h2>N19b</h2>
+<section id="N19b" class="gm-message"><h2 id="h-8">N19b</h2>
 <p>143 組 · 日期: 1916年6月11日 · 方向: 東京→上海 · 12 頁 · 數字經 Brice Dudout 複讀</p>
 <p>黃興覆滬上諸君（齊、佳兩電）：贊成恢復約法與國會，惟非有武力後援必無効果；浙省宜作東南砥柱；陸榮廷、李烈鈞速出鄂贛；日本非南北統一不借款於北京。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">齊隹電悉兄等主張恢復舊約皽及國會並籧織新內閣所見遠大若能辦到以外問題自迎刃而解弟已電垣鳳兩兄就滬取各方同意發表鄙見以期一致惟求皽律上之解決非有充實武力爲之後援必無効果仍望浙省積極進行作東南之砥柱垚面分電幹卿俠黃速出鄂贛如此庶有和平之望此間已與當局接洽非俟南北統一憯得借款於摘政府並聞興真</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">齊、{佳}電悉。兄等主張恢復舊約{法}及國會，並{組}織新內閣，所見遠大。若能辦到，以外問題自迎刃而解。弟已電垣、鳳兩兄就滬取各方同意，發表鄙見，以期一致。惟求{法}律上之解決，非有充實武力爲之後援，必無効果。仍望浙省積極進行，作東南之砥柱。{一}面分電幹卿、俠黃速出鄂、贛，如此庶有和平之望。此間已與當局接洽，非俟南北統一，〔憯〕得借款於{北}政府。並聞。興真</p>
-<h3>白話譯文</h3><p class="gm-tr">八日、九日兩電收悉。你們主張恢復舊約法和國會，並組織新內閣，見解遠大。如果能辦到，其他問題自然迎刃而解。我已電告垣、鳳兩兄，在上海取得各方面同意，發表我的意見，以求一致。但只求法律上的解決，若沒有充實的武力作後盾，一定沒有效果。仍希望浙江積極進行，做東南的砥柱；同時分電幹卿（陸榮廷）、俠黃（李烈鈞）迅速出兵湖北、江西，這樣才有和平的希望。這邊已經和日本當局接洽好：南北不統一，絕不借款給北京政府。特告。興。十一日。</p>
+<h3 id="h-9">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">齊隹電悉兄等主張恢復舊約皽及國會並籧織新內閣所見遠大若能辦到以外問題自迎刃而解弟已電垣鳳兩兄就滬取各方同意發表鄙見以期一致惟求皽律上之解決非有充實武力爲之後援必無効果仍望浙省積極進行作東南之砥柱垚面分電幹卿俠黃速出鄂贛如此庶有和平之望此間已與當局接洽非俟南北統一憯得借款於摘政府並聞興真</p>
+<h3 id="h-10">推定讀法</h3><p class="gm-han" lang="zh-Hant">齊、{佳}電悉。兄等主張恢復舊約{法}及國會，並{組}織新內閣，所見遠大。若能辦到，以外問題自迎刃而解。弟已電垣、鳳兩兄就滬取各方同意，發表鄙見，以期一致。惟求{法}律上之解決，非有充實武力爲之後援，必無効果。仍望浙省積極進行，作東南之砥柱。{一}面分電幹卿、俠黃速出鄂、贛，如此庶有和平之望。此間已與當局接洽，非俟南北統一，〔憯〕得借款於{北}政府。並聞。興真</p>
+<h3 id="h-11">白話譯文</h3><p class="gm-tr">八日、九日兩電收悉。你們主張恢復舊約法和國會，並組織新內閣，見解遠大。如果能辦到，其他問題自然迎刃而解。我已電告垣、鳳兩兄，在上海取得各方面同意，發表我的意見，以求一致。但只求法律上的解決，若沒有充實的武力作後盾，一定沒有效果。仍希望浙江積極進行，做東南的砥柱；同時分電幹卿（陸榮廷）、俠黃（李烈鈞）迅速出兵湖北、江西，這樣才有和平的希望。這邊已經和日本當局接洽好：南北不統一，絕不借款給北京政府。特告。興。十一日。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N19b-1 · B03050089300 PDF 27 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089300">JACAR</a> · <a href="../assets/img/rongmi/N19b-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N19b-1.jpg" alt="JACAR B03050089300 N19b-1">
@@ -299,12 +305,12 @@
 <tr><td>143</td><td><code>3258</code></td><td><code>4176</code></td><td lang="zh-Hant">真</td><td>N19b-12</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N02" class="gm-message"><h2>N02</h2>
+<section id="N02" class="gm-message"><h2 id="h-12">N02</h2>
 <p>93 組 · 日期: 日期未讀 · 方向: 東京→上海 · 8 頁 · 數字經 Brice Dudout 複讀</p>
 <p>張孝準致浙江都督：械數（步槍、山砲、機槍）、浙江與肇慶借款、酒公賣。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉呂都督步鎗約萬枝山砲可望十餘門機鎗正設皽需款在五十蓐以內淅江借款尚無頭緒需時甚久肇慶借款五百萬不日可拗當局意能先由此五百蓐內撥出購付卽戸徂以起運懇卽電商軍務院並盻覆酒公賣章程乞郵寄孝準</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">轉呂都督：步鎗約萬枝，山砲可望十餘門，機鎗正設{法}，需款在五十{萬}以內。{浙}江借款尚無頭緒，需時甚久。肇慶借款五百萬，不日可{成}。當局意能先由此五百{萬}內撥出購付，卽〔戸徂〕以起運。懇卽電商軍務院，並{盼}覆。酒公賣章程乞郵寄。孝準</p>
-<h3>白話譯文</h3><p class="gm-tr">請轉呂都督：步槍約一萬枝；山砲可望十幾門；機槍正在設法。所需款項在五十萬以內。浙江的借款還沒有頭緒，需要很長時間。肇慶的五百萬借款不久可以辦成；當局的意思是先從這五百萬裡撥出購械的款項，〔…〕以便起運。懇請立即電商軍務院，並盼回電。酒公賣的章程請郵寄過來。孝準。</p>
+<h3 id="h-13">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉呂都督步鎗約萬枝山砲可望十餘門機鎗正設皽需款在五十蓐以內淅江借款尚無頭緒需時甚久肇慶借款五百萬不日可拗當局意能先由此五百蓐內撥出購付卽戸徂以起運懇卽電商軍務院並盻覆酒公賣章程乞郵寄孝準</p>
+<h3 id="h-14">推定讀法</h3><p class="gm-han" lang="zh-Hant">轉呂都督：步鎗約萬枝，山砲可望十餘門，機鎗正設{法}，需款在五十{萬}以內。{浙}江借款尚無頭緒，需時甚久。肇慶借款五百萬，不日可{成}。當局意能先由此五百{萬}內撥出購付，卽〔戸徂〕以起運。懇卽電商軍務院，並{盼}覆。酒公賣章程乞郵寄。孝準</p>
+<h3 id="h-15">白話譯文</h3><p class="gm-tr">請轉呂都督：步槍約一萬枝；山砲可望十幾門；機槍正在設法。所需款項在五十萬以內。浙江的借款還沒有頭緒，需要很長時間。肇慶的五百萬借款不久可以辦成；當局的意思是先從這五百萬裡撥出購械的款項，〔…〕以便起運。懇請立即電商軍務院，並盼回電。酒公賣的章程請郵寄過來。孝準。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N02-1 · B03050089200 PDF 7 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089200">JACAR</a> · <a href="../assets/img/rongmi/N02-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N02-1.jpg" alt="JACAR B03050089200 N02-1">
@@ -421,12 +427,12 @@
 <tr><td>93</td><td><code>2326</code></td><td><code>3294</code></td><td lang="zh-Hant">準</td><td>N02-8</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N08" class="gm-message"><h2>N08</h2>
+<section id="N08" class="gm-message"><h2 id="h-16">N08</h2>
 <p>46 組 · 日期: 日期未讀 · 方向: 東京→上海 · 4 頁 · 數字經 Brice Dudout 複讀</p>
 <p>購械與借款：交涉中，海關保密，子彈。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">電悉購戍款已屢磋商後交大約可辦到爲保秘密此地不檢查子彈數已屢交涉據云隨後可辦借款正加速進行準</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">電悉。購{械}款已屢磋商，後交大約可辦到。爲保秘密，此地不檢查。子彈數已屢交涉，據云隨後可辦。借款正加速進行。準</p>
-<h3>白話譯文</h3><p class="gm-tr">來電收悉。購械款項已經多次磋商，延後交付大概可以辦到。為了保密，這邊不會檢查。子彈數量也已多次交涉，據說隨後可以辦。借款正在加速進行。準。</p>
+<h3 id="h-17">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">電悉購戍款已屢磋商後交大約可辦到爲保秘密此地不檢查子彈數已屢交涉據云隨後可辦借款正加速進行準</p>
+<h3 id="h-18">推定讀法</h3><p class="gm-han" lang="zh-Hant">電悉。購{械}款已屢磋商，後交大約可辦到。爲保秘密，此地不檢查。子彈數已屢交涉，據云隨後可辦。借款正加速進行。準</p>
+<h3 id="h-19">白話譯文</h3><p class="gm-tr">來電收悉。購械款項已經多次磋商，延後交付大概可以辦到。為了保密，這邊不會檢查。子彈數量也已多次交涉，據說隨後可以辦。借款正在加速進行。準。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N08-1 · B03050089200 PDF 47 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089200">JACAR</a> · <a href="../assets/img/rongmi/N08-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N08-1.jpg" alt="JACAR B03050089200 N08-1">
@@ -488,12 +494,12 @@
 <tr><td>46</td><td><code>2326</code></td><td><code>3294</code></td><td lang="zh-Hant">準</td><td>N08-4</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N11" class="gm-message"><h2>N11</h2>
+<section id="N11" class="gm-message"><h2 id="h-20">N11</h2>
 <p>58 組 · 日期: 8日（庚），月份未讀 · 方向: 東京→上海 · 5 頁 · 數字經 Brice Dudout 複讀</p>
 <p>張孝準致黃群（溯初）：欲回滬，惟因在日事務未了。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉溯初先生鑒電悉尊見實第一要着急欲歸滬聆教惟經手事件尚未就緒暫難卬身如承賜教懇隨時密電示知弟力所能及當盡瘁爲之孝準庚</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">轉溯初先生鑒：電悉。尊見實第一要着，急欲歸滬聆教，惟經手事件尚未就緒，暫難{抽}身。如承賜教，懇隨時密電示知，弟力所能及，當盡瘁爲之。孝準庚</p>
-<h3>白話譯文</h3><p class="gm-tr">請轉溯初先生：來電收悉。您的意見確是最要緊的一著，我很想立刻回上海聽您指教，只是手上經辦的事情還沒有就緒，一時難以脫身。如蒙指教，請隨時用密電告知；凡我能力所及，一定盡力去做。孝準。八日。</p>
+<h3 id="h-21">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉溯初先生鑒電悉尊見實第一要着急欲歸滬聆教惟經手事件尚未就緒暫難卬身如承賜教懇隨時密電示知弟力所能及當盡瘁爲之孝準庚</p>
+<h3 id="h-22">推定讀法</h3><p class="gm-han" lang="zh-Hant">轉溯初先生鑒：電悉。尊見實第一要着，急欲歸滬聆教，惟經手事件尚未就緒，暫難{抽}身。如承賜教，懇隨時密電示知，弟力所能及，當盡瘁爲之。孝準庚</p>
+<h3 id="h-23">白話譯文</h3><p class="gm-tr">請轉溯初先生：來電收悉。您的意見確是最要緊的一著，我很想立刻回上海聽您指教，只是手上經辦的事情還沒有就緒，一時難以脫身。如蒙指教，請隨時用密電告知；凡我能力所及，一定盡力去做。孝準。八日。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N11-1 · B03050089200 PDF 51 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089200">JACAR</a> · <a href="../assets/img/rongmi/N11-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N11-1.jpg" alt="JACAR B03050089200 N11-1">
@@ -569,12 +575,12 @@
 <tr><td>58</td><td><code>0781</code></td><td><code>1649</code></td><td lang="zh-Hant">庚</td><td>N11-5</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N12" class="gm-message"><h2>N12</h2>
+<section id="N12" class="gm-message"><h2 id="h-24">N12</h2>
 <p>82 組 · 日期: 8日（庚），月份未讀 · 方向: 東京→上海 · 7 頁 · 數字經 Brice Dudout 複讀</p>
 <p>械已備運；經手人芳川願借款百萬；抵押品如何選擇。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">並轉丢都督鑒步鎗八蔆□鎗六已準備運送經手人芳川願借款百萬購械檳將來卽由其中扣還抵當品以何者爲佳乞擇二件詳細電示以便擇一與之交涉酒公賣對於百萬小款似不合算盼速覆孝準庚</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">並轉{呂}都督鑒：步鎗八〔蔆〕，{機}鎗六〔…〕，已準備運送。經手人芳川願借款百萬購械，〔檳〕將來卽由其中扣還。抵當品以何者爲佳？乞擇二件詳細電示，以便擇一與之交涉。酒公賣對於百萬小款似不合算，盼速覆。孝準庚</p>
-<h3>白話譯文</h3><p class="gm-tr">並請轉呂都督：步槍八〔…〕、機槍六〔…〕，已準備好運送。經手人芳川願意借款一百萬購械，將來就從中扣還。抵押品以哪一種為好？請挑兩件詳細電告，以便從中選一件和他交涉。拿酒公賣去抵一百萬的小借款，似乎不划算。盼速回電。孝準。八日。</p>
+<h3 id="h-25">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">並轉丢都督鑒步鎗八蔆□鎗六已準備運送經手人芳川願借款百萬購械檳將來卽由其中扣還抵當品以何者爲佳乞擇二件詳細電示以便擇一與之交涉酒公賣對於百萬小款似不合算盼速覆孝準庚</p>
+<h3 id="h-26">推定讀法</h3><p class="gm-han" lang="zh-Hant">並轉{呂}都督鑒：步鎗八〔蔆〕，{機}鎗六〔…〕，已準備運送。經手人芳川願借款百萬購械，〔檳〕將來卽由其中扣還。抵當品以何者爲佳？乞擇二件詳細電示，以便擇一與之交涉。酒公賣對於百萬小款似不合算，盼速覆。孝準庚</p>
+<h3 id="h-27">白話譯文</h3><p class="gm-tr">並請轉呂都督：步槍八〔…〕、機槍六〔…〕，已準備好運送。經手人芳川願意借款一百萬購械，將來就從中扣還。抵押品以哪一種為好？請挑兩件詳細電告，以便從中選一件和他交涉。拿酒公賣去抵一百萬的小借款，似乎不划算。盼速回電。孝準。八日。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N12-1 · B03050089200 PDF 53 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089200">JACAR</a> · <a href="../assets/img/rongmi/N12-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N12-1.jpg" alt="JACAR B03050089200 N12-1">
@@ -678,12 +684,12 @@
 <tr><td>82</td><td><code>0781</code></td><td><code>1649</code></td><td lang="zh-Hant">庚</td><td>N12-7</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N19a" class="gm-message"><h2>N19a</h2>
+<section id="N19a" class="gm-message"><h2 id="h-28">N19a</h2>
 <p>17 組 · 日期: 1916年6月11日？（目錄） · 方向: 東京→上海 · 2 頁 · 數字經 Brice Dudout 複讀</p>
 <p>致蔣方震（百里）：盼官君來日一商。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉百里兄不能急盼官君來東一商電覆準</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">轉百里兄：不能急，盼官君來東一商。電覆。準</p>
-<h3>白話譯文</h3><p class="gm-tr">請轉百里兄：不能操之過急，盼官君到日本來商量一下。請電覆。準。</p>
+<h3 id="h-29">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉百里兄不能急盼官君來東一商電覆準</p>
+<h3 id="h-30">推定讀法</h3><p class="gm-han" lang="zh-Hant">轉百里兄：不能急，盼官君來東一商。電覆。準</p>
+<h3 id="h-31">白話譯文</h3><p class="gm-tr">請轉百里兄：不能操之過急，盼官君到日本來商量一下。請電覆。準。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N19a-1 · B03050089300 PDF 26 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089300">JACAR</a> · <a href="../assets/img/rongmi/N19a-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N19a-1.jpg" alt="JACAR B03050089300 N19a-1">
@@ -712,12 +718,12 @@
 <tr><td>17</td><td><code>2326</code></td><td><code>3294</code></td><td lang="zh-Hant">準</td><td>N19a-2</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N28" class="gm-message"><h2>N28</h2>
+<section id="N28" class="gm-message"><h2 id="h-32">N28</h2>
 <p>18 組 · 日期: 1916年6月14日 · 方向: 東京→上海 · 2 頁 · 數字經 Brice Dudout 複讀</p>
 <p>致蔣方震：已電詠儀籌三百。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉百里兄來電不明已電詠儀籌三百交兄準</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">轉百里兄：來電不明。已電詠儀籌三百交兄。準</p>
-<h3>白話譯文</h3><p class="gm-tr">請轉百里兄：來電意思不明。已經電告詠儀籌三百交給你。準。</p>
+<h3 id="h-33">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉百里兄來電不明已電詠儀籌三百交兄準</p>
+<h3 id="h-34">推定讀法</h3><p class="gm-han" lang="zh-Hant">轉百里兄：來電不明。已電詠儀籌三百交兄。準</p>
+<h3 id="h-35">白話譯文</h3><p class="gm-tr">請轉百里兄：來電意思不明。已經電告詠儀籌三百交給你。準。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N28-1 · B03050089400 PDF 32 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089400">JACAR</a> · <a href="../assets/img/rongmi/N28-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N28-1.jpg" alt="JACAR B03050089400 N28-1">
@@ -747,13 +753,13 @@
 <tr><td>18</td><td><code>2326</code></td><td><code>3294</code></td><td lang="zh-Hant">準</td><td>N28-2</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N21" class="gm-message"><h2>N21</h2>
+<section id="N21" class="gm-message"><h2 id="h-36">N21</h2>
 <p>107 組 · 日期: 1916年6月13日 · 方向: 上海→東京 · 9 頁 · 數字經 Brice Dudout 複讀</p>
 <p><mark class="unc">分組：第1頁一位數字脫漏（據解碼推斷，待核對掃描件）</mark></p>
 <p>自上海轉來呂公望的詢問：槍械彈藥的型式與數量。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">浙申□轉致兄電文曰張潤農先生鑒浙用步銃山砲機關銃究係何年式其數各若干砲彈每門銃彈及機關銃彈每挺各若干醅附革具砲上阮屬品馱靄均完備否前來各電于品種晞量均未詳悉且辦法屢易數亦隨異請卽詳細確實電覆至盻呂公望文特聞驪郛恩元</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">〔浙申□〕轉致兄電文曰：張潤農先生鑒：浙用步銃、山砲、機關銃究係何年式？其數各若干？砲彈每門、銃彈及機關銃彈每挺各若干？〔醅〕附革具、砲上{附}屬品、馱〔靄〕均完備否？前來各電于品種、{數}量均未詳悉，且辦法屢易，數亦隨異。請卽詳細確實電覆，至{盼}。呂公望 文特聞。驪郛恩元</p>
-<h3>白話譯文</h3><p class="gm-tr">〔…〕請轉致兄處的電文如下：張潤農先生：浙江要用的步槍、山砲、機關槍，究竟是哪一年的式樣？數量各多少？每門砲的砲彈、每枝槍和每挺機槍的子彈各多少？皮具、砲的附屬品、馱具都齊全嗎？之前各電對品種、數量都沒有說清楚，而且辦法屢次改變，數量也跟著不同。請立即詳細、確實地電覆，至盼。呂公望，十二日。特此轉告。驪、郛、恩。十三日。</p>
+<h3 id="h-37">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">浙申□轉致兄電文曰張潤農先生鑒浙用步銃山砲機關銃究係何年式其數各若干砲彈每門銃彈及機關銃彈每挺各若干醅附革具砲上阮屬品馱靄均完備否前來各電于品種晞量均未詳悉且辦法屢易數亦隨異請卽詳細確實電覆至盻呂公望文特聞驪郛恩元</p>
+<h3 id="h-38">推定讀法</h3><p class="gm-han" lang="zh-Hant">〔浙申□〕轉致兄電文曰：張潤農先生鑒：浙用步銃、山砲、機關銃究係何年式？其數各若干？砲彈每門、銃彈及機關銃彈每挺各若干？〔醅〕附革具、砲上{附}屬品、馱〔靄〕均完備否？前來各電于品種、{數}量均未詳悉，且辦法屢易，數亦隨異。請卽詳細確實電覆，至{盼}。呂公望 文特聞。驪郛恩元</p>
+<h3 id="h-39">白話譯文</h3><p class="gm-tr">〔…〕請轉致兄處的電文如下：張潤農先生：浙江要用的步槍、山砲、機關槍，究竟是哪一年的式樣？數量各多少？每門砲的砲彈、每枝槍和每挺機槍的子彈各多少？皮具、砲的附屬品、馱具都齊全嗎？之前各電對品種、數量都沒有說清楚，而且辦法屢次改變，數量也跟著不同。請立即詳細、確實地電覆，至盼。呂公望，十二日。特此轉告。驪、郛、恩。十三日。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N21-1 · B03050089400 PDF 6 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089400">JACAR</a> · <a href="../assets/img/rongmi/N21-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N21-1.jpg" alt="JACAR B03050089400 N21-1">
@@ -886,12 +892,12 @@
 <tr><td>107</td><td><code>8499</code></td><td><code>0337</code></td><td lang="zh-Hant">元</td><td>N21-9</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N25" class="gm-message"><h2>N25</h2>
+<section id="N25" class="gm-message"><h2 id="h-40">N25</h2>
 <p>113 組 · 日期: 1916年6月14日？（目錄） · 方向: 上海→東京 · 10 頁 · 數字經 Brice Dudout 複讀</p>
 <p>浙江所擬抵押品（煙捐、酒捐）；派吳兆蓮赴日。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">頃得呂睢來電曰烟捐全年比較數約二十八萬烟酒牌捐税全年庫收約十四萬以上二項擬可爲一種据押品至酒捐全年收入約九十萬似覺不宜均希與前途酌辦以上各項均圩紩酒公賣賟外特聲明並盻覆云云特聞又浙睢已派吳兆蓮君赴日與公接洽□切到乞賜教驪郛恩收</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">頃得呂{督}來電曰：烟捐全年比較數約二十八萬；烟酒牌捐税全年庫收約十四萬以上；二項擬可爲一種{抵}押品。至酒捐全年收入約九十萬，似覺不宜。均希與前途酌辦。以上各項均〔圩紩〕酒公賣〔賟〕外，特聲明，並{盼}覆云云。特聞。又浙{督}已派吳兆蓮君赴日與公接洽，{一}切到乞賜教。驪郛恩〔收〕</p>
-<h3>白話譯文</h3><p class="gm-tr">剛收到呂都督來電說：菸捐全年比較數約二十八萬；菸酒牌照捐稅全年入庫約十四萬以上；這兩項打算可以作為抵押品。至於酒捐，全年收入約九十萬，似乎不宜作抵押。請和對方斟酌辦理。以上各項〔…〕酒公賣以外，特此聲明，並盼回覆。特此轉告。另外，浙江都督已派吳兆蓮君到日本與您接洽，到時一切請多指教。驪、郛、恩。〔…〕</p>
+<h3 id="h-41">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">頃得呂睢來電曰烟捐全年比較數約二十八萬烟酒牌捐税全年庫收約十四萬以上二項擬可爲一種据押品至酒捐全年收入約九十萬似覺不宜均希與前途酌辦以上各項均圩紩酒公賣賟外特聲明並盻覆云云特聞又浙睢已派吳兆蓮君赴日與公接洽□切到乞賜教驪郛恩收</p>
+<h3 id="h-42">推定讀法</h3><p class="gm-han" lang="zh-Hant">頃得呂{督}來電曰：烟捐全年比較數約二十八萬；烟酒牌捐税全年庫收約十四萬以上；二項擬可爲一種{抵}押品。至酒捐全年收入約九十萬，似覺不宜。均希與前途酌辦。以上各項均〔圩紩〕酒公賣〔賟〕外，特聲明，並{盼}覆云云。特聞。又浙{督}已派吳兆蓮君赴日與公接洽，{一}切到乞賜教。驪郛恩〔收〕</p>
+<h3 id="h-43">白話譯文</h3><p class="gm-tr">剛收到呂都督來電說：菸捐全年比較數約二十八萬；菸酒牌照捐稅全年入庫約十四萬以上；這兩項打算可以作為抵押品。至於酒捐，全年收入約九十萬，似乎不宜作抵押。請和對方斟酌辦理。以上各項〔…〕酒公賣以外，特此聲明，並盼回覆。特此轉告。另外，浙江都督已派吳兆蓮君到日本與您接洽，到時一切請多指教。驪、郛、恩。〔…〕</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N25-1 · B03050089400 PDF 24 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089400">JACAR</a> · <a href="../assets/img/rongmi/N25-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N25-1.jpg" alt="JACAR B03050089400 N25-1">
@@ -1032,12 +1038,12 @@
 <tr><td>113</td><td><code>1423</code></td><td><code>2392</code></td><td lang="zh-Hant">收</td><td>N25-10</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N36" class="gm-message"><h2>N36</h2>
+<section id="N36" class="gm-message"><h2 id="h-44">N36</h2>
 <p>58 組 · 日期: 1916年6月16日 · 方向: 上海→東京 · 5 頁 · 數字經 Brice Dudout 複讀</p>
 <p>呂公望致黃興、張孝準：械速運，代價六月三十日前付清。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">黃克強先繒張滕農先繒均鑒吵兆蓮厫計巷昭東械樨速運如儿鍠不戚代價准于椰年六月三十日以前由浙備鍠付靠不悞盻騙速進行公望銑</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">黃克強先{生}、張{潤}農先{生}均鑒：{吳}兆蓮{君}〔計巷昭〕東械〔樨〕速運，〔如儿〕{款}〔不戚〕代價准于〔椰〕年六月三十日以前由浙備{款}付，〔靠〕不悞。{盼}〔騙〕速進行。公望銑</p>
-<h3>白話譯文</h3><p class="gm-tr">黃克強先生、張潤農先生：吳兆蓮君〔…〕日本的軍械〔…〕盡快運出〔…〕款項〔…〕。價款定在今年六月三十日以前由浙江備款付清，絕不延誤。盼盡快進行。公望。十六日。</p>
+<h3 id="h-45">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">黃克強先繒張滕農先繒均鑒吵兆蓮厫計巷昭東械樨速運如儿鍠不戚代價准于椰年六月三十日以前由浙備鍠付靠不悞盻騙速進行公望銑</p>
+<h3 id="h-46">推定讀法</h3><p class="gm-han" lang="zh-Hant">黃克強先{生}、張{潤}農先{生}均鑒：{吳}兆蓮{君}〔計巷昭〕東械〔樨〕速運，〔如儿〕{款}〔不戚〕代價准于〔椰〕年六月三十日以前由浙備{款}付，〔靠〕不悞。{盼}〔騙〕速進行。公望銑</p>
+<h3 id="h-47">白話譯文</h3><p class="gm-tr">黃克強先生、張潤農先生：吳兆蓮君〔…〕日本的軍械〔…〕盡快運出〔…〕款項〔…〕。價款定在今年六月三十日以前由浙江備款付清，絕不延誤。盼盡快進行。公望。十六日。</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N36-1 · B03050089500 PDF 6 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089500">JACAR</a> · <a href="../assets/img/rongmi/N36-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N36-1.jpg" alt="JACAR B03050089500 N36-1">
@@ -1113,13 +1119,13 @@
 <tr><td>58</td><td><code>5929</code></td><td><code>6897</code></td><td lang="zh-Hant">銑</td><td>N36-5</td></tr>
 </tbody></table></div></details></section>
 
-<section id="N24" class="gm-message"><h2>N24</h2>
+<section id="N24" class="gm-message"><h2 id="h-48">N24</h2>
 <p>200 組 · 日期: 電頭未讀；6月9日之後 · 方向: 上海→東京 · 17 頁 · 數字經 Brice Dudout 複讀</p>
 <p><mark class="unc">分組：第16頁一位數字多出（據解碼推斷，待核對掃描件）</mark></p>
 <p>上海向黃興的報告：對北京的條件（取消袁氏偽法、恢復元年約法），湯化龍赴京。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉黃克強先生鑒佳日黎電硏囑海上巨公入京贊助滠日唐宅開會初議公請濟武九峯溥泉靜生四人以個人名義入京主持其主張同佳電所陳後經再三硏究決定先由唐湯去電略謂盛意至感但非下令取消袁逆偽法實行遵照元年約法暫不入京云云今斌張國淦由京電梁硏謂約法復舊芝已贊速電遲辦盻速接洽電到卽可宣佈宗孰奉元首派赴寧並可面陳一切南方獨立各省乞通電亟謀統一機不可失密電已弛禁併聞云云湯改定於今晚赴京特聞垣鳳兩兄常晤殷汝驪葛敬恩黃郛叩攴</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">轉黃克強先生鑒：佳日黎電〔硏〕囑海上巨公入京贊助。〔滠〕日唐宅開會，初議公請濟武、九峯、溥泉、靜生四人以個人名義入京主持，其主張同佳電所陳。後經再三硏究，決定先由唐、湯去電，略謂：盛意至感，但非下令取消袁逆僞法，實行遵照元年約法，暫不入京云云。今〔斌〕張國淦由京電梁〔硏〕，謂約法復舊，芝已贊，速電遲辦，{盼}速接洽。電到卽可宣佈。〔宗孰〕奉元首派赴寧，並可面陳一切。南方獨立各省乞通電亟謀統一，機不可失。密電已弛禁。併聞云云。湯改定於今晚赴京。特聞。垣、鳳兩兄常晤。殷汝驪、葛敬恩、黃郛叩〔攴〕</p>
-<h3>白話譯文</h3><p class="gm-tr">請轉黃克強先生：九日黎大總統來電，請上海的名流入京相助。〔…〕日在唐宅（唐紹儀家）開會，起初商議請濟武（湯化龍）、九峯（谷鍾秀）、溥泉（張繼）、靜生（范源濂）四人以個人名義入京主持，主張和九日電報所說的一樣。後來再三研究，決定先由唐、湯兩人去電，大意是：盛意非常感謝，但如果不下令取消袁世凱的偽法、實行遵守元年約法，就暫時不入京。今天張國淦從北京電告梁啓超，說恢復舊約法，段（祺瑞）已贊成〔…〕盼盡快接洽。電報一到就可以宣布。〔…〕奉元首之命到南京，可以當面陳述一切。南方各獨立省份請通電，盡快謀求統一，機不可失。密電的禁令已經解除。特此告知。湯（化龍）已改定今晚赴京。特告。垣、鳳兩兄常見面。殷汝驪、葛敬恩、黃郛叩。〔…〕</p>
+<h3 id="h-49">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">轉黃克強先生鑒佳日黎電硏囑海上巨公入京贊助滠日唐宅開會初議公請濟武九峯溥泉靜生四人以個人名義入京主持其主張同佳電所陳後經再三硏究決定先由唐湯去電略謂盛意至感但非下令取消袁逆偽法實行遵照元年約法暫不入京云云今斌張國淦由京電梁硏謂約法復舊芝已贊速電遲辦盻速接洽電到卽可宣佈宗孰奉元首派赴寧並可面陳一切南方獨立各省乞通電亟謀統一機不可失密電已弛禁併聞云云湯改定於今晚赴京特聞垣鳳兩兄常晤殷汝驪葛敬恩黃郛叩攴</p>
+<h3 id="h-50">推定讀法</h3><p class="gm-han" lang="zh-Hant">轉黃克強先生鑒：佳日黎電〔硏〕囑海上巨公入京贊助。〔滠〕日唐宅開會，初議公請濟武、九峯、溥泉、靜生四人以個人名義入京主持，其主張同佳電所陳。後經再三硏究，決定先由唐、湯去電，略謂：盛意至感，但非下令取消袁逆僞法，實行遵照元年約法，暫不入京云云。今〔斌〕張國淦由京電梁〔硏〕，謂約法復舊，芝已贊，速電遲辦，{盼}速接洽。電到卽可宣佈。〔宗孰〕奉元首派赴寧，並可面陳一切。南方獨立各省乞通電亟謀統一，機不可失。密電已弛禁。併聞云云。湯改定於今晚赴京。特聞。垣、鳳兩兄常晤。殷汝驪、葛敬恩、黃郛叩〔攴〕</p>
+<h3 id="h-51">白話譯文</h3><p class="gm-tr">請轉黃克強先生：九日黎大總統來電，請上海的名流入京相助。〔…〕日在唐宅（唐紹儀家）開會，起初商議請濟武（湯化龍）、九峯（谷鍾秀）、溥泉（張繼）、靜生（范源濂）四人以個人名義入京主持，主張和九日電報所說的一樣。後來再三研究，決定先由唐、湯兩人去電，大意是：盛意非常感謝，但如果不下令取消袁世凱的偽法、實行遵守元年約法，就暫時不入京。今天張國淦從北京電告梁啓超，說恢復舊約法，段（祺瑞）已贊成〔…〕盼盡快接洽。電報一到就可以宣布。〔…〕奉元首之命到南京，可以當面陳述一切。南方各獨立省份請通電，盡快謀求統一，機不可失。密電的禁令已經解除。特此告知。湯（化龍）已改定今晚赴京。特告。垣、鳳兩兄常見面。殷汝驪、葛敬恩、黃郛叩。〔…〕</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>N24-1 · B03050089400 PDF 15 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089400">JACAR</a> · <a href="../assets/img/rongmi/N24-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/N24-1.jpg" alt="JACAR B03050089400 N24-1">
@@ -1361,13 +1367,13 @@
 <tr><td>200</td><td><code>1422</code></td><td><code>2391</code></td><td lang="zh-Hant">攴</td><td>N24-17</td></tr>
 </tbody></table></div></details></section>
 
-<section id="V4B" class="gm-message"><h2>V4B</h2>
+<section id="V4B" class="gm-message"><h2 id="h-52">V4B</h2>
 <p>265 組 · 日期: 1916年6月25日？ · 方向: 上海→東京 · 22 頁 · <mark class="unc">22頁中僅4頁數字經複讀</mark></p>
 <p><mark class="unc">分組：第19頁一位數字脫漏（據解碼推斷，待核對掃描件） ; 分組：第22頁一位數字脫漏（據解碼推斷，待核對掃描件）</mark></p>
 <p>致黃興、張孝準：浙械事據青木言尚有希望；黎、段關於恢復元年約法的交涉，丁世嶧、蕭晉榮赴滬疏通，其後段又翻議。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">黃克強先瞻張潤農兄浙械事據靄木言尚有挽回希望務希竭力設法約法事麻欲逕以命令發表段雖隗極端反對然因受帝黨注律家之煽惑欲避武斷洼□備固執必須經一種手續方可規徨攴有各省派代表三人之議旋又□爲各瘰就議員中選派三人嗣經湯濟武設法轉圜始擬由段□私人資格電詢滬國會議員可否恢徨舊約淦卽由議員佞體署名不用議員團名義徨電主張恢徨沱再呈黎發□先派丁世嶧蕭晉榮來申疏通意見然後由段發電來詢七日丁蕭市剋卽至議哥會報告多數贊成卽由丁蕭嚆硏達段照辦惟丁蕭出京後湯濟武及葛湛侯亠電謂約法事篠議又翻段又堅執各派三人伻説力解不應云究竟真相如偃未臾預料客探明續報轉妄</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">黃克強先{生}、張潤農兄：浙械事據{青}木言，尚有挽回希望，務希竭力設法。約法事〔麻〕欲逕以命令發表，段雖〔隗〕極端反對，然因受帝黨{法}律家之煽惑，欲避武斷〔洼□備〕固執必須經一種手續方可〔規〕{復}，{故}有各省派代表三人之議，旋又〔□〕爲各{省}就議員中選派三人。嗣經湯濟武設法轉圜，始擬由段〔□〕私人資格電詢滬國會議員可否恢{復}舊約{法}，卽由議員{全}體署名，不用議員團名義，{復}電主張恢{復}，〔沱〕再呈黎發〔□〕。先派丁世嶧、蕭晉榮來申疏通意見，然後由段發電來詢。七日丁、蕭〔市〕{到}，卽至議{員}會報告，多數贊成，卽由丁、蕭{電}〔硏〕達段照辦。惟丁、蕭出京後，湯濟武及葛湛侯{來}電謂約法事〔篠〕議又翻，段又堅執各派三人{之}説，力解不應云。究竟真相如{何}，未{能}預料，〔客〕探明續報。〔轉妄〕</p>
-<h3>白話譯文</h3><p class="gm-tr">黃克強先生、張潤農兄：浙江購械的事，據青木說還有挽回的希望，務請盡力設法。約法的事，〔黎〕想直接以命令公布；段（祺瑞）雖不極力反對，但受帝制派法律家的煽動，想避免專斷的名聲，堅持必須經過一種手續才能恢復，所以有各省派代表三人的提議，不久又改為各省從議員中選派三人。後來湯濟武（湯化龍）設法轉圜，才打算由段以私人身分電詢上海的國會議員可否恢復舊約法，由議員全體署名（不用議員團名義）覆電主張恢復，再呈請黎公布。先派丁世嶧、蕭晉榮來上海疏通意見，然後由段發電來詢。七日丁、蕭到了，就到議員會報告，多數贊成，便由丁、蕭電告段照辦。但丁、蕭離京後，湯濟武和葛湛侯（葛敬恩）來電說，約法的事又翻了，段又堅持各省派三人之說，極力拒絕。究竟真相如何，還無法預料，等探明再報。〔…〕</p>
+<h3 id="h-53">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">黃克強先瞻張潤農兄浙械事據靄木言尚有挽回希望務希竭力設法約法事麻欲逕以命令發表段雖隗極端反對然因受帝黨注律家之煽惑欲避武斷洼□備固執必須經一種手續方可規徨攴有各省派代表三人之議旋又□爲各瘰就議員中選派三人嗣經湯濟武設法轉圜始擬由段□私人資格電詢滬國會議員可否恢徨舊約淦卽由議員佞體署名不用議員團名義徨電主張恢徨沱再呈黎發□先派丁世嶧蕭晉榮來申疏通意見然後由段發電來詢七日丁蕭市剋卽至議哥會報告多數贊成卽由丁蕭嚆硏達段照辦惟丁蕭出京後湯濟武及葛湛侯亠電謂約法事篠議又翻段又堅執各派三人伻説力解不應云究竟真相如偃未臾預料客探明續報轉妄</p>
+<h3 id="h-54">推定讀法</h3><p class="gm-han" lang="zh-Hant">黃克強先{生}、張潤農兄：浙械事據{青}木言，尚有挽回希望，務希竭力設法。約法事〔麻〕欲逕以命令發表，段雖〔隗〕極端反對，然因受帝黨{法}律家之煽惑，欲避武斷〔洼□備〕固執必須經一種手續方可〔規〕{復}，{故}有各省派代表三人之議，旋又〔□〕爲各{省}就議員中選派三人。嗣經湯濟武設法轉圜，始擬由段〔□〕私人資格電詢滬國會議員可否恢{復}舊約{法}，卽由議員{全}體署名，不用議員團名義，{復}電主張恢{復}，〔沱〕再呈黎發〔□〕。先派丁世嶧、蕭晉榮來申疏通意見，然後由段發電來詢。七日丁、蕭〔市〕{到}，卽至議{員}會報告，多數贊成，卽由丁、蕭{電}〔硏〕達段照辦。惟丁、蕭出京後，湯濟武及葛湛侯{來}電謂約法事〔篠〕議又翻，段又堅執各派三人{之}説，力解不應云。究竟真相如{何}，未{能}預料，〔客〕探明續報。〔轉妄〕</p>
+<h3 id="h-55">白話譯文</h3><p class="gm-tr">黃克強先生、張潤農兄：浙江購械的事，據青木說還有挽回的希望，務請盡力設法。約法的事，〔黎〕想直接以命令公布；段（祺瑞）雖不極力反對，但受帝制派法律家的煽動，想避免專斷的名聲，堅持必須經過一種手續才能恢復，所以有各省派代表三人的提議，不久又改為各省從議員中選派三人。後來湯濟武（湯化龍）設法轉圜，才打算由段以私人身分電詢上海的國會議員可否恢復舊約法，由議員全體署名（不用議員團名義）覆電主張恢復，再呈請黎公布。先派丁世嶧、蕭晉榮來上海疏通意見，然後由段發電來詢。七日丁、蕭到了，就到議員會報告，多數贊成，便由丁、蕭電告段照辦。但丁、蕭離京後，湯濟武和葛湛侯（葛敬恩）來電說，約法的事又翻了，段又堅持各省派三人之說，極力拒絕。究竟真相如何，還無法預料，等探明再報。〔…〕</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>V4B-1 · B03050089900 PDF 7 L · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089900">JACAR</a> · <a href="../assets/img/rongmi/V4B-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/V4B-1.jpg" alt="JACAR B03050089900 V4B-1">
@@ -1684,13 +1690,13 @@
 <tr><td>265</td><td><code>9256</code></td><td><code>1174</code></td><td lang="zh-Hant">妄</td><td>V4B-22</td></tr>
 </tbody></table></div></details></section>
 
-<section id="V4D" class="gm-message"><h2>V4D</h2>
+<section id="V4D" class="gm-message"><h2 id="h-56">V4D</h2>
 <p>59 組 · 日期: 日期未讀；1916年6月底 · 方向: 上海→東京 · 5 頁 · 數字經 Brice Dudout 複讀</p>
 <p><mark class="unc">分組：第2頁一位數字多出（據解碼推斷，待核對掃描件） ; 分組：第5頁一位數字脫漏（據解碼推斷，待核對掃描件） ; 分組：第5頁一位數字脫漏（據解碼推斷，待核對掃描件） ; 分組：第5頁一位數字脫漏（據解碼推斷，待核對掃描件）</mark></p>
 <p>署名「浩」：青木、高倉允為械事盡力；殷汝驪偕張、范、王及李書城入京，黃郛未歸。</p>
-<h3>未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">械事青摶高倉皆允盡力再與叅部磋商或尚有望請囑吳君暫留汝驪已於昨夕傖張范王豆及曉垣岊入京郛尚未歸慚間事由浩代理幷聞張海州</p>
-<h3>推定讀法</h3><p class="gm-han" lang="zh-Hant">械事青{木}、高倉皆允盡力，再與{參}部磋商，或尚有望。請囑吳君暫留。汝驪已於昨夕{偕}張、范、王〔豆〕及曉垣〔岊〕入京，郛尚未歸。{此}間事由浩代理。幷聞。〔張海州〕</p>
-<h3>白話譯文</h3><p class="gm-tr">購械的事，青木、高倉都答應盡力，再和參謀部商量，或許還有希望。請囑咐吳君暫時留下。汝驪（殷汝驪）昨晚已和張、范、王〔…〕以及曉垣（李書城）〔…〕進京，黃郛還沒有回來。這邊的事由浩代理。一併告知。〔…〕</p>
+<h3 id="h-57">未經修正的解碼結果</h3><p class="gm-han" lang="zh-Hant">械事青摶高倉皆允盡力再與叅部磋商或尚有望請囑吳君暫留汝驪已於昨夕傖張范王豆及曉垣岊入京郛尚未歸慚間事由浩代理幷聞張海州</p>
+<h3 id="h-58">推定讀法</h3><p class="gm-han" lang="zh-Hant">械事青{木}、高倉皆允盡力，再與{參}部磋商，或尚有望。請囑吳君暫留。汝驪已於昨夕{偕}張、范、王〔豆〕及曉垣〔岊〕入京，郛尚未歸。{此}間事由浩代理。幷聞。〔張海州〕</p>
+<h3 id="h-59">白話譯文</h3><p class="gm-tr">購械的事，青木、高倉都答應盡力，再和參謀部商量，或許還有希望。請囑咐吳君暫時留下。汝驪（殷汝驪）昨晚已和張、范、王〔…〕以及曉垣（李書城）〔…〕進京，黃郛還沒有回來。這邊的事由浩代理。一併告知。〔…〕</p>
 <details><summary>電報紙與JACAR來源</summary>
 <p>V4D-1 · B03050089900 PDF 54 R · <a href="https://www.jacar.archives.go.jp/das/meta/B03050089900">JACAR</a> · <a href="../assets/img/rongmi/V4D-1.jpg">scan</a></p>
 <img loading="lazy" src="../assets/img/rongmi/V4D-1.jpg" alt="JACAR B03050089900 V4D-1">
@@ -1767,7 +1773,7 @@
 <tr><td>59</td><td><code>0674</code></td><td><code>1558</code></td><td lang="zh-Hant">州</td><td>V4D-5</td></tr>
 </tbody></table></div></details></section>
 
-<section id="critical"><h2>對照校訂譯文</h2><p>逐段工作譯文見法文版。 <a href="../fr/rongmi.html#critical">查看法文逐段對照譯稿</a></p></section>
+<section id="critical"><h2 id="h-60">對照校訂譯文</h2><p>逐段工作譯文見法文版。 <a href="../fr/rongmi.html#critical">查看法文逐段對照譯稿</a></p></section>
 <p>來源：JACAR電報紙<a href="sources.html#s27">[27]</a>；字號與職務：<a href="sources.html#s28">[28]</a>所引傳記；韻目代日：<a href="https://archives.sinica.edu.tw/freePage/150/32">中央研究院</a>。解碼程式：<a href="https://github.com/bdudout/wenmi/tree/main/solver/rongmi">solver/rongmi</a>。</p>
 <p>另見<a href="method.html#rongmi">方法</a>、<a href="gongmi.html">共密</a>與<a href="chenmi.html">辰密</a>頁面。</p>
 </article>
@@ -1778,5 +1784,6 @@
   © 2026 Brice Dudout，與 Claude（Anthropic）合作。文字與程式碼：<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC BY 4.0</a>。電報影像：日本亞洲歷史資料中心（JACAR），日本外務省外交史料館。前人研究：Daniel Bourdeau（CC BY 4.0）；S. Tomokiyo（Cryptiana）。<a href="sources.html">全部資料來源</a>。聯絡方式：<a href="https://www.linkedin.com/in/brice-dudout" rel="author noopener">LinkedIn</a>。
 </div></footer>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
+<script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>
 </html>

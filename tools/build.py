@@ -9,6 +9,7 @@ from rosamonde_illustrations import add_rosamonde_illustrations
 from rosamonde_cipher_diagram import build_diagrams
 from editorial_visuals import add_editorial_visuals
 from bandeaux import add_bandeaux
+from build_search import build_indexes, add_heading_ids, UI as SEARCH_UI
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 PAGES = ['index', 'rosamonde', 'history', 'method', 'telegrams', 'relecture', 'gongmi', 'rongmi', 'chenmi', 'qianmi', 'juin1916', 'ximi', 'avril1916', 'surveillance', 'rosamonde1914', 'sources']
@@ -56,6 +57,12 @@ TEMPLATE = '''<!doctype html>
   <nav class="menu">
 {nav}
   </nav>
+  <div class="site-search" role="search" data-index="{search_index}" data-loading="{search_loading}">
+    <label class="sr" for="site-q">{search_label}</label>
+    <input id="site-q" type="search" placeholder="{search_ph}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
+    <div class="search-pop" hidden><p class="search-status" role="status" aria-live="polite"></p><ul id="site-q-list" role="listbox" aria-label="{search_label}"></ul></div>
+  </div>
   <nav class="lang-switch" aria-label="{langs}">
     <details>
 {switch}
@@ -114,6 +121,7 @@ def bust(html):
 def build():
     build_diagrams()
     n = 0
+    built, search_pages = [], {}
     for lang, L in LANGS.items():
         os.makedirs(os.path.join(ROOT, lang), exist_ok=True)
         for page in PAGES:
@@ -128,6 +136,8 @@ def build():
             body = add_rosamonde_illustrations(body, lang, page)
             body = add_editorial_visuals(body, lang, page)
             body = add_bandeaux(body, lang, page)
+            body = add_heading_ids(body)
+            search_pages.setdefault(lang, []).append((page, meta, body, L['nav'][PAGES.index(page)]))
             nav = build_nav(L, page)
             cur = LANGS[lang]
             switch = ('      <summary title="%s" aria-label="%s — %s"><img class="flag" src="../assets/img/flags/%s.svg" width="20" height="15" alt="">'
@@ -148,13 +158,20 @@ def build():
             if 'decoder' in body:
                 scripts += ('<script src="../assets/js/messages.js"></script>\n<script src="../assets/js/messages-y0.js"></script>\n'
                             '<script src="../assets/js/translations.js"></script>\n')
-            scripts += '<script src="../assets/js/site.js"></script>'
+            scripts += '<script src="../assets/js/site.js"></script>\n<script src="../assets/js/search.js"></script>'
             out = TEMPLATE.format(code=L['code'], title=html.escape(meta.get('title', L['brand'])),
                                   description=html.escape(meta.get('description', '')), alternates=alternates,
                                   icon=ICON, brand=L['brand'], nav=nav, langs=L['langs'], switch=switch,
-                                  theme=L['theme'], body=body.rstrip(), footer=L['footer'], scripts=scripts)
-            open(os.path.join(ROOT, lang, page + '.html'), 'w', encoding='utf-8').write(bust(out))
-            n += 1
+                                  theme=L['theme'], body=body.rstrip(), footer=L['footer'], scripts=scripts,
+                                  search_label=SEARCH_UI[lang]['label'], search_ph=SEARCH_UI[lang]['ph'], search_loading=SEARCH_UI[lang]['loading'], search_index='{SEARCH_INDEX}')
+            built.append((lang, page, out))
+    # index de recherche (un par langue), puis écriture des pages avec l'empreinte de leur index
+    idx = build_indexes(search_pages)
+    for lang, page, out in built:
+        h = hashlib.sha256(open(idx[lang], 'rb').read()).hexdigest()[:10]
+        out = out.replace('{SEARCH_INDEX}', '../assets/js/search-%s.js?v=%s' % (lang, h), 1)
+        open(os.path.join(ROOT, lang, page + '.html'), 'w', encoding='utf-8').write(bust(out))
+        n += 1
     print(n, 'pages générées')
 
 if __name__ == '__main__':

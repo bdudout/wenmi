@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="../zh-hans/sources.html">
 <link rel="alternate" hreflang="zh-Hant" href="../zh-hant/sources.html">
 <link rel="alternate" hreflang="ja" href="../ja/sources.html">
-<link rel="stylesheet" href="../assets/css/style.css?v=86d6915831">
+<link rel="stylesheet" href="../assets/css/style.css?v=a8dba30792">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%239b2c1f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -23,6 +23,12 @@
     <details class="nav-group"><summary>電報</summary><div class="sub"><a href="telegrams.html">電報一覧</a><a href="relecture.html">1916年圧縮符号</a><a href="gongmi.html">共密</a><a href="rongmi.html">容密</a><a href="chenmi.html">辰密</a><a href="qianmi.html">乾密</a></div></details>
     <a href="sources.html" aria-current="page">出典</a>
   </nav>
+  <div class="site-search" role="search" data-index="../assets/js/search-ja.js?v=fa07d76509" data-loading="索引を読み込み中…">
+    <label class="sr" for="site-q">サイト内検索</label>
+    <input id="site-q" type="search" placeholder="検索…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
+    <div class="search-pop" hidden><p class="search-status" role="status" aria-live="polite"></p><ul id="site-q-list" role="listbox" aria-label="サイト内検索"></ul></div>
+  </div>
   <nav class="lang-switch" aria-label="言語">
     <details>
       <summary title="言語" aria-label="言語 — 日本語"><img class="flag" src="../assets/img/flags/jp.svg" width="20" height="15" alt=""><span class="lc">日</span></summary>
@@ -53,13 +59,13 @@
     <p>お二人に感謝する。</p>
   </div>
 
-  <h2>先行研究</h2>
+  <h2 id="h-1">先行研究</h2>
   <ol class="sources">
     <li id="s1" value="1">Daniel Bourdeau, "<a href="https://dbourdeau.github.io/cyphersolver/sunintercepts.html">Sun Yat-sen's circle on the wire, 1916–17</a>", 2026年9月18日公開、10月21日更新。CC BY 4.0。同サイトは私たちの解読を出典明記のうえ二つのページに転載しています：<a href="https://dbourdeau.github.io/cyphersolver/rosamonde1915.html">Rosamonde</a>、<a href="https://dbourdeau.github.io/cyphersolver/numeric1916.html">共密・容密・辰密</a>（2026年10月）。</li>
     <li id="s2" value="2">Daniel Bourdeau, リポジトリ <a href="https://github.com/dbourdeau/cyphersolver">dbourdeau/cyphersolver</a>（翻字、ノート、スクリプト <code>famtest.py</code>、<code>hankow.py</code>）。</li>
   </ol>
 
-  <h2>一次史料（外務省記録、JACAR）</h2>
+  <h2 id="h-2">一次史料（外務省記録、JACAR）</h2>
   <ol class="sources" start="3">
     <li id="s3" value="3">JACAR、外務省外交史料館、1.6.1.4-2-1-2「特定人ノ発受郵便物取調」第4巻：<a href="https://www.jacar.archives.go.jp/das/meta/B03050089900">B03050089900</a>（画像 0329〜0387：1916年6月23日の0348号、6月30日の0386号電報）、<a href="https://www.jacar.archives.go.jp/das/meta/B03050090000">B03050090000</a>（画像 0388〜0446：7月12日の0406号、7月18日の0415号、7月19日の0416号。第二の系統では7月17日の0413号と0416a）、<a href="https://www.jacar.archives.go.jp/das/meta/B03050090100">B03050090100</a>（画像 0447〜0501：9月13日の0455号、9月30日の0462号。第二の系統では9〜11月の0449、0455a、0467、0473、0489、0494、0496、0498号）。</li>
     <li id="s4" value="4">JACAR <a href="https://www.jacar.archives.go.jp/das/meta/B03050090200">B03050090200</a>、同シリーズ第4巻：1917年3月・6月の電報。0509号と0511号（孫文 ↔ 戴季陶、別の方式の暗号、未解読）を含む。</li>
@@ -75,7 +81,7 @@
     <li id="s25" value="25">JACAR、外務省外交史料館、系列1.6.1.4-2-1-2「<span lang="ja">特定人ノ発受郵便物取調</span>」第三巻：<a href="https://www.jacar.archives.go.jp/das/meta/B03050089300">B03050089300</a>（デジタルPDF 16頁表〜25頁裏、N17・N18として転写した用紙）。</li>
   </ol>
 
-  <h2>研究文献</h2>
+  <h2 id="h-3">研究文献</h2>
   <ol class="sources" start="7">
     <li id="s7" value="7"><span lang="zh-Hant">承紅磊</span>「<span lang="zh-Hant">護國戰爭期間西南護國軍接受日本資金、武器考</span>」『<span lang="zh-Hant">中山大學學報（社會科學版）</span>』2026年第4期。趙伸を軍務院駐日委員の一人とする。1916年の三井物産・泰平組合による兵器契約。</li>
     <li id="s8" value="8">S. Tomokiyo, "<a href="http://cryptiana.web.fc2.com/code/chinesecrypto_e.htm">Chinese Cryptography: 1871–1945</a>", Cryptiana（「Superenciphered Code」「Sun Yat-sen's Code Condenser? (1916)」の節）。</li>
@@ -100,7 +106,7 @@
     <li id="s40" value="40">Albert A. Altman, Harold Z. Schiffrin, “Sun Yat-sen and the Japanese: 1914–16”, <i>Modern Asian Studies</i>, vol. 6, no. 4, 1972年7月, pp. 385–400, <a href="https://doi.org/10.1017/S0026749X00004273">doi:10.1017/S0026749X00004273</a>。注41：対孫文政策の実施は田中と、1913〜1916年に外務省政務局長を務めた小池張造が調整した。</li>
   </ol>
 
-  <h2>データと道具</h2>
+  <h2 id="h-4">データと道具</h2>
   <ol class="sources" start="10">
     <li id="s10" value="10">Unicode コンソーシアム、<a href="https://www.unicode.org/charts/unihan.html">Unihan データベース</a>、<code>kTaiwanTelegraph</code> と <code>kMainlandTelegraph</code>（中国電信符号）。</li>
     <li id="s11" value="11"><a href="https://sunology.culture.tw/">Sunology</a>（孫文著作データベース、『<span lang="zh-Hant">國父全集</span>』）：1916年の平文電報、韻目代日の用例。</li>
@@ -114,7 +120,7 @@
     <li id="s29" value="29">「<span lang="zh-Hans">黄兴等电稿</span>」（黄興らの電報、1916年5〜10月）、楊鵬程整理、『<span lang="zh-Hans">近代史资料</span>』（号数未確認）。1981年に薛君度が中国社会科学院近代史研究所に寄贈した電稿による。<a href="https://www.krzzjn.com/uploadfile/2020/0916/20200916120919469.pdf">オンラインのスキャン</a>。</li>
   </ol>
 
-  <h2>著者・謝辞・ライセンス</h2>
+  <h2 id="h-5">著者・謝辞・ライセンス</h2>
   <p>調査は <strong>Brice Dudout</strong> が主導し、用紙上の暗号文を読んだ。<strong>Claude</strong>（Anthropic）との共同作業である。C14 以降は Claude Opus 5.5、解読のセッション（C31）は Claude Fable 5.1。最初のセッション（C01〜C13）は Codex（GPT-6.1 Sol）で行った。記事は共同で執筆した。電報の訳は作業訳で、未確認の情報は本文中に明示した。</p>
   <p>連絡先：Brice Dudout の <a href="https://www.linkedin.com/in/brice-dudout" rel="author noopener">LinkedIn</a>。</p>
   <ul>
@@ -131,5 +137,6 @@
   © 2026 Brice Dudout（Claude〔Anthropic〕との共同作業）。文章とコード：<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>。電報画像：アジア歴史資料センター（JACAR）、外務省外交史料館。先行研究：Daniel Bourdeau（CC BY 4.0）、S. Tomokiyo（Cryptiana）。<a href="sources.html">出典一覧</a>。連絡先：<a href="https://www.linkedin.com/in/brice-dudout" rel="author noopener">LinkedIn</a>。
 </div></footer>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
+<script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>
 </html>

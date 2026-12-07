@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="../zh-hans/telegrams.html">
 <link rel="alternate" hreflang="zh-Hant" href="../zh-hant/telegrams.html">
 <link rel="alternate" hreflang="ja" href="../ja/telegrams.html">
-<link rel="stylesheet" href="../assets/css/style.css?v=86d6915831">
+<link rel="stylesheet" href="../assets/css/style.css?v=a8dba30792">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%239b2c1f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23f7f3ea' font-family='serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -23,6 +23,12 @@
     <details class="nav-group current"><summary aria-current="page">Télégrammes</summary><div class="sub"><a href="telegrams.html" aria-current="page">Tous les télégrammes</a><a href="relecture.html">Condensateurs 1916</a><a href="gongmi.html">Gongmi</a><a href="rongmi.html">Rongmi</a><a href="chenmi.html">Chenmi</a><a href="qianmi.html">Qianmi</a></div></details>
     <a href="sources.html">Sources</a>
   </nav>
+  <div class="site-search" role="search" data-index="../assets/js/search-fr.js?v=69bb16255e" data-loading="Chargement de l’index…">
+    <label class="sr" for="site-q">Rechercher sur le site</label>
+    <input id="site-q" type="search" placeholder="Rechercher…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+      role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
+    <div class="search-pop" hidden><p class="search-status" role="status" aria-live="polite"></p><ul id="site-q-list" role="listbox" aria-label="Rechercher sur le site"></ul></div>
+  </div>
   <nav class="lang-switch" aria-label="Langue">
     <details>
       <summary title="Langue" aria-label="Langue — Français"><img class="flag" src="../assets/img/flags/fr.svg" width="20" height="15" alt=""><span class="lc">FR</span></summary>
@@ -47,7 +53,7 @@
     <p class="byline">Lectures de Claude et relectures de Brice Dudout ; transcription publiée ou lecture sur scan, aveugle ou préremplie, précisées par lot.</p>
   </header>
 
-  <h2>Comment lire cette page</h2>
+  <h2 id="h-1">Comment lire cette page</h2>
   <p>Chaque fiche sépare les <strong>signes lus sur le formulaire</strong>, le <strong>code télégraphique</strong> et le <strong>caractère chinois</strong>. Pour les condensateurs et le Wenmi, deux syllabes donnent quatre chiffres ; Hong Kong remplace chaque lettre par un chiffre ; les messages numériques en clair se lisent directement dans le code public, ceux de juin 1916 (共密, 容密, 辰密) après application de leur clé. Les groupes du formulaire sont conservés lorsqu’ils sont disponibles ; sinon, les lettres sont regroupées par dix pour la comparaison, sans en déduire les limites des codes.</p>
   <p id="numerotation">Le numéro affiché est celui de la vue JACAR ; une lettre distingue les formulaires d’une même vue. Le numéro de page du PDF, indiqué séparément pour les nouveaux lots, peut différer. Le lot Inédits suit les dates ; les autres séries, le système puis la date et l’heure disponibles. Les 17 textes Wenmi réunissent 22 formulaires : 7 pour G0, 15 réunis en 10 textes pour Y0.</p>
   <div class="legend-box">
@@ -58,7 +64,7 @@
   </div>
   <p>« Sûr » veut dire que le caractère est plausible pour le modèle de langue et cohérent avec le reste ; cela ne garantit pas chaque lettre. Un caractère « douteux » peut aussi être juste (un nom propre, un terme technique rare) : c'est un signal, pas un verdict.</p>
 
-  <h2>D'où peuvent venir les erreurs ?</h2>
+  <h2 id="h-2">D'où peuvent venir les erreurs ?</h2>
   <p>Entre le message de l’expéditeur et notre lecture, les signes ont pu subir trois types d’altération :</p>
   <ol>
     <li><strong>La transmission Morse.</strong> Les lettres voyagent en points et en traits. Un signe perdu, ajouté ou inversé change la lettre : <i>e</i> (·) devient <i>i</i> (··), <i>a</i> (·−) devient <i>e</i> (·) ou <i>w</i> (·−−), etc.</li>
@@ -72,7 +78,7 @@
     <p>À l'inverse, le télégramme 0386 se termine par 卄 (« 20 ») alors que le formulaire porte le 30 juin. Pour obtenir 卅 (« 30 »), il faudrait changer un <i>p</i> en <i>n</i> : ce n'est ni une erreur Morse d'un signe ni une confusion de copie relevée. L'écart reste inexpliqué.</p>
   </div>
 
-  <h2>Une version lisible, et ses limites</h2>
+  <h2 id="h-3">Une version lisible, et ses limites</h2>
   <p>Sous chaque télégramme, nous proposons une <strong>version lisible</strong> : le texte décodé, ponctué, où certains caractères improbables sont remplacés par le caractère que nous croyons <em>voulu</em>. Chaque remplacement croise trois indices : le <strong>sens</strong> de la phrase (et les formules télégraphiques : 乞速電催, 甚感, 盼復…), le <strong>contexte</strong> (autres télégrammes, faits connus, structure du message, convention des dates) et la <strong>proximité des lettres</strong> : combien de lettres il faut changer, et si ce changement s'explique par une erreur Morse ou une confusion de copie.</p>
   <div class="legend-box">
     <span><span class="prop prop-P" lang="zh-Hant">誠</span> probable : une lettre de différence, sens nettement meilleur ou preuve extérieure</span>
@@ -121,7 +127,7 @@
 </template>
 
 <!-- inedits:start -->
-<section class="tg tg-group" id="inedits"><h2>Inédits 1913–1916</h2><p><strong>52 télégrammes, inédits à notre connaissance : 11 de 1913–1914 et 41 d’avril 1916.</strong> Copies de la série japonaise <span lang="ja">特定人ノ発受郵便物取調</span>, JACAR B03050087300–87500 et B03050088500–88600, dossiers que les travaux publiés n’avaient pas exploités. Lettres lues par Claude, relecture de Brice Dudout appliquée sur transcription préremplie (non aveugle). Cinq tables nouvellement représentées : « Sixteenth », « Seventeenth », « Hsuweilin », « Hong Kong » et « Thirty fifth » ; les autres sont déjà documentées (<a href="sources.html#s1">tables publiées</a>, <a href="sources.html#s24">archives et provenance du lot</a>). Les identités non établies restent non identifiées. Ajout du 27 octobre 2026 : le télégramme de Sun Yat-sen à Hu Hanmin du 22 avril et la réponse de Hu (24 avril), lus avec « Thirty fifth », la table de Hu Hanmin (l’en-tête du 22 se lit avec la clé « Shanghai » de D. Bourdeau<sup class="fn"><a href="sources.html#s1">[1]</a></sup>), relus à l’aveugle par Brice Dudout ; aucune lecture antérieure trouvée chez D. Bourdeau ni S. Tomokiyo<sup class="fn"><a href="sources.html#s22">[22]</a></sup>, ni dans le 國父全集 (Sunology<sup class="fn"><a href="sources.html#s11">[11]</a></sup>), qui a servi au contexte. Les quatre télégrammes d’avril non lus sont exclus, ainsi que trois lectures trop fragiles de 1914.</p><p><strong>Une lecture partielle reste partielle.</strong> Les caractères douteux sont signalés ; la traduction de travail ne comble pas les passages manquants. Les mots répétés les 14 et 21 avril, confirmés sur l’image par Brice, sont conservés. La transcription relue reste affichée intégralement : dans les cases, « ? » est une lettre ajoutée par le recalage du solveur, jamais une lettre certifiée sur le scan. Les détails indiquent aussi les suppressions. Le décodage brut précède la version ponctuée ; les propositions retenues restent marquées.</p>
+<section class="tg tg-group" id="inedits"><h2 id="h-4">Inédits 1913–1916</h2><p><strong>52 télégrammes, inédits à notre connaissance : 11 de 1913–1914 et 41 d’avril 1916.</strong> Copies de la série japonaise <span lang="ja">特定人ノ発受郵便物取調</span>, JACAR B03050087300–87500 et B03050088500–88600, dossiers que les travaux publiés n’avaient pas exploités. Lettres lues par Claude, relecture de Brice Dudout appliquée sur transcription préremplie (non aveugle). Cinq tables nouvellement représentées : « Sixteenth », « Seventeenth », « Hsuweilin », « Hong Kong » et « Thirty fifth » ; les autres sont déjà documentées (<a href="sources.html#s1">tables publiées</a>, <a href="sources.html#s24">archives et provenance du lot</a>). Les identités non établies restent non identifiées. Ajout du 27 octobre 2026 : le télégramme de Sun Yat-sen à Hu Hanmin du 22 avril et la réponse de Hu (24 avril), lus avec « Thirty fifth », la table de Hu Hanmin (l’en-tête du 22 se lit avec la clé « Shanghai » de D. Bourdeau<sup class="fn"><a href="sources.html#s1">[1]</a></sup>), relus à l’aveugle par Brice Dudout ; aucune lecture antérieure trouvée chez D. Bourdeau ni S. Tomokiyo<sup class="fn"><a href="sources.html#s22">[22]</a></sup>, ni dans le 國父全集 (Sunology<sup class="fn"><a href="sources.html#s11">[11]</a></sup>), qui a servi au contexte. Les quatre télégrammes d’avril non lus sont exclus, ainsi que trois lectures trop fragiles de 1914.</p><p><strong>Une lecture partielle reste partielle.</strong> Les caractères douteux sont signalés ; la traduction de travail ne comble pas les passages manquants. Les mots répétés les 14 et 21 avril, confirmés sur l’image par Brice, sont conservés. La transcription relue reste affichée intégralement : dans les cases, « ? » est une lettre ajoutée par le recalage du solveur, jamais une lettre certifiée sur le scan. Les détails indiquent aussi les suppressions. Le décodage brut précède la version ponctuée ; les propositions retenues restent marquées.</p>
 <p class="corpus-stats">52 télégrammes, 1765 codes ; 391 douteux, 5 illisibles ; 10 propositions.</p>
 <nav class="tg-syslinks" aria-label="Inédits 1913–1916"><a href="#tinedits-c39-a50t">0055a</a> <a href="#tinedits-c39-b05">0064</a> <a href="#tinedits-c39-b08b">0067b</a> <a href="#tinedits-c39-b38">0097</a> <a href="#tinedits-c39-b42t">0101a</a> <a href="#tinedits-c39-b45t">0104a</a> <a href="#tinedits-c39-b51t">0110a</a> <a href="#tinedits-c39-b51b">0110b</a> <a href="#tinedits-c39-m06">0117</a> <a href="#tinedits-c39-m10">0121</a> <a href="#tinedits-c39-m17">0128</a> <a href="#tinedits-c40-a07">0557</a> <a href="#tinedits-c40-a09b">0559b</a> <a href="#tinedits-c40-a10t">0560a</a> <a href="#tinedits-c40-a10b">0560b</a> <a href="#tinedits-c40-a16">0566</a> <a href="#tinedits-c40-a18t">0568a</a> <a href="#tinedits-c40-a18b">0568b</a> <a href="#tinedits-c40-a30">0580</a> <a href="#tinedits-c40-a40">0590</a> <a href="#tinedits-c40-a44t">0594a</a> <a href="#tinedits-c40-a44b">0594b</a> <a href="#tinedits-c40-a41">0591</a> <a href="#tinedits-c40-a42">0592</a> <a href="#tinedits-c40-a43">0593</a> <a href="#tinedits-c40-a51t">0601a</a> <a href="#tinedits-c40-a54t">0604a</a> <a href="#tinedits-c40-a51b">0601b</a> <a href="#tinedits-c40-a53">0603</a> <a href="#tinedits-c40-a54b">0604b</a> <a href="#tinedits-c40-b03t">0607a</a> <a href="#tinedits-c40-a52b">0602b</a> <a href="#tinedits-c40-b03b">0607b</a> <a href="#tinedits-c40-b04t">0608a</a> <a href="#tinedits-c40-b11">0615</a> <a href="#tinedits-c40-b10">0614</a> <a href="#tinedits-c40-b12">0616</a> <a href="#tinedits-c40-b13">0617</a> <a href="#tinedits-c40-b20t">0624a</a> <a href="#tinedits-c40-b20b">0624b</a> <a href="#tinedits-c40-b21b">0625b</a> <a href="#tinedits-c40-b25t">0629a</a> <a href="#tinedits-c40-b25b">0629b</a> <a href="#tinedits-c40-b27b">0631b</a> <a href="#tinedits-c40-b31t">0635a</a> <a href="#tinedits-c40-b30t">0634a</a> <a href="#tinedits-c40-b32t">0636a</a> <a href="#tinedits-c40-b32b">0636b</a> <a href="#tinedits-c40-b38t">0642a</a> <a href="#tinedits-c40-b26b">0630b</a> <a href="#tinedits-c130-b23">0627</a> <a href="#tinedits-c130-b38b">0642b</a></nav>
 <div id="inedits-corpus"></div>
@@ -205,5 +211,6 @@
 <script src="../assets/js/corpus-num1916.js?v=ddde9c2713"></script>
 <script src="../assets/js/systems.js?v=40efcec9c8"></script>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
+<script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>
 </html>
