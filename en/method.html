@@ -23,7 +23,7 @@
     <details class="nav-group"><summary>Telegrams</summary><div class="sub"><a href="telegrams.html">All telegrams</a><a href="relecture.html">1916 condensers</a><a href="gongmi.html">Gongmi</a><a href="rongmi.html">Rongmi</a><a href="chenmi.html">Chenmi</a><a href="qianmi.html">Qianmi</a></div></details>
     <a href="sources.html">Sources</a>
   </nav>
-  <div class="site-search" role="search" data-index="../assets/js/search-en.js?v=b4c602b89c" data-loading="Loading the index…">
+  <div class="site-search" role="search" data-index="../assets/js/search-en.js?v=2d48c58e5b" data-loading="Loading the index…">
     <label class="sr" for="site-q">Search the site</label>
     <input id="site-q" type="search" placeholder="Search…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
       role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
@@ -127,7 +127,7 @@ G0 = {c + v: 10 * (i // 2) + (j if i % 2 == 0 else 9 - j)
 def decode(letters):          # "fazihipego..." -> ["1032", "0278", ...]
     s = [letters[k:k+2] for k in range(0, len(letters), 2)]
     return ["%02d%02d" % (G0[a], G0[b]) for a, b in zip(s[::2], s[1::2])]</code></pre>
-  <p>Each message ends with the signature <span lang="zh-Hant">伸</span> (<code>heyu</code> = 0135), sometimes <span lang="zh-Hant">伸令</span>, then the day of the month, written either as a <span lang="zh-Hant">韻目代日</span> rhyme (<span lang="zh-Hant">巧</span> 18, <span lang="zh-Hant">漾</span> 23, <span lang="zh-Hant">元</span> 13…) or as a Chinese numeral (<span lang="zh-Hant">卅</span> 30).</p>
+  <p>Each message ends with the signature <span lang="zh-Hant">伸</span> (<code>heyu</code> = 0135), sometimes <span lang="zh-Hant">伸令</span> (0348) or three names, <span lang="zh-Hant">準伸侃</span> (0386, proposed reading), then the day of the month, written either as a <span lang="zh-Hant">韻目代日</span> rhyme (<span lang="zh-Hant">巧</span> 18, <span lang="zh-Hant">漾</span> 23, <span lang="zh-Hant">元</span> 13…) or as a Chinese numeral (<span lang="zh-Hant">卅</span> 30).</p>
 
   <h3 id="h-5">Try it</h3>
   <p>Pick a telegram, then click a character or start the step-by-step playback: the two syllables light up in the ciphertext and in the key's grid, shown below the message. Both channels are available (G0, then Y0). Characters with an orange dashed border are <strong>doubtful</strong> (uncertain reading of the form, or rare character).</p>
@@ -223,7 +223,7 @@ b e m e r c i f u l</code></pre></li>
   <h2 id="g0">Step 5 — The G0 grid</h2>
   <p>Looking at the fitted table cell by cell, a regularity jumps out: the consonants follow reverse alphabetical order, two per tens digit, and the vowels go up then down. The few cells that deviate are those the data constrained poorly. So we replace the fitted table with the <strong>regular grid</strong> it approximates: G0, which has no free parameter left.</p>
   <p>The result is the strongest test of the investigation: <strong>with no tuning at all, G0 decodes the held-out message 0406 at +3.99 per character (October reading; +4.31 on the current reading), better than the fitted table it came from (+3.48)</strong>. A table blurred by fitting does worse than the simple rule it was hiding: that is what you expect if the rule is the true key. G0 yields all 351 codes of the seven messages, and the message endings become consistent: signature <span lang="zh-Hant">伸</span>, then the day (<span lang="zh-Hant">漾</span> for 23 June, <span lang="zh-Hant">巧</span> for 18 July, <span lang="zh-Hant">元</span> for 13 September, <span lang="zh-Hant">卅</span> for 30 September, <span lang="zh-Hant">文</span> for 12 July).</p>
-  <p>Two endings looked anomalous. 19 July ends with <code>4210</code> instead of <span lang="zh-Hant">皓</span> (<code>4110</code>): a single wrong letter, explained by the second channel (step 6). The message dated 30 June ends with <span lang="zh-Hant">卄</span> (20); the reading was re-checked on the image, and the gap remains <mark class="unc">an encoding error, or drafting on the 20th for hand-in on the 30th</mark>.</p>
+  <p>Two endings looked anomalous. 19 July ends with <code>4210</code> instead of <span lang="zh-Hant">皓</span> (<code>4110</code>): a single wrong letter, explained by the second channel (step 6). The message dated 30 June ends with <span lang="zh-Hant">卄</span> (20); the letters <i>p</i> and <i>a</i> were re-checked on the image (the first letter, <i>g</i> or <i>q</i>, remains disputed), and the gap remains <mark class="unc">an encoding error, or drafting on the 20th for hand-in on the 30th</mark>.</p>
 
   <h2 id="validation">Why believe it: the controls</h2>
   <div class="table-wrap"><table>
@@ -233,7 +233,7 @@ b e m e r c i f u l</code></pre></li>
       <tr><td>Archives clearly above the nulls</td><td>Yes (829 vs ≈ 335; 1,144 after re-reading)</td></tr>
       <tr><td>Optimum reproducible from different starts</td><td>Yes (3 seeds, same optimum)</td></tr>
       <tr><td>Held-out message readable without tuning (≥ +2.5 / character)</td><td>Yes: +3.99 under G0 (October reading; +4.31 on the current reading)</td></tr>
-      <tr><td>Continuous Chinese text, consistent with the dates on the forms</td><td>Yes for the most part; 10 doubtful characters out of 351 (plus 7 rare characters or variants, confirmed on the image)</td></tr>
+      <tr><td>Continuous Chinese text, consistent with the dates on the forms</td><td>Yes for the most part; 9 doubtful characters out of 351 (plus 9 rare characters or variants, confirmed on the image)</td></tr>
       <tr><td>Independent external cross-check</td><td>Yes: the sender <span lang="zh-Hant">伸</span> = <span lang="zh-Hant">趙伸</span>, identified <em>after</em> decoding, in a 2026 study<sup class="fn"><a href="sources.html#s7">[7]</a></sup> describing the same arms contracts, then confirmed by the forms (Zhao Shen's name and address)</td></tr>
       <tr><td>Second channel: held-out message readable under a closed key</td><td>Yes: 0496a at about +4.2 under Y0 (+4.62 on the October 2026 reading, +4.21 on the current published reading), announcing Cai E's death at Fukuoka on the 8th</td></tr>
       <tr><td>Second channel: dated endings outside the anchors match the form</td><td>Yes: 4 out of 4</td></tr>
@@ -317,7 +317,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
   <p>Three checks. (1) An English text of the same length, enciphered with a random table, is recovered at 100 % by the same search. (2) <strong>Out of sample</strong>: the key taken from the 1915 telegrams alone reads the seven telegrams of May 1916, which I had transcribed blind before the discovery (z = 7.5 against 2,000 random reciprocal tables). (3) My blind rereading of the 1915 telegrams (50 lines, without seeing either Claude's reading or the plaintext) reads just as well (z = 10.9). A telegram in another system stays unreadable (z = 0.6). The content — very probably a love correspondence between Sun Yat-sen and Soong Ching-ling — is presented on the page <a href="rosamonde.html">The Rosamonde telegrams</a>.</p>
   <!-- m1916err:start -->
   <h3 id="rosamonde-1916">Why so many corrected letters in May 1916?</h3>
-  <p>In the edition, letters in brackets are those that the form gives differently, or leaves out. They are six times more frequent in May 1916 (109 of 611, 17.8 %) than in 1915 (35 of 1,257, 2.8 %, in the fifteen telegrams, after the correction of the table on 8 December 2026); the telegram of 12 May, on two sheets, accounts for half of them (55 of 234). I checked each of these letters on the images, with the expected letter in view (15 October 2026): of 133, 99 are indeed written differently on the form, 18 can be read as the expected letter, 16 remain uncertain. The image check and the comparisons below concern the initial sample checked on 15 October 2026; they exclude the additions of 6 and 7 March 1915.</p>
+  <p>In the edition, letters in brackets are those that the form gives differently, or leaves out. They are nearly seven times more frequent in May 1916 (109 of 611, 17.8 %) than in 1915 (33 of 1,257, 2.6 %, in the fifteen telegrams, after the correction of the table on 8 December 2026); the telegram of 12 May, on two sheets, accounts for half of them (55 of 234). I checked each of these letters on the images, with the expected letter in view (15 October 2026): of 133, 99 are indeed written differently on the form, 18 can be read as the expected letter, 16 remain uncertain. The image check and the comparisons below concern the initial sample checked on 15 October 2026; they exclude the additions of 6 and 7 March 1915.</p>
   <p>Method explains almost nothing. The 1915 edition combines two independent readings, the 1916 one my reading alone; but with the reader held constant — my blind reading of 1915 on its own —, the gap with the expected cipher is about 7 % in 1915, against 18 % in 1916. The 1916 forms are less faithful, and the gaps concentrate on three pairs of letters:</p>
   <div class="table-wrap"><table>
     <thead><tr><th>expected letter</th><th>1915 (my blind reading)</th><th>May 1916 (checked on the image)</th></tr></thead>
@@ -369,9 +369,9 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 <footer class="site-footer"><div class="inner">
   © 2026 Brice Dudout, with Claude (Anthropic). Text and code: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Telegram images: JACAR (Japan Center for Asian Historical Records), Diplomatic Archives of the Ministry of Foreign Affairs of Japan. Prior work: Daniel Bourdeau (CC BY 4.0); S. Tomokiyo (Cryptiana). <a href="sources.html">All sources</a>. Contact: <a href="https://www.linkedin.com/in/brice-dudout" rel="author noopener">LinkedIn</a>.
 </div></footer>
-<script src="../assets/js/messages.js?v=0df10c9391"></script>
+<script src="../assets/js/messages.js?v=29a17a670c"></script>
 <script src="../assets/js/messages-y0.js?v=5061365423"></script>
-<script src="../assets/js/translations.js?v=c0ab31522e"></script>
+<script src="../assets/js/translations.js?v=f7af83d465"></script>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
 <script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>

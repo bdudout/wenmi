@@ -53,7 +53,7 @@ Résultat obtenu en préparant ce dossier (relancé le 8 décembre 2026 sur les 
 sur **85 cases sur 100** ; le message 0406, **tenu à l'écart** de la recherche, se lit à +3,85 par caractère sous la table
 trouvée et à **+4,31 sous G0** (lecture d'octobre 2026 : 83 cases, +3,87 et +4,28). Les données ont été mises à jour le
 8 décembre 2026 à partir des lectures publiées sur le site : `cen_v9.json` (8 syllabes sur 702 changées par relecture à
-l'image) et `yunnan_v4.json` (21 sur 912). La grille
+l'image ; une 9ᵉ le 9 décembre 2026, 0386 « ga » → « qa », après ce calcul) et `yunnan_v4.json` (21 sur 912). La grille
 régulière lit mieux que la table ajustée dont on l'a déduite : c'est l'argument central du déchiffrement. Le jeu d'ancres
 « D » contient d'ailleurs une ancre fausse (`xi` = 41, issue de l'erreur de copie e → i de 0416b), que la recherche
 absorbe.

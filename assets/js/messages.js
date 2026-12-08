@@ -1069,7 +1069,7 @@ window.WENMI_MESSAGES = [
    "he",
    "yu",
    "he",
-   "ga",
+   "qa",
    "gu",
    "pa"
   ],
@@ -1110,7 +1110,7 @@ window.WENMI_MESSAGES = [
    "5113",
    "3294",
    "0135",
-   "0109",
+   "0170",
    "0579"
   ],
   "chars": [
@@ -1150,12 +1150,13 @@ window.WENMI_MESSAGES = [
    "聞",
    "準",
    "伸",
-   "令",
+   "侃",
    "卄"
   ],
   "doubt": [
    1,
    21,
+   36,
    37
   ]
  },

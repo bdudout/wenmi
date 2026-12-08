@@ -1,5 +1,5 @@
 {
-"doc": "Canal Tokyo → Zhaoqing (clé G0), 1916. Unités (syllabes) lues par Brice Dudout sur les formulaires JACAR (lectures humaines), telles que publiées sur le site au 8 décembre 2026 (champ « letters » de assets/js/corpus.js) ; 0406 = message témoin, jamais utilisé pour régler la clé. Remplace cen_v8.json (relectures à l'image : 8 syllabes sur 702 changées — 0348 : 3, 0406 : 2, 0386 : 2, 0415 : 1).",
+"doc": "Canal Tokyo → Zhaoqing (clé G0), 1916. Unités (syllabes) lues par Brice Dudout sur les formulaires JACAR (lectures humaines), telles que publiées sur le site au 8 décembre 2026 (champ « letters » de assets/js/corpus.js) ; 0406 = message témoin, jamais utilisé pour régler la clé. Remplace cen_v8.json (relectures à l'image : 8 syllabes sur 702 changées — 0348 : 3, 0406 : 2, 0386 : 2, 0415 : 1). Mise à jour du 9 décembre 2026 : 0386, unité 73, ga → qa (令 → 侃, relecture à l'aveugle).",
 "messages": {
 "0455b": [
 "co",
@@ -549,7 +549,7 @@
 "he",
 "yu",
 "he",
-"ga",
+"qa",
 "gu",
 "pa"
 ],
