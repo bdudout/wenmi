@@ -52,7 +52,7 @@ FR = f'''<!-- {{"title": "Juin 1916 : ce que disent les télégrammes de Huang X
     <li>À Tan Renfeng (譚人鳳, 石屛), vétéran hunanais, Huang Xing pose sa condition : « si Li [Yuanhong] gouverne selon la loi, les germes du désordre pourront être arrêtés ; s’il s’en écarte, je ne l’accepterai pas non plus » ({tg("N29")}, 14 juin, en clair). Quatre jours plus tôt, il lui répondait seulement : « pour l’instant, rien à répondre ; j’en suis très confus » ({tg("N15")}, en clair, chiffres pas encore relus).</li>
     <li>Huang Xing soutient l’armée du Shaanxi et pousse les provinces indépendantes à marcher vers le nord ({tg("N04")}, en clair).</li>
     <li>Un canal vers Mukden (奉天), en clair : le 12 juin, un correspondant signé 季 annonce l’opposition au paiement d’une lettre de change n<sup>o</sup> 169, avec trois jours d’annonce dans la presse ({tg("N20")}) ; Tokyo répond que la banque attend un télégramme de la Shōryū ({tg("N31")}). Le 13, « 侃 » promet de rentrer dès que la date de la réunion sera fixée ({tg("N22")}).</li>
-    <li>Les intermédiaires japonais : Koike (sans doute Koike Chōzō, directeur des affaires politiques du ministère japonais des Affaires étrangères) et le consul Ariyoshi (sans doute Ariyoshi Akira, consul général à Shanghai) ({tg("N30")}), Tanaka et Aoki ({tg("N23")}) {unc("— identifications probables, non démontrées")}.</li>
+    <li>Les intermédiaires japonais : Koike (probablement Koike Chōzō, directeur des affaires politiques du ministère japonais des Affaires étrangères) et le consul Ariyoshi (sans doute Ariyoshi Akira, consul général à Shanghai) ({tg("N30")}), Tanaka et Aoki ({tg("N23")}) {unc("— identifications probables, non démontrées")}.</li>
   </ul>
 
   <h2 id="limites">Limites</h2>
@@ -138,7 +138,7 @@ HANT = f'''<!-- {{"title": "1916年6月：黃興電報所見", "description": "2
     <li>黃興致湘籍老同志譚人鳳（石屛），表明條件：「黎公若能依法圖治，亂萌可遏；有違此旨，興亦弗承」（{tg("N29")}，6月14日，明碼）。四天前他只覆以「刻無以應，愧甚」（{tg("N15")}，明碼，數字尚未複讀）。</li>
     <li>黃興支持陝軍，並促獨立各省北伐（{tg("N04")}，明碼）。</li>
     <li>通往奉天的明碼電報：6月12日，署名「季」者告知第一六九號匯票已請停付，並登報三日（{tg("N20")}）；東京覆稱銀行須待正隆來電（{tg("N31")}）。13日，「侃」說俟確定開會卽歸（{tg("N22")}）。</li>
-    <li>日方中介：小池（應為外務省政務局長小池張造）、有吉領事（應為上海總領事有吉明）（{tg("N30")}），田中、青木（{tg("N23")}）{unc("——可能的比定，尚未證實")}。</li>
+    <li>日方中介：小池（可能即外務省政務局長小池張造）、有吉領事（應為上海總領事有吉明）（{tg("N30")}），田中、青木（{tg("N23")}）{unc("——可能的比定，尚未證實")}。</li>
   </ul>
 
   <h2 id="limites">局限</h2>
