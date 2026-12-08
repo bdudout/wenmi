@@ -44,7 +44,7 @@ TEXT = {
   'steps': ['2 · Transcrire le groupe', '3 · Appliquer la table', '4 · Séparer les mots et traduire'],
   'translation': '« Sois clément. »',
   'uncertain': 'Ce que l’exemple ne résout pas',
-  'uncertain_note': 'Le texte publié garde une lacune après « Lovesick ». Un déchiffrement lisible ailleurs n’autorise pas à effacer ce passage incertain.',
+  'uncertain_note': 'Ce télégramme se lit en entier, mais aucun formulaire ne nomme l’expéditeur ni la destinataire : l’attribution à Soong Ching-ling et Sun Yat-sen repose sur des recoupements.',
   'read': 'Vérifier le texte et ses limites',
  },
  'en': {
@@ -72,7 +72,7 @@ TEXT = {
   'steps': ['2 · Transcribe the group', '3 · Apply the table', '4 · Restore word boundaries'],
   'translation': '“Be merciful.”',
   'uncertain': 'What this example does not resolve',
-  'uncertain_note': 'The published text retains a gap after “Lovesick”. Readable decipherment elsewhere does not justify erasing this uncertainty.',
+  'uncertain_note': 'This telegram reads in full, but no form names the sender or the addressee: the attribution to Soong Ching-ling and Sun Yat-sen rests on cross-checks.',
   'read': 'Check the text and its limits',
  },
  'ja': {
@@ -97,7 +97,7 @@ TEXT = {
   'scan': '1 · 史料', 'scan_note': 'JACAR所蔵の日本側写し：B03050087700、画像50。クリックで拡大。',
   'steps': ['2 · 文字群を書き起こす', '3 · 置換表を適用', '4 · 単語に区切って訳す'],
   'translation': '「どうか慈悲を。」', 'uncertain': 'この例でも解決しない点',
-  'uncertain_note': '公表テキストでは「Lovesick」の後に未読部分が残る。他の箇所が読めても、この不確かさは消せない。',
+  'uncertain_note': 'この電報は全文が読めるが、発信者も受信者も用紙には記されていない。宋慶齢と孫文の通信とする判断は、照合に基づく。',
   'read': '本文と限界を確認する',
  },
  'zh-hans': {
@@ -122,7 +122,7 @@ TEXT = {
   'scan': '1 · 原始史料', 'scan_note': 'JACAR所藏日方抄件：B03050087700，图像50。点击放大。',
   'steps': ['2 · 转录字母组', '3 · 应用替换表', '4 · 划分单词并翻译'],
   'translation': '“请怜悯我。”', 'uncertain': '本例并未解决的问题',
-  'uncertain_note': '已发表文本在“Lovesick”之后仍保留未读部分。其他段落能够读通，并不意味着可以抹去这里的不确定性。',
+  'uncertain_note': '这封电报已可全部读通，但电报单上没有写明发报人和收报人：将其归于宋庆龄与孙中山，依据的是史料互证。',
   'read': '核对原文及其局限',
  },
  'zh-hant': {
@@ -147,7 +147,7 @@ TEXT = {
   'scan': '1 · 原始史料', 'scan_note': 'JACAR所藏日方抄件：B03050087700，圖像50。點擊放大。',
   'steps': ['2 · 轉錄字母組', '3 · 應用替換表', '4 · 劃分單詞並翻譯'],
   'translation': '「請憐憫我。」', 'uncertain': '本例並未解決的問題',
-  'uncertain_note': '已發表文本在「Lovesick」之後仍保留未讀部分。其他段落能夠讀通，並不意味著可以抹去這裡的不確定性。',
+  'uncertain_note': '這封電報已可全部讀通，但電報單上沒有寫明發報人和收報人：將其歸於宋慶齡與孫中山，依據的是史料互證。',
   'read': '核對原文及其局限',
  },
 }

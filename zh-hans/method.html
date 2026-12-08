@@ -23,7 +23,7 @@
     <details class="nav-group"><summary>电报</summary><div class="sub"><a href="telegrams.html">全部电报</a><a href="relecture.html">1916年压缩码</a><a href="gongmi.html">共密</a><a href="rongmi.html">容密</a><a href="chenmi.html">辰密</a><a href="qianmi.html">乾密</a></div></details>
     <a href="sources.html">资料来源</a>
   </nav>
-  <div class="site-search" role="search" data-index="../assets/js/search-zh-hans.js?v=a34e635285" data-loading="正在加载索引…">
+  <div class="site-search" role="search" data-index="../assets/js/search-zh-hans.js?v=0f141d160b" data-loading="正在加载索引…">
     <label class="sr" for="site-q">站内搜索</label>
     <input id="site-q" type="search" placeholder="搜索…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
       role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
@@ -172,7 +172,7 @@ def decode(letters):          # "fazihipego..." -> ["1032", "0278", ...]
 ↕
 b e m e r c i f u l</code></pre></li>
 <li><h4>4 · 划分单词并翻译</h4><pre class="evidence-word"><code>be merciful</code></pre><p>“请怜悯我。”</p></li>
-</ol><aside class="note"><strong>本例并未解决的问题</strong><p>已发表文本在“Lovesick”之后仍保留未读部分。其他段落能够读通，并不意味着可以抹去这里的不确定性。</p><a href="rosamonde.html#1915">核对原文及其局限</a></aside></section>
+</ol><aside class="note"><strong>本例并未解决的问题</strong><p>这封电报已可全部读通，但电报单上没有写明发报人和收报人：将其归于宋庆龄与孙中山，依据的是史料互证。</p><a href="rosamonde.html#1915">核对原文及其局限</a></aside></section>
 
   <p>密文只以日本职员的手抄件形式存在。<i>g</i> 和 <i>q</i>、<i>x</i> 和 <i>d</i>、<i>u</i> 和 <i>n</i> 很容易混淆；错一个字母就会错一个字，漏一个字母则会让整封电报其后的部分全部错位。</p>
   <ul>
@@ -218,10 +218,11 @@ b e m e r c i f u l</code></pre></li>
     </tbody>
   </table></div>
   <p id="validation-0406">评判者是留出的 <strong>0406号电报</strong>。我们计算在语言模型下、相对于平均字的每字平均对数似然增益：解出的文字像中文则为正，否则为负。表 D 在语料 v4 上的结果是每字 <strong>+1.9</strong>，在语料 v5 上是 <strong>+3.47</strong>；而其他所有候选表都在 0 或以下，零对照表则为 −1 到 −2.5。在交叉验证中（S7：用五封电报求解，用第六封评判），该表在 6 封中的 6 封上都能迁移。文字开始可以逐句读出：<span lang="zh-Hant">三十式槍、萬一千、軍用品已到門司、年息一割、無擔保、第二批械、軍務院、豫定計畫</span>……</p>
+  <p>0406号电报从未用于拟合码表的任何一格，也未用于订正任何读法；它只在比较各组候选锚点时充当评判，而只有表 D 能使它可读（+3.5，其余均在 0 或以下）。随后由该表推出的 G0 码表，读得更好。</p>
 
   <h2 id="g0">第五步 —— G0 表</h2>
   <p>逐格查看拟合出的表，一个规律一目了然：辅音按字母倒序排列，每个十位两个，元音先升后降。少数不符合的格子，正是数据约束不足的那些。于是我们用它所近似的<strong>规则表</strong>代替拟合表：这就是 G0，它不再有任何自由参数。</p>
-  <p>结果是整个研究中最有力的检验：<strong>在完全不调整的情况下，G0 解读留出电报0406的得分为每字 +3.99，高于由之导出的拟合表（+3.48）</strong>。一张被拟合“磨糊”的表，不如它所隐藏的简单规则：如果这条规则就是真正的密钥，结果正应如此。G0 给出七封电报全部351个电码，电报结尾也变得一致：署名“<span lang="zh-Hant">伸</span>”后接日期（6月23日为“<span lang="zh-Hant">漾</span>”，7月18日为“<span lang="zh-Hant">巧</span>”，9月13日为“<span lang="zh-Hant">元</span>”，9月30日为“<span lang="zh-Hant">卅</span>”，7月12日为“<span lang="zh-Hant">文</span>”）。</p>
+  <p>结果是整个研究中最有力的检验：<strong>在完全不调整的情况下，G0 解读留出电报0406的得分为每字 +3.99（10月的读法；按现行读法为 +4.31），高于由之导出的拟合表（+3.48）</strong>。一张被拟合“磨糊”的表，不如它所隐藏的简单规则：如果这条规则就是真正的密钥，结果正应如此。G0 给出七封电报全部351个电码，电报结尾也变得一致：署名“<span lang="zh-Hant">伸</span>”后接日期（6月23日为“<span lang="zh-Hant">漾</span>”，7月18日为“<span lang="zh-Hant">巧</span>”，9月13日为“<span lang="zh-Hant">元</span>”，9月30日为“<span lang="zh-Hant">卅</span>”，7月12日为“<span lang="zh-Hant">文</span>”）。</p>
   <p>曾有两个结尾看似不正常。7月19日以 <code>4210</code> 结尾，而不是“<span lang="zh-Hant">皓</span>”（<code>4110</code>）：这是一个字母的错误，已由第二通道解释（第六步）。标为6月30日的电报以“<span lang="zh-Hant">卄</span>”（二十）结尾；读法已在图像上复核，差异仍是<mark class="unc">编码错误，或二十日拟稿、三十日交发</mark>。</p>
 
   <h2 id="validation">凭什么相信：对照检验</h2>
@@ -231,10 +232,10 @@ b e m e r c i f u l</code></pre></li>
       <tr><td>同类型正对照被找回</td><td>是（1,203—1,216；密钥找回）</td></tr>
       <tr><td>档案得分明显高于零对照</td><td>是（829 对约 335；复读后为 1,144）</td></tr>
       <tr><td>不同起点得到相同最优解</td><td>是（3个种子，最优解相同）</td></tr>
-      <tr><td>留出电报不经调整即可读（每字 ≥ +2.5）</td><td>是：G0 下为 +3.99</td></tr>
-      <tr><td>中文文句连贯，且与电报纸上的日期一致</td><td>大体如此；351个字中10个存疑（另有6个罕见但已确认）</td></tr>
+      <tr><td>留出电报不经调整即可读（每字 ≥ +2.5）</td><td>是：G0 下为 +3.99（10月的读法；按现行读法为 +4.31）</td></tr>
+      <tr><td>中文文句连贯，且与电报纸上的日期一致</td><td>大体如此；351个字中10个存疑（另有7个罕见字或异体字，已对照图像确认）</td></tr>
       <tr><td>独立的外部印证</td><td>是：发报人“<span lang="zh-Hant">伸</span>” = 赵伸，在破译<em>之后</em>由一篇2026年的研究<sup class="fn"><a href="sources.html#s7">[7]</a></sup>确认，该研究描述了同样的军火合同；随后又由电报纸（赵伸的姓名与住址）证实</td></tr>
-      <tr><td>第二通道：留出电报在封闭密钥下可读</td><td>是：0496a 在 Y0 下为 +4.62，报告蔡锷八日在福冈逝世</td></tr>
+      <tr><td>第二通道：留出电报在封闭密钥下可读</td><td>是：0496a 在 Y0 下约为 +4.2（按2026年10月的读法为 +4.62，按现行发表读法为 +4.21），报告蔡锷八日在福冈逝世</td></tr>
       <tr><td>第二通道：未用作锚点的日期结尾与电报纸一致</td><td>是：4 封中 4 封</td></tr>
     </tbody>
   </table></div>
@@ -256,8 +257,8 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 # 共102个音节：ze = 100、za = 101 不使用</code></pre>
   <p>在 Y0 下、不做任何调整的结果：</p>
   <ul>
-    <li>1916年全部语料：人工读法下每字 <strong>+4.5</strong>（454个电码；最初的机器读法下为 +4.23；作为比较，G0 在其验证电报上为 +3.99）；</li>
-    <li><strong>0496a</strong> 号电报从未参与此前的任何搜索，也未用于确定 Y0：每字 <strong>+4.62</strong>，内容是蔡锷将军于（1916年11月）八日在福冈逝世——一个方法本身不可能暗示的准确历史事实；</li>
+    <li>1916年全部语料：人工读法下每字 <strong>+4.5</strong>（454个电码；最初的机器读法下为 +4.23；作为比较，G0 在其验证电报上为 +3.99，10月的读法）；</li>
+    <li><strong>0496a</strong> 号电报从未参与此前的任何搜索，也未用于确定 Y0：每字约 <strong>+4.2</strong>（按2026年10月的读法为 +4.62，按现行发表读法为 +4.21）；同族的2000张对照码表无一超过 0；内容是蔡锷将军于（1916年11月）八日在福冈逝世——一个方法本身不可能暗示的准确历史事实；</li>
     <li>未用作锚点的电报结尾与电报纸上的日期一致：“<span lang="zh-Hant">篠</span>”（7月17日）、“<span lang="zh-Hant">皓</span>”（7月19日）、“<span lang="zh-Hant">齊</span>”（9月8日）、“<span lang="zh-Hant">元</span>”（9月13日）。</li>
   </ul>
   <p>关于规则的两点说明。Y0 的锚点来自同日的一封明文电报，即来自文献，而非猜测。另一方面，我们曾尝试一个“可能词”（“<span lang="zh-Hant">電</span>”），这是对“不用明文猜测”规则的公开偏离；它没有带来任何改进，已被否决（E29）。此外，这条通道的文字已全部由人工盲读复核，字数处处与电报纸上的记录相符；但它仍不如第一通道可靠，许多罕用字仍被标出。</p>
@@ -276,7 +277,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 
   <h2 id="tables">复原的码表及其发现日期</h2>
   <p>本次研究（2026年10月）复原的码表一览，按其所讀电报的时间排列。压缩码的构成依次为：辅音顺序／元音顺序／按元音填写（V：值 = 20 × 元音序 + 辅音序）或按辅音填写（C：值 = 5 × 辅音序 + 元音序）／起始数。D. Bourdeau 已发表的码表<sup class="fn"><a href="sources.html#s1">[1]</a></sup>不列入。</p>
-  <div class="tblwrap"><table class="tables-found"><thead><tr><th>码表</th><th>电报</th><th>构成</th><th>发现日期</th><th>见</th></tr></thead><tbody><tr><td><strong>Hong Kong</strong></td><td>香港，1914年3月</td><td><code>y k u l o c a p i t → 0 1 2 3 4 5 6 7 8 9</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定义</a></td></tr><tr><td><strong>“Laisaosang”</strong></td><td><a href="telegrams.html#tinedits-c39-b45t">1914年6月–1915年2月</a></td><td><code>c…b / o a e u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>“New York”</strong></td><td><a href="telegrams.html#tinedits-c39-b51b">1914年7月–1915年2月</a></td><td><code>b…z / a e i o u / C / 00</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>“Hsuweilin”</strong></td><td>旧金山 →“Hsuweilin”，1914年7月</td><td><code>b…z sans k / a e i o u / C / 01</code></td><td>2026年10月15日</td><td><a href="telegrams.html#tinedits-c39-m06">27/7/1914</a></td></tr><tr><td><strong>候选 · “Kai”</strong></td><td>长春与上海，1914年8至9月</td><td><code>g…f / e o a u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1914">1914年</a>（未发表）</td></tr><tr><td><strong>Rosamonde</strong></td><td>英文，东京 ↔ 上海，1915–1916年</td><td><code>a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v q↔x</code> (字母互換替換)</td><td>2026年10月15日</td><td><a href="#rosamonde">罗莎蒙德</a></td></tr><tr><td><strong>“Thirtieth”</strong></td><td>上海 ↔ 东京，1915年2至3月</td><td><code>v…t / u i e o a / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>“Thirteenth”</strong></td><td>东京 → 上海，1916年2至3月</td><td><code>n…m / o a e i u / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>Sixteenth</strong></td><td>上海 ↔ 东京，1916年4月</td><td><code>t…s / e u o i a / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定义</a></td></tr><tr><td><strong>Seventeenth</strong></td><td>上海 ↔ 东京，1916年4月</td><td><code>p…n / i u a e o / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定义</a></td></tr><tr><td><strong>“Thirty fifth”（胡汉民）</strong></td><td>东京 ↔ 上海，1916年4月22至24日</td><td><code>c…b / u a o i e / V / 01</code>；<i>u</i> 行：<code>b z c d … y</code></td><td>2026年10月27日</td><td><a href="#thirtyfifth">胡汉民</a></td></tr><tr><td><strong>“Thirtyeight”</strong></td><td>东京 → 上海，1916年5月</td><td><code>k…j / e a i u o / V / 01</code></td><td>2026年10月13日</td><td><a href="#thirtyeight">1916年5月</a></td></tr><tr><td><strong>黄兴</strong></td><td>东京 ↔ 上海（“Ylchang”），1916年5月底至6月</td><td><code>d c b t h j f q g k n m p s r l x w z v / u i o e a / C / 01</code></td><td>2026年10月15日</td><td><a href="#huangxing">黄兴</a></td></tr><tr><td><strong>G0（“文密”）</strong></td><td>东京 → 军务院，1916年6至9月</td><td><code>h g f d c b z y x w v t s r q p n m l k / a→u, u→a</code></td><td>2026年10月9日</td><td><a href="#g0">第五步</a></td></tr><tr><td><strong>Y0（“Cg”）</strong></td><td>东京 ↔ 云南，1916年7至11月</td><td><code>17 × 6 (y) / serpentin</code></td><td>2026年10月11日</td><td><a href="#canal2">第六步</a></td></tr></tbody></table><p>表中区分已确立码表与候选“Kai”；后者不算已刊破译。时段涵盖语料中的用例，包含未刊批次。</p></div>
+  <div class="tblwrap"><table class="tables-found"><thead><tr><th>码表</th><th>电报</th><th>构成</th><th>发现日期</th><th>见</th></tr></thead><tbody><tr><td><strong>Hong Kong</strong></td><td>香港，1914年3月</td><td><code>y k u l o c a p i t → 0 1 2 3 4 5 6 7 8 9</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定义</a></td></tr><tr><td><strong>“Laisaosang”</strong></td><td><a href="telegrams.html#tinedits-c39-b45t">1914年6月–1915年2月</a></td><td><code>c…b / o a e u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>“New York”</strong></td><td><a href="telegrams.html#tinedits-c39-b51b">1914年7月–1915年2月</a></td><td><code>b…z / a e i o u / C / 00</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>“Hsuweilin”</strong></td><td>旧金山 →“Hsuweilin”，1914年7月</td><td><code>b…z sans k / a e i o u / C / 01</code></td><td>2026年10月15日</td><td><a href="telegrams.html#tinedits-c39-m06">27/7/1914</a></td></tr><tr><td><strong>候选 · “Kai”</strong></td><td>长春与上海，1914年8至9月</td><td><code>g…f / e o a u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1914">1914年</a>（未发表）</td></tr><tr><td><strong>Rosamonde</strong></td><td>英文，东京 ↔ 上海，1915–1916年</td><td><code>a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v p↔q</code> (字母互換替換)</td><td>2026年10月15日</td><td><a href="#rosamonde">罗莎蒙德</a></td></tr><tr><td><strong>“Thirtieth”</strong></td><td>上海 ↔ 东京，1915年2至3月</td><td><code>v…t / u i e o a / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>“Thirteenth”</strong></td><td>东京 → 上海，1916年2至3月</td><td><code>n…m / o a e i u / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>Sixteenth</strong></td><td>上海 ↔ 东京，1916年4月</td><td><code>t…s / e u o i a / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定义</a></td></tr><tr><td><strong>Seventeenth</strong></td><td>上海 ↔ 东京，1916年4月</td><td><code>p…n / i u a e o / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定义</a></td></tr><tr><td><strong>“Thirty fifth”（胡汉民）</strong></td><td>东京 ↔ 上海，1916年4月22至24日</td><td><code>c…b / u a o i e / V / 01</code>；<i>u</i> 行：<code>b z c d … y</code></td><td>2026年10月27日</td><td><a href="#thirtyfifth">胡汉民</a></td></tr><tr><td><strong>“Thirtyeight”</strong></td><td>东京 → 上海，1916年5月</td><td><code>k…j / e a i u o / V / 01</code></td><td>2026年10月13日</td><td><a href="#thirtyeight">1916年5月</a></td></tr><tr><td><strong>黄兴</strong></td><td>东京 ↔ 上海（“Ylchang”），1916年5月底至6月</td><td><code>d c b t h j f q g k n m p s r l x w z v / u i o e a / C / 01</code></td><td>2026年10月15日</td><td><a href="#huangxing">黄兴</a></td></tr><tr><td><strong>G0（“文密”）</strong></td><td>东京 → 军务院，1916年6至9月</td><td><code>h g f d c b z y x w v t s r q p n m l k / a→u, u→a</code></td><td>2026年10月9日</td><td><a href="#g0">第五步</a></td></tr><tr><td><strong>Y0（“Cg”）</strong></td><td>东京 ↔ 云南，1916年7至11月</td><td><code>17 × 6 (y) / serpentin</code></td><td>2026年10月11日</td><td><a href="#canal2">第六步</a></td></tr></tbody></table><p>表中区分已确立码表与候选“Kai”；后者不算已刊破译。时段涵盖语料中的用例，包含未刊批次。</p></div>
   <p>另有两张 D. Bourdeau 的码表得到证实或细化：他暂定发表的第二張“马尼拉”表，可无须订正地读出1915年1月6日的一封电报（2026年10月15日）；他的“檀香山”表若用去 <i>q</i> 而有 <i>w</i> 的字母表，可读出1916年4至5月的“Aloha”电报（2026年10月23日）。</p>
 
   <h2 id="t1914">1914年：Hsuweilin与候选“Kai”</h2>
@@ -295,7 +296,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 <p>使用<code>y k u l o c a p i t → 0 1 2 3 4 5 6 7 8 9</code>，把传输词组接成字流后，每四字母分组。例如<a href="telegrams.html#tinedits-c39-b08b">1914年3月13日电</a>的<code>kcpk → 1571 → 已</code>。这不是压缩码音节。长度错误仍属抄写问题，重新对齐的提案不可变成图像确定读法。</p>
 <h3 id="h-9">对照与复原分开呈现</h3>
 <p>刊出要求每码分数至少1.5、严格高于打乱对照加1.5、码表成立、电文可理解且已套用人工复核。可读性与分数分别判断：1914年9月23日Kai电仍是草稿，8月9日电差距不足（3.013 − 1.613 = 1.400），两封均未刊。<a href="../assets/data/inedits-1913-1916-provenance.json">来源清单</a>分列初始分数和对齐提案，存疑与补字仍可见。</p>
-<p><a href="telegrams.html#t1915">1915年新增九封</a>不涉及新求解器。Thirtieth可读2至5月，上海表见于6月、旧金山表见于10月（已发表码表<a href="sources.html#s1">[1]</a>）。预填转写R23之后再以R24复核标记字；否定或保留不改成确认。全系列20封、446码、53字存疑、1字无法辨读。3月6日与7日Rosamonde增补仍用既述方式；复核的qq留在密文，英文[pp]标明1915年已见的以q代表p用法。</p>
+<p><a href="telegrams.html#t1915">1915年新增九封</a>不涉及新求解器。Thirtieth可读2至5月，上海表见于6月、旧金山表见于10月（已发表码表<a href="sources.html#s1">[1]</a>）。预填转写R23之后再以R24复核标记字；否定或保留不改成确认。全系列20封、446码、53字存疑、1字无法辨读。3月6日与7日Rosamonde增补使用同一密钥：q加密p（见<a href="rosamonde.html#correction-0812">2026年12月8日更正</a>）。</p>
 
   <p class="meta" id="t1915-sample">本节说明最初分析的史料；1914年用例见<a href="#tables">总表</a>，1915年增补九封的R23复核见<a href="#inedits-method">上文</a>。</p>
   <h2 id="t1915">又三张码表：1915年</h2>
@@ -311,12 +312,12 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
   <p>1916年3月东京与上海之间还使用第四张新码表：<strong>“Thirteenth”</strong>，1916年2月28日一封电报以此字明文标出：辅音从 <code>n</code> 起，元音 <code>o a e i u</code>，按元音填充，自01起。它能读出1916年3月12日和16日的电报（每码4.83和4.52），以及2月28日该电本身（4.40）：密文中夹有一个明文英文词，<span lang="zh-Hant">正金銀行</span> <i>bearer</i> <span lang="zh-Hant">票</span>，即横滨正金银行的不记名票据；见<a href="telegrams.html#f1916">1916年2—3月</a>。</p>
   <h2 id="rosamonde">罗莎蒙德：互换替换下的英文</h2>
   <p class="meta" id="rosamonde-sample">2026年10月15日研究的最初样本，不含1915年3月6日、7日增补。</p>
-  <p>在同几卷中，以及1916年5月的 B03050089000 卷<sup class="fn"><a href="sources.html#s16">[16]</a></sup>中，另有一些电报不像压缩码：十个字母的单词没有辅音—元音交替，有辅音连缀和重复元音。无钥测试为阴性（不是音节表），但三项统计指明了方向：字母重合指数为0.062，与自然语言相符（随机字母为0.038）；<i>f</i> 和 <i>q</i> 从未出现；某些三字母组在不同电报中反复出现（<span class="mono">hea</span> 十次）。这是自然语言文本经<strong>简单替换</strong>的特征。</p>
-  <p>对全部26字母替换做模拟退火，以英文四字母组模型评分，第一次尝试就出现了英文（<i>your letter</i>、<i>received my life</i>、<i>cable</i>）。所得替换表几乎是一个<strong>对合</strong>（每个字母与另一个互换）；把搜索限制在互换替换上，密钥即告确定：a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v q↔x，<i>d</i>、<i>p</i> 不变。<span class="mono">hea</span> = <i>you</i>，<span class="mono">teno</span> = <i>love</i>。 上表是基本替换。1915年电报纸亦见以q代替p所预期密文字母的用法，例如3月6日复核的qq，英文读本标作[pp]。此用法另行记录，不暗中改动互换表。</p>
-  <p>三项检验。（1）同样长度、以随机表加密的英文文本，同一搜索可百分之百复原。（2）<strong>样本外</strong>：仅从1915年电报得出的密钥，能读出我在发现之前盲读转录的七封1916年5月电报（相对2000张随机互换表，z = 7.5）。（3）我对1915年电报的盲读复核（50行，既看不到 Claude 的读法，也看不到明文）同样可读（z = 10.9）。另一系统的电报仍不可读（z = 0.6）。其内容——孙中山与宋庆龄之间的情书——见<a href="rosamonde.html">罗莎蒙德电报</a>页。</p>
+  <p>在同几卷中，以及1916年5月的 B03050089000 卷<sup class="fn"><a href="sources.html#s16">[16]</a></sup>中，另有一些电报不像压缩码：十个字母的单词没有辅音—元音交替，有辅音连缀和重复元音。无钥测试为阴性（不是音节表），但三项统计指明了方向：字母重合指数为0.062，与自然语言相符（随机字母为0.038）；<i>f</i> 和 <i>q</i> 从未出现（最初的读法把电报单上的 q 当成了 g）；某些三字母组在不同电报中反复出现（<span class="mono">hea</span> 十次）。这是自然语言文本经<strong>简单替换</strong>的特征。</p>
+  <p>对全部26字母替换做模拟退火，以英文四字母组模型评分，第一次尝试就出现了英文（<i>your letter</i>、<i>received my life</i>、<i>cable</i>）。所得替换表几乎是一个<strong>对合</strong>（每个字母与另一个互换）；把搜索限制在互换替换上，密钥即告确定：a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v p↔q，<i>d</i>、<i>x</i> 不变（2026年12月8日订正，见<a href="rosamonde.html#correction-0812">罗莎蒙德</a>页）。<span class="mono">hea</span> = <i>you</i>，<span class="mono">teno</span> = <i>love</i>。</p>
+  <p>三项检验。（1）同样长度、以随机表加密的英文文本，同一搜索可百分之百复原。（2）<strong>样本外</strong>：仅从1915年电报得出的密钥，能读出我在发现之前盲读转录的七封1916年5月电报（相对2000张随机互换表，z = 7.5）。（3）我对1915年电报的盲读复核（50行，既看不到 Claude 的读法，也看不到明文）同样可读（z = 10.9）。另一系统的电报仍不可读（z = 0.6）。其内容——很可能是孙中山与宋庆龄之间的情书——见<a href="rosamonde.html">罗莎蒙德电报</a>页。</p>
   <!-- m1916err:start -->
   <h3 id="rosamonde-1916">为什么1916年5月更正的字母这么多？</h3>
-  <p>在校订本中，方括号内的字母是电报单上写法不同或漏写的字母。1916年5月的比例（611个字母中有109个，17.8%）是1915年（1061个中59个，5.6%）的三倍；5月12日那封两页的电报就占了一半（234个中56个）。我对照图像逐一核查了这些字母，核查时可以看到所期望的字母（2026年10月15日）：133个中，99个在电报单上确实写成别的字母，18个可以读成所期望的字母，16个仍不确定。 这些统计及下列比较以2026年10月15日核查的最初样本为限，不含1915年3月6日、7日增补。</p>
+  <p>在校订本中，方括号内的字母是电报单上写法不同或漏写的字母。1916年5月的比例（611个字母中有109个，17.8%）是1915年（十五封电报1257个中35个，2.8%，按2026年12月8日订正码表后计）的六倍；5月12日那封两页的电报就占了一半（234个中55个）。我对照图像逐一核查了这些字母，核查时可以看到所期望的字母（2026年10月15日）：133个中，99个在电报单上确实写成别的字母，18个可以读成所期望的字母，16个仍不确定。 图像核查及下列比较以2026年10月15日核查的最初样本为限，不含1915年3月6日、7日增补。</p>
   <p>方法上的差别几乎说明不了什么。1915年的校订本结合了两次独立读法，1916年的只依据我一人的读法；但在读者相同的条件下——只看我对1915年电报的盲读——与预期密文的差异1915年约为7%，1916年则为18%。1916年的电报单本身较不可靠，差异集中在三对字母上：</p>
   <div class="table-wrap"><table>
     <thead><tr><th>预期字母</th><th>1915年（我的盲读）</th><th>1916年5月（对照图像核查）</th></tr></thead>
@@ -342,7 +343,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
   <p>勿与黄兴另一封电报（1916年5月25日致林虎、李根源）的三假名电码混淆：该系统由 D. Bourdeau 识别，其对应公式由 S. Tomokiyo 找出<sup class="fn"><a href="sources.html#s22">[22]</a><a href="sources.html#s23">[23]</a></sup>。</p>
   <p>无钥检验显示这是坐标式码表（辅音表示十位数）。于是以模拟退火搜寻：二十个辅音各占一段连续五个数值，次序任意，元音按共同或交替的次序排列。搜寻先经校准：已读出的电报以此族中随机的码表重新加密后，均被完整找回（12封中12封）。在东京发出的六封电报（140个电码）上，六次独立搜寻都得到同一张码表，远高于对照（同样的音节打乱）：每码4.26对0.73。</p>
   <p>码表极为规则：辅音次序为 <code>d c b t h j f q g k n m p s r l x w z v</code>，各占连续五个数值，由01编至99再到00（du = 01、di = 02 … va = 00），元音次序为 <code>u i o e a</code>。东京发出的电报均以<span lang="zh-Hant">覆。興</span>结尾：<strong>黄兴</strong>，5月9日抵东京。不改一格，同一码表也读出上海发往「Ylchang」（黄兴）、署名<span lang="zh-Hant">文</span>或<span lang="zh-Hant">孫文</span>的电报；6月6日一封以日期<span lang="zh-Hant">魚</span>（六日）结尾，与电报纸上的日期相符。</p>
-  <p>内容：6月3日，黄兴晤田中（<span lang="zh-Hant">田中</span>，应为参谋次长田中义一）：<span lang="zh-Hant">「槍二千、砲六門不日可運」</span>；5月31日，款二十万、武器若干，嘱胡汉民（<span lang="zh-Hant">漢民</span>）亲请青木（<span lang="zh-Hant">青木</span>）再电当局；〔日方〕不欲孙先生急赴山东，黄兴提议请张继（<span lang="zh-Hant">溥泉</span>）及一有资望军人调和。已读出九封电报；存疑字母已由 Brice Dudout 对照电报纸核对（在不知文意的情况下），这些电报已收入<a href="telegrams.html#n1916">电报全文</a>页。上海发往「Ylchang」的另两封（5月29日、6月8日）出自另一发报人（开头与结尾电码相同），此码表读不出。</p>
+  <p>内容：6月3日，黄兴晤田中（<span lang="zh-Hant">田中</span>，很可能是参谋次长田中义一）：<span lang="zh-Hant">「槍二千、砲六門不日可運」</span>；5月31日，款二十万、武器若干，嘱胡汉民（<span lang="zh-Hant">漢民</span>）亲请青木（<span lang="zh-Hant">青木</span>）再电当局；〔日方〕不欲[孙]先生急赴该处[山东？]（<span lang="zh-Hant">先生急赴該處</span>），黄兴提议请张继（<span lang="zh-Hant">溥泉</span>）及一有资望军人调和。已读出九封电报；存疑字母已由 Brice Dudout 对照电报纸核对（在不知文意的情况下），这些电报已收入<a href="telegrams.html#n1916">电报全文</a>页。上海发往「Ylchang」的另两封（5月29日、6月8日）出自另一发报人（开头与结尾电码相同），此码表读不出。</p>
   <p><strong>据我们所知，此码表此前未曾发表</strong>：这些电报在 Daniel Bourdeau 的笔记<sup class="fn"><a href="sources.html#s2">[2]</a></sup>及 Cryptiana<sup class="fn"><a href="sources.html#s8">[8]</a></sup>中均列为未读（2026年10月15日查核）。</p>
 
 
@@ -371,7 +372,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 </div></footer>
 <script src="../assets/js/messages.js?v=0df10c9391"></script>
 <script src="../assets/js/messages-y0.js?v=5061365423"></script>
-<script src="../assets/js/translations.js?v=993f634d48"></script>
+<script src="../assets/js/translations.js?v=c0ab31522e"></script>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
 <script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>

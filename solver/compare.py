@@ -23,7 +23,7 @@ def main():
     print('meilleur score : %s (second : %s)' % (rows[0][0], rows[1][0] if len(rows) > 1 else '—'))
     print('cases identiques à G0 : %d / 100' % (100 - len(diff)))
     if diff: print('différences (syllabe, trouvé, G0) :', ' '.join('%s %02d/%02d' % d for d in diff))
-    held = json.load(open(os.path.join(HERE, 'data', 'cen_v8.json'), encoding='utf-8'))['messages']['0406']
+    held = json.load(open(os.path.join(HERE, 'data', 'cen_v9.json'), encoding='utf-8'))['messages']['0406']
     for lab, T in (('table trouvée', best), ('grille G0', G0)):
         codes = decode(held, T); s, n = score(codes)
         print('0406 sous %-13s : %+.2f/code  %s' % (lab, s, ''.join(ch for _, ch in codes)))

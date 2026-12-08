@@ -16,8 +16,8 @@
 <text x="44" y="449" class="mono" font-size="34">↕  ↕  ↕       ↕  ↕  ↕  ↕</text>
 <text x="44" y="492" class="mono" font-size="34">h  e  a       t  e  n  o</text>
 <text x="44" y="548" class="mono" font-size="25">a↔u  b↔g  c↔s  e↔o  f↔j  h↔y</text>
-<text x="44" y="584" class="mono" font-size="25">i↔r  k↔z  l↔t  m↔w  n↔v  q↔x</text>
-<text x="600" y="607" class="small" font-size="30">d と p は変わらない</text>
+<text x="44" y="584" class="mono" font-size="25">i↔r  k↔z  l↔t  m↔w  n↔v  p↔q</text>
+<text x="600" y="607" class="small" font-size="30">d と x は変わらない</text>
 <text x="44" y="681" class="heading" font-size="30">3 · 空白を除き、10文字ずつに区切る</text>
 <text x="44" y="724" class="small" font-size="30">元の空白を除く</text>
 <text x="44" y="772" class="mono" font-size="38">tenoheatenohea</text>

@@ -9,8 +9,8 @@ impair la seconde, à peu près uniforme. Si la CONSONNE porte la dizaine, ses f
 pairs et impairs, et pas celles des voyelles. Statistique G (rapport de vraisemblance) ; nul par permutation des syllabes à
 l'intérieur de chaque message. Aucun paramètre de clé n'intervient.
 
-    python3 rank_test.py data/cen_v8.json [permutations]
-    python3 rank_test.py data/yunnan_v3.json
+    python3 rank_test.py data/cen_v9.json [permutations]
+    python3 rank_test.py data/yunnan_v4.json
 
 Dérivé de s3_position.py (enquête C31, 9/10/2026). Brice Dudout, avec Claude (Anthropic), 2026 — CC BY 4.0."""
 import collections, json, math, random, sys

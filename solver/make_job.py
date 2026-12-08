@@ -25,7 +25,7 @@ HELD_OUT = '0406'
 def main():
     if len(sys.argv) < 2: raise SystemExit(__doc__)
     out, mode = sys.argv[1], (sys.argv[2] if len(sys.argv) > 2 else 'real')
-    msgs = json.load(open(os.path.join(HERE, 'data', 'cen_v8.json'), encoding='utf-8'))['messages']
+    msgs = json.load(open(os.path.join(HERE, 'data', 'cen_v9.json'), encoding='utf-8'))['messages']
     msgs = {m: u for m, u in msgs.items() if m != HELD_OUT}
     anc = {}
     for m, (pair, code) in ANCHORS.items():

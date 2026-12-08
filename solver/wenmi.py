@@ -72,10 +72,10 @@ def main():
         return
     which = sys.argv[2]
     if which == 'cen':
-        msgs = json.load(open(os.path.join(HERE, 'data', 'cen_v8.json'), encoding='utf-8'))['messages']
+        msgs = json.load(open(os.path.join(HERE, 'data', 'cen_v9.json'), encoding='utf-8'))['messages']
         for m, u in msgs.items(): show(u, GRIDS['G0'], m)
     elif which == 'yunnan':
-        forms = json.load(open(os.path.join(HERE, 'data', 'yunnan_v3.json'), encoding='utf-8'))['messages']
+        forms = json.load(open(os.path.join(HERE, 'data', 'yunnan_v4.json'), encoding='utf-8'))['messages']
         merged = {}
         for f in sorted(forms):
             base = f[:-1] if f[-1] in 'ab' and (f[:-1] + 'a') in forms and (f[:-1] + 'b') in forms else f

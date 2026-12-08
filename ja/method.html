@@ -23,7 +23,7 @@
     <details class="nav-group"><summary>電報</summary><div class="sub"><a href="telegrams.html">電報一覧</a><a href="relecture.html">1916年圧縮符号</a><a href="gongmi.html">共密</a><a href="rongmi.html">容密</a><a href="chenmi.html">辰密</a><a href="qianmi.html">乾密</a></div></details>
     <a href="sources.html">出典</a>
   </nav>
-  <div class="site-search" role="search" data-index="../assets/js/search-ja.js?v=04892d8df2" data-loading="索引を読み込み中…">
+  <div class="site-search" role="search" data-index="../assets/js/search-ja.js?v=c257267896" data-loading="索引を読み込み中…">
     <label class="sr" for="site-q">サイト内検索</label>
     <input id="site-q" type="search" placeholder="検索…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
       role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="site-q-list">
@@ -172,7 +172,7 @@ def decode(letters):          # "fazihipego..." -> ["1032", "0278", ...]
 ↕
 b e m e r c i f u l</code></pre></li>
 <li><h4>4 · 単語に区切って訳す</h4><pre class="evidence-word"><code>be merciful</code></pre><p>「どうか慈悲を。」</p></li>
-</ol><aside class="note"><strong>この例でも解決しない点</strong><p>公表テキストでは「Lovesick」の後に未読部分が残る。他の箇所が読めても、この不確かさは消せない。</p><a href="rosamonde.html#1915">本文と限界を確認する</a></aside></section>
+</ol><aside class="note"><strong>この例でも解決しない点</strong><p>この電報は全文が読めるが、発信者も受信者も用紙には記されていない。宋慶齢と孫文の通信とする判断は、照合に基づく。</p><a href="rosamonde.html#1915">本文と限界を確認する</a></aside></section>
 
   <p>暗号文は日本の職員による手書きの写ししか残っていない。<i>g</i> と <i>q</i>、<i>x</i> と <i>d</i>、<i>u</i> と <i>n</i> は混同しやすく、一字の誤りで漢字が一つ変わり、一字の脱落でそれ以降の全体がずれる。</p>
   <ul>
@@ -218,10 +218,11 @@ b e m e r c i f u l</code></pre></li>
     </tbody>
   </table></div>
   <p id="validation-0406">判定役は、探索から外しておいた<strong>0406号電報</strong>である。言語モデルの下で、平均的な字に対する1字あたりの対数尤度の平均利得を測る。解読結果が中国語らしければ正、そうでなければ負になる。表 D はコーパス v4 で1字あたり <strong>+1.9</strong>、コーパス v5 で <strong>+3.47</strong> を示した。他の候補表はすべて0以下、零の対照の表は −1〜−2.5 である。交差検証（S7：5通で鍵を求め、6通目で判定）でも、6通中6通で表が転用できた。文章は句ごとに読めるようになる：<span lang="zh-Hant">三十式槍、萬一千、軍用品已到門司、年息一割、無擔保、第二批械、軍務院、豫定計畫</span>……</p>
+  <p>0406 は、表のマスの当てはめにも読みの修正にも一度も使っていない。アンカー集合の候補を比べる際の判定役としてのみ用い、これを読めるようにしたのは集合 D だけだった（+3.5。他は0以下）。その後この表から導いた G0 表は、さらによく読む。</p>
 
   <h2 id="g0">第5段階 ―― G0 表</h2>
   <p>当てはめた表を1マスずつ眺めると、規則性が目に飛び込んでくる。子音はアルファベットの逆順に、十の位ごとに二つずつ並び、母音は上がってから下がる。外れている少数のマスは、データによる制約が弱かったところだ。そこで当てはめた表を、それが近似している<strong>規則的な表</strong>に置き換える。これが G0 であり、もはや自由なパラメータは一つもない。</p>
-  <p>結果は、本研究で最も強い検証となった。<strong>まったく調整せずに、G0 は検証用電報0406を1字あたり +3.99 で解読する。元になった当てはめの表（+3.48）よりも良い</strong>。当てはめでぼやけた表が、その中に隠れていた単純な規則に及ばない。規則こそが本当の鍵なら、まさにそうなるはずである。G0 は7通すべての351符号を与え、電報の末尾も一貫したものになる。署名「<span lang="zh-Hant">伸</span>」の後に日付（6月23日は「<span lang="zh-Hant">漾</span>」、7月18日は「<span lang="zh-Hant">巧</span>」、9月13日は「<span lang="zh-Hant">元</span>」、9月30日は「<span lang="zh-Hant">卅</span>」、7月12日は「<span lang="zh-Hant">文</span>」）。</p>
+  <p>結果は、本研究で最も強い検証となった。<strong>まったく調整せずに、G0 は検証用電報0406を1字あたり +3.99 で解読する（10月の読み。現行の読みでは +4.31）。元になった当てはめの表（+3.48）よりも良い</strong>。当てはめでぼやけた表が、その中に隠れていた単純な規則に及ばない。規則こそが本当の鍵なら、まさにそうなるはずである。G0 は7通すべての351符号を与え、電報の末尾も一貫したものになる。署名「<span lang="zh-Hant">伸</span>」の後に日付（6月23日は「<span lang="zh-Hant">漾</span>」、7月18日は「<span lang="zh-Hant">巧</span>」、9月13日は「<span lang="zh-Hant">元</span>」、9月30日は「<span lang="zh-Hant">卅</span>」、7月12日は「<span lang="zh-Hant">文</span>」）。</p>
   <p>二つの末尾が変則的に見えた。7月19日は「<span lang="zh-Hant">皓</span>」（<code>4110</code>）ではなく <code>4210</code> で終わる。これは一文字の誤りで、第二の系統によって説明がついた（第6段階）。6月30日付の電報は「<span lang="zh-Hant">卄</span>」（20日）で終わる。読みは画像で再確認済みで、食い違いは<mark class="unc">符号化の誤りか、20日起草・30日発信</mark>のいずれかである。</p>
 
   <h2 id="validation">なぜ信じられるのか：対照検証</h2>
@@ -231,10 +232,10 @@ b e m e r c i f u l</code></pre></li>
       <tr><td>同形式の正の対照が復元される</td><td>はい（1,203〜1,216、鍵を復元）</td></tr>
       <tr><td>記録のスコアが零の対照を明確に上回る</td><td>はい（829 対 約335、再読後は1,144）</td></tr>
       <tr><td>異なる初期値から同じ最適解が得られる</td><td>はい（シード3つで同一）</td></tr>
-      <tr><td>検証用電報が調整なしで読める（1字あたり ≥ +2.5）</td><td>はい：G0 で +3.99</td></tr>
-      <tr><td>中国語として通り、用紙の日付と整合する</td><td>おおむね。351字中10字が疑わしい（ほかに稀だが確認済みの6字）</td></tr>
+      <tr><td>検証用電報が調整なしで読める（1字あたり ≥ +2.5）</td><td>はい：G0 で +3.99（10月の読み。現行の読みでは +4.31）</td></tr>
+      <tr><td>中国語として通り、用紙の日付と整合する</td><td>おおむね。351字中10字が疑わしい（ほかに画像で確認済みの稀な字・異体字が7字）</td></tr>
       <tr><td>独立した外部からの裏付け</td><td>はい：発信者「<span lang="zh-Hant">伸</span>」＝趙伸。同じ兵器契約を扱う2026年の研究<sup class="fn"><a href="sources.html#s7">[7]</a></sup>によって、解読の<em>後に</em>同定、その後電報用紙（趙伸の氏名と住所）で確認</td></tr>
-      <tr><td>第二の系統：閉じた鍵の下で検証用電報が読める</td><td>はい：0496a は Y0 で +4.62、蔡鍔の八日福岡での死去を告げる</td></tr>
+      <tr><td>第二の系統：閉じた鍵の下で検証用電報が読める</td><td>はい：0496a は Y0 で約 +4.2（2026年10月の読みで +4.62、現在公表している読みで +4.21）、蔡鍔の八日福岡での死去を告げる</td></tr>
       <tr><td>第二の系統：アンカー以外の日付末尾が用紙と一致</td><td>はい：4通中4通</td></tr>
     </tbody>
   </table></div>
@@ -256,8 +257,8 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 # 102音節：ze = 100、za = 101 は使われない</code></pre>
   <p>Y0 の下、一切調整しない結果：</p>
   <ul>
-    <li>1916年のコーパス全体：人間の読みで1字あたり <strong>+4.5</strong>（454符号。最初の機械判読では +4.23。比較のため、G0 の検証用電報は +3.99）。</li>
-    <li>それまでのすべての探索から外され、Y0 の確定にも使われていない <strong>0496a</strong>：1字あたり <strong>+4.62</strong>。内容は蔡鍔将軍が（1916年11月）八日に福岡で死去したことの通知である。方法のどこからも示唆されえない、正確な歴史的事実である。</li>
+    <li>1916年のコーパス全体：人間の読みで1字あたり <strong>+4.5</strong>（454符号。最初の機械判読では +4.23。比較のため、G0 の検証用電報は10月の読みで +3.99）。</li>
+    <li>それまでのすべての探索から外され、Y0 の確定にも使われていない <strong>0496a</strong>：1字あたり約 <strong>+4.2</strong>（2026年10月の読みで +4.62、現在公表している読みで +4.21）。同じ族の対照表2000個のうち0を超えるものは一つもない。内容は蔡鍔将軍が（1916年11月）八日に福岡で死去したことの通知である。方法のどこからも示唆されえない、正確な歴史的事実である。</li>
     <li>アンカーに使わなかった電報末尾が、用紙の日付と一致する：「<span lang="zh-Hant">篠</span>」（7月17日）、「<span lang="zh-Hant">皓</span>」（7月19日）、「<span lang="zh-Hant">齊</span>」（9月8日）、「<span lang="zh-Hant">元</span>」（9月13日）。</li>
   </ul>
   <p>ルールについて二点。Y0 のアンカーは同日の平文電報、つまり推測ではなく文書から得たものである。一方、「ありそうな語」（「<span lang="zh-Hant">電</span>」）を試したことがある。これはクリブ禁止ルールからの公表済みの逸脱であり、何の改善ももたらさず、却下された（E29）。また、この系統の本文は人間のブラインド再読をすべて終え、語数もすべて用紙の記載と一致する。それでも第一の系統ほど確かではなく、多くの稀な字がなお明示されている。</p>
@@ -276,7 +277,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 
   <h2 id="tables">復元した表とその発見日</h2>
   <p>調査（2026年10月）で見つかった表の一覧。読める電報の時期順に並べる。コンデンサーの構成は「子音の順／母音の順／母音ごとの充填（V：値 = 20 × 母音の順位 + 子音の順位）または子音ごとの充填（C：値 = 5 × 子音の順位 + 母音の順位）／最初の数」の順に記す。D. Bourdeau が公表した表<sup class="fn"><a href="sources.html#s1">[1]</a></sup>は載せない。</p>
-  <div class="tblwrap"><table class="tables-found"><thead><tr><th>表</th><th>電報</th><th>構成</th><th>発見日</th><th>参照</th></tr></thead><tbody><tr><td><strong>Hong Kong</strong></td><td>香港、1914年3月</td><td><code>y k u l o c a p i t → 0 1 2 3 4 5 6 7 8 9</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定義</a></td></tr><tr><td><strong>「Laisaosang」</strong></td><td><a href="telegrams.html#tinedits-c39-b45t">1914年6月〜1915年2月</a></td><td><code>c…b / o a e u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>「New York」</strong></td><td><a href="telegrams.html#tinedits-c39-b51b">1914年7月〜1915年2月</a></td><td><code>b…z / a e i o u / C / 00</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>「Hsuweilin」</strong></td><td>サンフランシスコ →「Hsuweilin」、1914年7月</td><td><code>b…z sans k / a e i o u / C / 01</code></td><td>2026年10月15日</td><td><a href="telegrams.html#tinedits-c39-m06">27/7/1914</a></td></tr><tr><td><strong>候補 · 「Kai」</strong></td><td>長春と上海、1914年8〜9月</td><td><code>g…f / e o a u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1914">1914年</a>（未公表）</td></tr><tr><td><strong>Rosamonde</strong></td><td>英語、東京 ↔ 上海、1915–1916年</td><td><code>a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v q↔x</code> (相互置換)</td><td>2026年10月15日</td><td><a href="#rosamonde">ロザモンド</a></td></tr><tr><td><strong>「Thirtieth」</strong></td><td>上海 ↔ 東京、1915年2〜5月</td><td><code>v…t / u i e o a / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>「Thirteenth」</strong></td><td>東京 → 上海、1916年2〜3月</td><td><code>n…m / o a e i u / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>Sixteenth</strong></td><td>上海 ↔ 東京、1916年4月</td><td><code>t…s / e u o i a / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定義</a></td></tr><tr><td><strong>Seventeenth</strong></td><td>上海 ↔ 東京、1916年4月</td><td><code>p…n / i u a e o / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定義</a></td></tr><tr><td><strong>「Thirty fifth」（胡漢民）</strong></td><td>東京 ↔ 上海、1916年4月22〜24日</td><td><code>c…b / u a o i e / V / 01</code>、<i>u</i> 行：<code>b z c d … y</code></td><td>2026年10月27日</td><td><a href="#thirtyfifth">胡漢民</a></td></tr><tr><td><strong>「Thirtyeight」</strong></td><td>東京 → 上海、1916年5月</td><td><code>k…j / e a i u o / V / 01</code></td><td>2026年10月13日</td><td><a href="#thirtyeight">1916年5月</a></td></tr><tr><td><strong>黃興</strong></td><td>東京 ↔ 上海（「Ylchang」）、1916年5月末〜6月</td><td><code>d c b t h j f q g k n m p s r l x w z v / u i o e a / C / 01</code></td><td>2026年10月15日</td><td><a href="#huangxing">黄興</a></td></tr><tr><td><strong>G0（「文密」）</strong></td><td>東京 → 軍務院、1916年6〜9月</td><td><code>h g f d c b z y x w v t s r q p n m l k / a→u, u→a</code></td><td>2026年10月9日</td><td><a href="#g0">第5段階</a></td></tr><tr><td><strong>Y0（「Cg」）</strong></td><td>東京 ↔ 雲南、1916年7〜11月</td><td><code>17 × 6 (y) / serpentin</code></td><td>2026年10月11日</td><td><a href="#canal2">第6段階</a></td></tr></tbody></table><p>確立した表と未裏付けの候補「Kai」を区別する。「Kai」は公開済み解読に数えない。期間には未刊ロットの用例も含む。</p></div>
+  <div class="tblwrap"><table class="tables-found"><thead><tr><th>表</th><th>電報</th><th>構成</th><th>発見日</th><th>参照</th></tr></thead><tbody><tr><td><strong>Hong Kong</strong></td><td>香港、1914年3月</td><td><code>y k u l o c a p i t → 0 1 2 3 4 5 6 7 8 9</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定義</a></td></tr><tr><td><strong>「Laisaosang」</strong></td><td><a href="telegrams.html#tinedits-c39-b45t">1914年6月〜1915年2月</a></td><td><code>c…b / o a e u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>「New York」</strong></td><td><a href="telegrams.html#tinedits-c39-b51b">1914年7月〜1915年2月</a></td><td><code>b…z / a e i o u / C / 00</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>「Hsuweilin」</strong></td><td>サンフランシスコ →「Hsuweilin」、1914年7月</td><td><code>b…z sans k / a e i o u / C / 01</code></td><td>2026年10月15日</td><td><a href="telegrams.html#tinedits-c39-m06">27/7/1914</a></td></tr><tr><td><strong>候補 · 「Kai」</strong></td><td>長春と上海、1914年8〜9月</td><td><code>g…f / e o a u i / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1914">1914年</a>（未公表）</td></tr><tr><td><strong>Rosamonde</strong></td><td>英語、東京 ↔ 上海、1915–1916年</td><td><code>a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v p↔q</code> (相互置換)</td><td>2026年10月15日</td><td><a href="#rosamonde">ロザモンド</a></td></tr><tr><td><strong>「Thirtieth」</strong></td><td>上海 ↔ 東京、1915年2〜5月</td><td><code>v…t / u i e o a / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>「Thirteenth」</strong></td><td>東京 → 上海、1916年2〜3月</td><td><code>n…m / o a e i u / V / 01</code></td><td>2026年10月15日</td><td><a href="#t1915">1915年</a></td></tr><tr><td><strong>Sixteenth</strong></td><td>上海 ↔ 東京、1916年4月</td><td><code>t…s / e u o i a / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定義</a></td></tr><tr><td><strong>Seventeenth</strong></td><td>上海 ↔ 東京、1916年4月</td><td><code>p…n / i u a e o / V / 01</code></td><td>2026年10月15日</td><td><a href="#inedits-method">定義</a></td></tr><tr><td><strong>「Thirty fifth」（胡漢民）</strong></td><td>東京 ↔ 上海、1916年4月22〜24日</td><td><code>c…b / u a o i e / V / 01</code>、<i>u</i> 行：<code>b z c d … y</code></td><td>2026年10月27日</td><td><a href="#thirtyfifth">胡漢民</a></td></tr><tr><td><strong>「Thirtyeight」</strong></td><td>東京 → 上海、1916年5月</td><td><code>k…j / e a i u o / V / 01</code></td><td>2026年10月13日</td><td><a href="#thirtyeight">1916年5月</a></td></tr><tr><td><strong>黃興</strong></td><td>東京 ↔ 上海（「Ylchang」）、1916年5月末〜6月</td><td><code>d c b t h j f q g k n m p s r l x w z v / u i o e a / C / 01</code></td><td>2026年10月15日</td><td><a href="#huangxing">黄興</a></td></tr><tr><td><strong>G0（「文密」）</strong></td><td>東京 → 軍務院、1916年6〜9月</td><td><code>h g f d c b z y x w v t s r q p n m l k / a→u, u→a</code></td><td>2026年10月9日</td><td><a href="#g0">第5段階</a></td></tr><tr><td><strong>Y0（「Cg」）</strong></td><td>東京 ↔ 雲南、1916年7〜11月</td><td><code>17 × 6 (y) / serpentin</code></td><td>2026年10月11日</td><td><a href="#canal2">第6段階</a></td></tr></tbody></table><p>確立した表と未裏付けの候補「Kai」を区別する。「Kai」は公開済み解読に数えない。期間には未刊ロットの用例も含む。</p></div>
   <p>このほか D. Bourdeau の表二つを確認・補正した。暫定として公表された第二の「マニラ」表は1915年1月6日の電報を訂正なしで読む（2026年10月15日）。「ホノルル」表は <i>q</i> を除き <i>w</i> を含む文字表で1916年4〜5月の「Aloha」電報を読む（2026年10月23日）。</p>
 
   <h2 id="t1914">1914年：Hsuweilinと候補「Kai」</h2>
@@ -295,7 +296,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 <p><code>y k u l o c a p i t → 0 1 2 3 4 5 6 7 8 9</code>で置換し、送信用の語をつなげて四字ずつ区切る。<a href="telegrams.html#tinedits-c39-b08b">1914年3月13日電</a>の<code>kcpk → 1571 → 已</code>が例である。圧縮符号の音節とは異なる。長さの誤りは写しの問題であり、整列の提案を画像で読めた字母として扱わない。</p>
 <h3 id="h-9">対照と復元を分ける</h3>
 <p>掲載は1符号あたり1.5以上、シャッフル対照より厳密に1.5を超える得点差、既定の表、意味の通る本文、人の校正の反映を要する。得点だけでなく可読性も調べる。1914年9月23日のKai電は草稿段階、8月9日電は差が不足（3.013 − 1.613 = 1.400）で、いずれも未掲載。初期得点と整列提案は<a href="../assets/data/inedits-1913-1916-provenance.json">一覧</a>で分け、疑問箇所と補字を残す。</p>
-<p><a href="telegrams.html#t1915">1915年の追加9通</a>は新しいソルバーによるものではない。Thirtiethは2〜5月、上海表は6月、サンフランシスコ表は10月にも確認できる（公表済み表<a href="sources.html#s1">[1]</a>）。記入済み転写R23の後、印を付けた字をR24で再校正し、否定や保留は確認済みにしなかった。全20通446符号、疑問53字・判読不能1字。3月6日・7日のRosamonde追加分も既述の方式。校正されたqqは暗号文に残し、英文の[pp]は1915年に見られるpをqで表す用法を示す。</p>
+<p><a href="telegrams.html#t1915">1915年の追加9通</a>は新しいソルバーによるものではない。Thirtiethは2〜5月、上海表は6月、サンフランシスコ表は10月にも確認できる（公表済み表<a href="sources.html#s1">[1]</a>）。記入済み転写R23の後、印を付けた字をR24で再校正し、否定や保留は確認済みにしなかった。全20通446符号、疑問53字・判読不能1字。3月6日・7日のRosamonde追加分も同じ鍵で、qはpを暗号化する（<a href="rosamonde.html#correction-0812">2026年12月8日の訂正</a>参照）。</p>
 
   <p class="meta" id="t1915-sample">本節は最初に分析した史料を説明する。1914年の用例は<a href="#tables">一覧</a>、1915年追加9通のR23校正は<a href="#inedits-method">上記</a>を参照。</p>
   <h2 id="t1915">さらに三つの表：1915年</h2>
@@ -311,12 +312,12 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
   <p>1916年3月には東京・上海間で四つ目の新しい表も使われている：<strong>「Thirteenth」</strong>。1916年2月28日の電報にこの語が平文で記されている。子音は <code>n</code> から、母音は <code>o a e i u</code>、母音順に埋め、01から始まる。1916年3月12日と16日の電報を読む（符号あたり4.83と4.52）。2月28日のその電報自体も読める（4.40）。暗号文の中に英単語が一つ平文で残されている：<span lang="zh-Hant">正金銀行</span> <i>bearer</i> <span lang="zh-Hant">票</span>、すなわち横浜正金銀行の持参人払票である。<a href="telegrams.html#f1916">1916年2〜3月</a>を参照。</p>
   <h2 id="rosamonde">ロザモンド：相互置換の下の英語</h2>
   <p class="meta" id="rosamonde-sample">2026年10月15日検討の初期標本。1915年3月6日・7日の追加分を含まない。</p>
-  <p>同じ冊に、また1916年5月の B03050089000<sup class="fn"><a href="sources.html#s16">[16]</a></sup>に、圧縮符号らしくない電報がある。子音と母音が交互にならない十文字の単語で、子音の連続や母音の重複がある。鍵なしの検定は陰性（音節表ではない）だが、三つの統計が方向を示した。文字の一致指数は0.062で自然言語のもの（無作為な文字なら0.038）、<i>f</i> と <i>q</i> は一度も現れず、同じ三文字列が電報をまたいで繰り返される（<span class="mono">hea</span> は十回）。自然言語の文に対する<strong>単純置換</strong>の特徴である。</p>
-  <p>26文字のすべての置換を焼きなまし法で探索し、英語の四文字組モデルで評価すると、最初の試みで英語が現れた（<i>your letter</i>、<i>received my life</i>、<i>cable</i>）。得られた表はほぼ<strong>対合</strong>（各文字が別の文字と入れ替わる）であり、探索を相互置換に限ると鍵が定まる：a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v q↔x、<i>d</i> と <i>p</i> はそのまま。<span class="mono">hea</span> = <i>you</i>、<span class="mono">teno</span> = <i>love</i>。 上表は基本の置換を示す。1915年の用紙では、pに対して予想される暗号字母の代わりにqを使う例もある。3月6日に再読されたqqは英文で[pp]と記す。この用法を記録し、相互置換表を暗黙に変更しない。</p>
-  <p>三つの検証。（1）同じ長さの英文を無作為な表で暗号化すると、同じ探索で100%復元できる。（2）<strong>標本外</strong>：1915年の電報だけから得た鍵は、私が発見前にブラインドで翻字した1916年5月の七通を読む（無作為な相互置換表2000個に対して z = 7.5）。（3）私が1915年の電報をブラインドで読み直したもの（50行、Claude の読みも平文も見ずに）も同様に読める（z = 10.9）。別方式の電報は読めないまま（z = 0.6）。内容——孫文と宋慶齢の恋の往復——は<a href="rosamonde.html">ロザモンド電報</a>のページで紹介する。</p>
+  <p>同じ冊に、また1916年5月の B03050089000<sup class="fn"><a href="sources.html#s16">[16]</a></sup>に、圧縮符号らしくない電報がある。子音と母音が交互にならない十文字の単語で、子音の連続や母音の重複がある。鍵なしの検定は陰性（音節表ではない）だが、三つの統計が方向を示した。文字の一致指数は0.062で自然言語のもの（無作為な文字なら0.038）、<i>f</i> と <i>q</i> は一度も現れず（最初の読みでは用紙の q を g と取り違えていた）、同じ三文字列が電報をまたいで繰り返される（<span class="mono">hea</span> は十回）。自然言語の文に対する<strong>単純置換</strong>の特徴である。</p>
+  <p>26文字のすべての置換を焼きなまし法で探索し、英語の四文字組モデルで評価すると、最初の試みで英語が現れた（<i>your letter</i>、<i>received my life</i>、<i>cable</i>）。得られた表はほぼ<strong>対合</strong>（各文字が別の文字と入れ替わる）であり、探索を相互置換に限ると鍵が定まる：a↔u b↔g c↔s e↔o f↔j h↔y i↔r k↔z l↔t m↔w n↔v p↔q、<i>d</i> と <i>x</i> はそのまま（2026年12月8日に訂正。<a href="rosamonde.html#correction-0812">ロザモンド</a>のページを参照）。<span class="mono">hea</span> = <i>you</i>、<span class="mono">teno</span> = <i>love</i>。</p>
+  <p>三つの検証。（1）同じ長さの英文を無作為な表で暗号化すると、同じ探索で100%復元できる。（2）<strong>標本外</strong>：1915年の電報だけから得た鍵は、私が発見前にブラインドで翻字した1916年5月の七通を読む（無作為な相互置換表2000個に対して z = 7.5）。（3）私が1915年の電報をブラインドで読み直したもの（50行、Claude の読みも平文も見ずに）も同様に読める（z = 10.9）。別方式の電報は読めないまま（z = 0.6）。内容——孫文と宋慶齢の恋の往復である可能性がきわめて高い——は<a href="rosamonde.html">ロザモンド電報</a>のページで紹介する。</p>
   <!-- m1916err:start -->
   <h3 id="rosamonde-1916">なぜ1916年5月は訂正した文字が多いのか</h3>
-  <p>校訂文で角括弧に入れたのは、用紙が別の文字で書いている、または書き落としている文字である。その割合は1916年5月（611文字中109、17.8%）が1915年（1061文字中59、5.6%）の三倍で、二枚にわたる5月12日の電報だけでその半分を占める（234文字中56）。私はこれらの文字を一つずつ、期待される文字を見ながら画像で確かめた（2026年10月15日）。133文字のうち99は用紙に確かに別の文字で書かれており、18は期待される文字として読むことができ、16はなお不確かである。 この統計と以下の比較は、2026年10月15日に確認した初期標本を対象とし、1915年3月6日・7日の追加分を含まない。</p>
+  <p>校訂文で角括弧に入れたのは、用紙が別の文字で書いている、または書き落としている文字である。その割合は1916年5月（611文字中109、17.8%）が1915年（十五通で1257文字中35、2.8%。2026年12月8日の表の訂正後）の六倍で、二枚にわたる5月12日の電報だけでその半分を占める（234文字中55）。私はこれらの文字を一つずつ、期待される文字を見ながら画像で確かめた（2026年10月15日）。133文字のうち99は用紙に確かに別の文字で書かれており、18は期待される文字として読むことができ、16はなお不確かである。 画像での確認と以下の比較は、2026年10月15日に確認した初期標本を対象とし、1915年3月6日・7日の追加分を含まない。</p>
   <p>方法の違いでは、ほとんど説明がつかない。1915年の校訂文は二つの独立した読みを組み合わせ、1916年のものは私一人の読みによる。しかし読み手を同じにして——1915年の私のブラインドの読みだけで——比べると、期待される暗号文とのずれは1915年が約7%、1916年が18%である。1916年の用紙のほうが不正確で、ずれは三組の文字に集中している：</p>
   <div class="table-wrap"><table>
     <thead><tr><th>期待される文字</th><th>1915年（私のブラインドの読み）</th><th>1916年5月（画像で確認）</th></tr></thead>
@@ -342,7 +343,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
   <p>黄興の別の電報（1916年5月25日、林虎・李根源宛）の三仮名コードとは別物である。その方式は D. Bourdeau が、対応の公式は S. Tomokiyo が明らかにした<sup class="fn"><a href="sources.html#s22">[22]</a><a href="sources.html#s23">[23]</a></sup>。</p>
   <p>鍵なしの検定では座標型の表（子音が十の位を担う）が示されていた。そこで焼きなまし法により、20の子音それぞれが連続する5つの値のブロックを任意の順で占め、母音は共通または交互の順に並ぶ表を探した。探索はまず較正した。すでに読めた電報をこの族の無作為な表で暗号化し直したものは、完全に復元された（12通中12通）。東京発の電報6通（140符号）では、独立した6回の試行がすべて同じ表に達し、対照（同じ音節を混ぜたもの）を大きく上回った：1符号あたり4.26対0.73。</p>
   <p>表は非常に規則的である。子音の順は <code>d c b t h j f q g k n m p s r l x w z v</code>、それぞれ連続する5つの値を占め、01〜99、ついで00と番号づけられる（du = 01、di = 02 … va = 00）。母音の順は <code>u i o e a</code>。東京発の電報はすべて<span lang="zh-Hant">覆。興</span>（「返電を。興」）で終わる。5月9日から東京にいた<strong>黄興</strong>である。一つの欄も変えずに、同じ表は上海から「Ylchang」（黄興）宛の、<span lang="zh-Hant">文</span>または<span lang="zh-Hant">孫文</span>（孫文）署名の電報も読む。6月6日の電報は日付<span lang="zh-Hant">魚</span>（6日）で終わり、用紙の日付と一致する。</p>
-  <p>内容：6月3日、黄興は田中（<span lang="zh-Hant">田中</span>、おそらく参謀次長田中義一）に会い、<span lang="zh-Hant">「槍二千、砲六門不日可運」</span>（小銃2000挺と砲6門を近日中に送れる）。5月31日、資金20万と武器若干、胡漢民（<span lang="zh-Hant">漢民</span>）に青木（<span lang="zh-Hant">青木</span>）へ当局に再び打電するよう頼ませた。〔日本側は〕孫文が急いで山東へ赴くことを望まず、黄興は張継（<span lang="zh-Hant">溥泉</span>）と声望ある軍人による調停を提案する。9通が読めた。疑わしい文字はBrice Dudoutが用紙上で確認し（意味を知らない読み）、電報は<a href="telegrams.html#n1916">電報</a>ページに掲載した。上海から「Ylchang」宛の2通（5月29日、6月8日）は別の発信者のもので（冒頭と末尾の符号が共通）、この表では読めない。</p>
+  <p>内容：6月3日、黄興は田中（<span lang="zh-Hant">田中</span>、おそらく参謀次長田中義一）に会い、<span lang="zh-Hant">「槍二千、砲六門不日可運」</span>（小銃2000挺と砲6門を近日中に送れる）。5月31日、資金20万と武器若干、胡漢民（<span lang="zh-Hant">漢民</span>）に青木（<span lang="zh-Hant">青木</span>）へ当局に再び打電するよう頼ませた。〔日本側は〕〔孫〕先生が急いでその地〔山東か〕へ赴くこと（<span lang="zh-Hant">先生急赴該處</span>）を望まず、黄興は張継（<span lang="zh-Hant">溥泉</span>）と声望ある軍人による調停を提案する。9通が読めた。疑わしい文字はBrice Dudoutが用紙上で確認し（意味を知らない読み）、電報は<a href="telegrams.html#n1916">電報</a>ページに掲載した。上海から「Ylchang」宛の2通（5月29日、6月8日）は別の発信者のもので（冒頭と末尾の符号が共通）、この表では読めない。</p>
   <p><strong>管見の限り、この表は未公表であった</strong>。これらの電報はDaniel Bourdeauのノート<sup class="fn"><a href="sources.html#s2">[2]</a></sup>とCryptiana<sup class="fn"><a href="sources.html#s8">[8]</a></sup>で未解読とされている（2026年10月15日確認）。</p>
 
 
@@ -370,7 +371,7 @@ Y0 = {c + v: 6 * i + r for i, c in enumerate(CONS)
 </div></footer>
 <script src="../assets/js/messages.js?v=0df10c9391"></script>
 <script src="../assets/js/messages-y0.js?v=5061365423"></script>
-<script src="../assets/js/translations.js?v=993f634d48"></script>
+<script src="../assets/js/translations.js?v=c0ab31522e"></script>
 <script src="../assets/js/site.js?v=fa0e4f3f5e"></script>
 <script src="../assets/js/search.js?v=ef2c80a9b6"></script>
 </body>

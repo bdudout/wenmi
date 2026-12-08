@@ -133,12 +133,12 @@ def _quotes():
        'zh-hans': ros('zh-hans', '孙中山 → 宋庆龄') + ' · ' + ros('zh-hans', '东京 → “Miss Nit”，“高丽号”轮船（无线电）')},
       {'fr': (ros('fr', 'Débarques-tu à Kobe ou à Yokohama ?'), EXF),
        'zh-hant': (ros('zh-hant', '你在神戶還是橫濱上岸？'), EXZ), 'zh-hans': (ros('zh-hans', '你在神户还是横滨上岸？'), '译文节录')})
-    q('1915-07-07', ros('fr', 'Lovesick … in torture. Be merciful. Come or free me forever.'), 'en', 'rosamonde.html#1915',
+    q('1915-07-07', ros('fr', 'Lovesick pains torture. Be merciful. Come or free me forever.'), 'en', 'rosamonde.html#1915',
       {'fr': 'Sans doute Soong Ching-ling à Sun Yat-sen · Shanghai → « Rosamonde, Tokio »',
        'zh-hant': '很可能是宋慶齡致孫中山 · 上海 → Rosamonde, Tokio', 'zh-hans': '很可能是宋庆龄致孙中山 · 上海 → Rosamonde, Tokio'},
-      {'fr': (ros('fr', "Malade d'amour … à la torture. Sois clément. Viens, ou libère-moi pour toujours."), ''),
-       'zh-hant': (ros('zh-hant', '相思成疾……備受折磨。請發慈悲：要麼來，要麼永遠放我走。'), ''),
-       'zh-hans': (ros('zh-hans', '相思成疾……备受折磨。请发慈悲：要么来，要么永远放我走。'), '')})
+      {'fr': (ros('fr', "Malade d'amour, souffrances, torture. Sois clément. Viens, ou libère-moi pour toujours."), ''),
+       'zh-hant': (ros('zh-hant', '相思成疾，痛楚，折磨。請發慈悲：要麼來，要麼永遠放我走。'), ''),
+       'zh-hans': (ros('zh-hans', '相思成疾，痛楚，折磨。请发慈悲：要么来，要么永远放我走。'), '')})
     av = lambda l, s: P(l, 'avril1916.html', s)
     q('1916-04-24', av('fr', av('zh-hant', av('zh-hans', '唐{爲}滇代表主舉黎，且無力動盧、楊。展'))), 'zh-Hant', 'avril1916.html',
       {'fr': 'Hu Hanmin (signé 展) répond au projet de gouvernement de Sun · Shanghai → « Rosamonde »',
